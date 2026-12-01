@@ -1,6 +1,6 @@
 # Surge DOMAIN-SET: reject.txt (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-11-30T00:31:57+00:00
+# Generated: 2026-12-01T08:36:53+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=15668, local=1, total(deduped)=15027, excluded=29
+# Counts: upstream=15678, local=1, total(deduped)=15037, excluded=29
 #
 # Use in Surge config: DOMAIN-SET,<url>,REJECT
 # Format:
@@ -4755,6 +4755,7 @@ crashlyticsreports-pa.googleapis.com
 .dm.isnssdk.com
 .dm.pstatp.com
 .dm.toutiao.com
+.dmads.dailymotion.com
 .dmanalytics1.com
 .dmc1acwvwny3.cloudfront.net
 .dmkt.point-ad-game.com
@@ -5479,6 +5480,7 @@ error-tracking.megamarket.tech
 .f7ds.liberation.fr
 .f866.troyrecord.com
 .fabricww.com
+.fabysuhilisegy.com
 .facebookads.com
 .facil-iti.com
 .factortg.com
@@ -5537,6 +5539,7 @@ error-tracking.megamarket.tech
 .fentent.stre4mplay.one
 .fenxi.360.cn
 .fenxi.com
+.fernthunder.com
 .festivehorse.com
 .fetchperiodic.com
 .fh-main.measure.agilemeasure.com
@@ -5549,6 +5552,7 @@ error-tracking.megamarket.tech
 .filitrac.com
 .find-ip-address.org
 .finderlocator.com
+.findyourcouplehere.com
 .finebucket.info
 .fingerhi.net
 .fingerprint-veri.info
@@ -5742,6 +5746,7 @@ error-tracking.megamarket.tech
 .gadata.motorpresse.de
 .gadsme.com
 .gae.karte.io
+.gajukogyxywahu.com
 .gak.webtoons.com
 .galiysana.vip
 .gallerieshub.com
@@ -6104,6 +6109,7 @@ google-analytics-suite.ozon.ru
 .guanggaoad.youku.com
 .guanoo.net
 .guid.tpns.sgp.tencent.com
+.gujratiniduli.rest
 .gulf.moneroocean.stream
 .gumgum.com
 .guq9.vente-unique.it
@@ -6297,6 +6303,7 @@ google-analytics-suite.ozon.ru
 .host57k.cfd
 .host69k.cfd
 .host72x.cfd
+.hosthentai.xyz
 .hostip.info
 .hostk.cfd
 .hot-count.com
@@ -10309,6 +10316,7 @@ prodvizhenie-adv.ozon.ru
 .pushfilefind.click
 .pushpad.xyz
 .pusqfnqjeekvd.website
+.pv-track.venatus.com
 .pv.dakawm.cc
 .pv.datacaciques.com
 .pv.hd.sohu.com
@@ -11300,6 +11308,7 @@ sentry.x5.ru
 .sitetagger.co.uk
 .sitetistik.com
 .sitetracker.com
+.sivycafybemude.com
 .sjsmartcontent.org
 .sjv.io
 .skadnetwork.singular.net
@@ -12998,6 +13007,7 @@ target.vk.com
 .thind-gke-euw.prd.data.corp.unity3d.com
 .think.ugc.ink
 .thinkingdata.cn
+.thirstacock.com
 .thj.astrakhan.ru
 .thongke.24h.com.vn
 .thongke.chamvn.site

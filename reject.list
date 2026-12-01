@@ -1,6 +1,6 @@
 # Surge RULE-SET: reject.list (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-11-30T00:31:57+00:00
+# Generated: 2026-12-01T08:36:53+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=15668, local=1, total(deduped)=15027, excluded=29
+# Counts: upstream=15678, local=1, total(deduped)=15037, excluded=29
 #
 # Use in Surge config: RULE-SET,<url>,REJECT
 # Format:
@@ -4757,6 +4757,7 @@ DOMAIN-SUFFIX,dlso-ap96.macgamingdb.app
 DOMAIN-SUFFIX,dm.isnssdk.com
 DOMAIN-SUFFIX,dm.pstatp.com
 DOMAIN-SUFFIX,dm.toutiao.com
+DOMAIN-SUFFIX,dmads.dailymotion.com
 DOMAIN-SUFFIX,dmanalytics1.com
 DOMAIN-SUFFIX,dmc1acwvwny3.cloudfront.net
 DOMAIN-SUFFIX,dmkt.point-ad-game.com
@@ -5481,6 +5482,7 @@ DOMAIN-SUFFIX,f793.inc.com
 DOMAIN-SUFFIX,f7ds.liberation.fr
 DOMAIN-SUFFIX,f866.troyrecord.com
 DOMAIN-SUFFIX,fabricww.com
+DOMAIN-SUFFIX,fabysuhilisegy.com
 DOMAIN-SUFFIX,facebookads.com
 DOMAIN-SUFFIX,facil-iti.com
 DOMAIN-SUFFIX,factortg.com
@@ -5539,6 +5541,7 @@ DOMAIN-SUFFIX,femetrics.grammarly.io
 DOMAIN-SUFFIX,fentent.stre4mplay.one
 DOMAIN-SUFFIX,fenxi.360.cn
 DOMAIN-SUFFIX,fenxi.com
+DOMAIN-SUFFIX,fernthunder.com
 DOMAIN-SUFFIX,festivehorse.com
 DOMAIN-SUFFIX,fetchperiodic.com
 DOMAIN-SUFFIX,fh-main.measure.agilemeasure.com
@@ -5551,6 +5554,7 @@ DOMAIN-SUFFIX,files.xtpag.top
 DOMAIN-SUFFIX,filitrac.com
 DOMAIN-SUFFIX,find-ip-address.org
 DOMAIN-SUFFIX,finderlocator.com
+DOMAIN-SUFFIX,findyourcouplehere.com
 DOMAIN-SUFFIX,finebucket.info
 DOMAIN-SUFFIX,fingerhi.net
 DOMAIN-SUFFIX,fingerprint-veri.info
@@ -5744,6 +5748,7 @@ DOMAIN-SUFFIX,gaconnector.com
 DOMAIN-SUFFIX,gadata.motorpresse.de
 DOMAIN-SUFFIX,gadsme.com
 DOMAIN-SUFFIX,gae.karte.io
+DOMAIN-SUFFIX,gajukogyxywahu.com
 DOMAIN-SUFFIX,gak.webtoons.com
 DOMAIN-SUFFIX,galiysana.vip
 DOMAIN-SUFFIX,gallerieshub.com
@@ -6106,6 +6111,7 @@ DOMAIN-SUFFIX,guandads.com
 DOMAIN-SUFFIX,guanggaoad.youku.com
 DOMAIN-SUFFIX,guanoo.net
 DOMAIN-SUFFIX,guid.tpns.sgp.tencent.com
+DOMAIN-SUFFIX,gujratiniduli.rest
 DOMAIN-SUFFIX,gulf.moneroocean.stream
 DOMAIN-SUFFIX,gumgum.com
 DOMAIN-SUFFIX,guq9.vente-unique.it
@@ -6299,6 +6305,7 @@ DOMAIN-SUFFIX,host40x.cfd
 DOMAIN-SUFFIX,host57k.cfd
 DOMAIN-SUFFIX,host69k.cfd
 DOMAIN-SUFFIX,host72x.cfd
+DOMAIN-SUFFIX,hosthentai.xyz
 DOMAIN-SUFFIX,hostip.info
 DOMAIN-SUFFIX,hostk.cfd
 DOMAIN-SUFFIX,hot-count.com
@@ -10311,6 +10318,7 @@ DOMAIN-SUFFIX,pushd.netky.tech
 DOMAIN-SUFFIX,pushfilefind.click
 DOMAIN-SUFFIX,pushpad.xyz
 DOMAIN-SUFFIX,pusqfnqjeekvd.website
+DOMAIN-SUFFIX,pv-track.venatus.com
 DOMAIN-SUFFIX,pv.dakawm.cc
 DOMAIN-SUFFIX,pv.datacaciques.com
 DOMAIN-SUFFIX,pv.hd.sohu.com
@@ -11302,6 +11310,7 @@ DOMAIN-SUFFIX,sitetag.us
 DOMAIN-SUFFIX,sitetagger.co.uk
 DOMAIN-SUFFIX,sitetistik.com
 DOMAIN-SUFFIX,sitetracker.com
+DOMAIN-SUFFIX,sivycafybemude.com
 DOMAIN-SUFFIX,sjsmartcontent.org
 DOMAIN-SUFFIX,sjv.io
 DOMAIN-SUFFIX,skadnetwork.singular.net
@@ -13000,6 +13009,7 @@ DOMAIN-SUFFIX,theweeklydonut.org
 DOMAIN-SUFFIX,thind-gke-euw.prd.data.corp.unity3d.com
 DOMAIN-SUFFIX,think.ugc.ink
 DOMAIN-SUFFIX,thinkingdata.cn
+DOMAIN-SUFFIX,thirstacock.com
 DOMAIN-SUFFIX,thj.astrakhan.ru
 DOMAIN-SUFFIX,thongke.24h.com.vn
 DOMAIN-SUFFIX,thongke.chamvn.site
