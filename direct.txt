@@ -1,6 +1,6 @@
 # Surge DOMAIN-SET: direct.txt (direct)
 # Description: Domains that should connect directly. Upstream Loyalsoldier/surge-rules ruleset/direct.txt converted from Surge RULE-SET format.
-# Generated: 2026-12-01T08:36:53+00:00
+# Generated: 2026-12-02T15:11:34+00:00
 # Sources:
 #   [surge_rule_set] https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/direct.txt
 #   [include] includes/direct/bitget.txt
@@ -9,7 +9,7 @@
 #   [exclude] excludes/direct/recaptcha.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/reject/google-telemetry.txt
-# Counts: upstream=110250, local=2, total(deduped)=110087, excluded=33
+# Counts: upstream=110256, local=2, total(deduped)=110093, excluded=33
 #
 # Use in Surge config: DOMAIN-SET,<url>,DIRECT
 # Format:
@@ -1514,8 +1514,6 @@
 .123hala.com
 .123hao.com
 .123huaiyun.com
-.123juzi.com
-.123juzi.net
 .123kanfang.com
 .123langlang.com
 .123lm.com
@@ -8557,6 +8555,7 @@
 .95xiu.com
 .95ye.com
 .95yijing.com
+.95ykf.com
 .960123.com
 .960638.com
 .96090090.com
@@ -19863,6 +19862,7 @@ certs.apple.com
 .chatopera.com
 .chatppt.com
 .chatqp.net
+.chatterflycdn.com
 .chatvgx.com
 .chatyygpt.com
 .chawo.com
@@ -20890,6 +20890,7 @@ checkin.gstatic.com
 .chinahosesupply.com
 .chinahotelgz.com
 .chinahpa.org
+.chinahpsy.com
 .chinahqjjw.com
 .chinahr.com
 .chinahrt.com
@@ -63796,6 +63797,7 @@ mdr.ksn.kaspersky-labs.com
 .meiyujt.net
 .meiyuko.com
 .meiyuwang.com
+.meizgd.com
 .meizhan.com
 .meizhandian.com
 .meizhanggui.cc
@@ -73257,7 +73259,9 @@ publicassets.cdn-apple.com
 .qifeng-safety.com
 .qifeng.com
 .qifenxiao.com
+.qifu.com
 .qifu.me
+.qifu.tech
 .qifuip.com
 .qigonggate.com
 .qigongworld.net
@@ -83444,6 +83448,7 @@ streamingaudio.itunes.apple.com
 .styles-sys.com
 .stzc.com
 .stztz.com
+.stzy.com
 .stzzx.com
 .su-jiao.com
 .su-long.com
@@ -91301,6 +91306,7 @@ valid.origin-apple.com.akadns.net
 .viczz.com
 .vid12060hl.com
 .viday.org
+.vidda.tv
 .videaba.com
 .videasoft.com
 .video-study.com
