@@ -1,6 +1,6 @@
 # Surge DOMAIN-SET: reject.txt (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-12-02T15:11:32+00:00
+# Generated: 2026-12-03T19:44:09+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=15680, local=1, total(deduped)=15039, excluded=29
+# Counts: upstream=15379, local=1, total(deduped)=14739, excluded=29
 #
 # Use in Surge config: DOMAIN-SET,<url>,REJECT
 # Format:
@@ -4759,8 +4759,6 @@ crashlyticsreports-pa.googleapis.com
 .dmanalytics1.com
 .dmc1acwvwny3.cloudfront.net
 .dmkt.point-ad-game.com
-.dmp-ai.ru
-.dmp-one.ru
 .dmp.eland-tech.com
 .dmp.one
 .dmp.truoptik.com
@@ -4826,19 +4824,13 @@ crashlyticsreports-pa.googleapis.com
 .dpjzr.top
 .dppaivsn6f9dy.cloudfront.net
 .dragate-in-dc.heytapmobile.com
-.drainmayhem.click
-.dramaticsalad.com
-.drawers06.com
-.drbbzzs.xyz
 .dre81lzpy0s7q.cloudfront.net
 .dreamcounter.de
 .drfdisvc.walmart.com
-.driftsbabbleswandery.cfd
 .driveniq.com
 .drlagqnl.com
 .drmcmm.baidu.com
 .dropfastpath.click
-.droplink.digital
 .druggedrat.com
 .druxxo.com
 .ds-aksb-a.akamaihd.net
@@ -4887,7 +4879,6 @@ crashlyticsreports-pa.googleapis.com
 .dualstack-collection.rong-edge.com
 .dualstack-logs.amap.com
 .duiwai.baidu.com
-.dullequivalent.com
 .dumedia.ru
 .dump.mewcdn.online
 .dunanscastle.org
@@ -4905,7 +4896,6 @@ crashlyticsreports-pa.googleapis.com
 .dwin1.com
 .dwin2.com
 .dwlv.xyz
-.dwyeuy.com
 .dx.mountain.com
 .dxp.baidu.com
 .dyf08yha87tii.cloudfront.net
@@ -5061,12 +5051,10 @@ crashlyticsreports-pa.googleapis.com
 .egmoytcwvwfnc.website
 .eisys-bcs.jp
 .eiv.baidu.com
-.ejretpiytkcna.website
 .ek-tracker.ekitan.com
 .ekmpinpoint.co.uk
 .ekmpinpoint.com
 .elb.the-ozone-project.com
-.elephantdata.net
 .elite-s001.com
 .elitebidder.com
 .elitics.com
@@ -5074,13 +5062,13 @@ crashlyticsreports-pa.googleapis.com
 .elogecoptersabacot.cfd
 .eltex.co.jp
 .eltrafiko.com
-.elxont.com
 .email-match.com
 .email-reflex.com
 .email.social.qualtrics.com
 .emailretargeting.com
 .embeddedanalytics.com
 .ember-cf-netlify.cdn-x.net
+.ember-static.xyz
 .emediate.eu
 .emergency.zeta-ai.io
 .emetriq.de
@@ -5095,7 +5083,6 @@ crashlyticsreports-pa.googleapis.com
 .en-collect.trendyol.com
 .enchanted-station.com
 .enecto.com
-.enfacesplaineddeglory.qpon
 .engagedhits.com
 .engagefront.theweathernetwork.com
 .engagelab.cc
@@ -5118,7 +5105,6 @@ crashlyticsreports-pa.googleapis.com
 .ensighten.com
 .eoapxl.com
 .ep.umobile.pl
-.eperfectdata.com
 .ephemeralcounters.api.roblox.com
 .epimetheus.navigator.gmx.net
 .epitrack.com
@@ -5273,7 +5259,6 @@ error-tracking.megamarket.tech
 .event.northghost.com
 .event.platform.tunein.com
 .event.playground.ru
-.event.scimo.io
 .event.syndigo.cloud
 .event.tosspayments.com
 .event.tradedealer.ru
@@ -5435,7 +5420,6 @@ error-tracking.megamarket.tech
 .experience.contextly.com
 .experiment.pixverse.ai
 .explorads.com
-.explore-123.com
 .exponential.com
 .exposebox.com
 .ext.goguardian.com
@@ -5451,7 +5435,6 @@ error-tracking.megamarket.tech
 .extreme-dm.com
 .extreme-ip-lookup.com
 .extremetracking.com
-.extstat.info
 .eye.rd.services
 .eyein.com
 .eyeota.net
@@ -5473,7 +5456,6 @@ error-tracking.megamarket.tech
 .f11-ads.com
 .f164.sheltonherald.com
 .f361.wvtm13.com
-.f4cebacks.com
 .f703.twincities.com
 .f775.thehour.com
 .f793.inc.com
@@ -5502,7 +5484,6 @@ error-tracking.megamarket.tech
 .fanzhuang.net.cn
 .farflung-permission.com
 .farol.rogerle.com
-.fast-down.ru
 .fast-thinking.co.uk
 .fastcounter.de
 .fastlane.rubiconproject.com
@@ -5522,12 +5503,10 @@ error-tracking.megamarket.tech
 .fcmatch.google.com
 .fcs.ovh
 .fdluoxnn.com
-.fdolspwa.my
 .fe-go.letv.com
 .feast-events.guardianapis.com
 .feathr.co
 .featured.perfectionholic.com
-.feckurteg.net
 .federatedcompute-pa.googleapis.com
 .feedads.feedblitz.com
 .feedback-c.zijieapi.com
@@ -5547,7 +5526,6 @@ error-tracking.megamarket.tech
 .fido.xhamster.com
 .figureraisinupper.com
 .fiksu.com
-.fileescd.cfd
 .files.xtpag.top
 .filitrac.com
 .find-ip-address.org
@@ -5565,8 +5543,6 @@ error-tracking.megamarket.tech
 .fitlivelywhup.com
 .fivecdm.com
 .fixcounter.com
-.fixwap.net
-.flaegrudad.com
 .flagcounter.com
 .flairads.com
 .flash-counter.com
@@ -5588,7 +5564,6 @@ error-tracking.megamarket.tech
 .flurryad.com
 .flux-cdn.com
 .flux-g.com
-.fluxivetsknummus.cyou
 .fluxtech.ai
 .flx1.com
 .flxpxl.com
@@ -5640,7 +5615,6 @@ error-tracking.megamarket.tech
 .fpctraffic2.com
 .fpjs.io
 .fpnpmcdn.net
-.fpoyvjgdm.com
 .fprnt.com
 .fpt.commerce.adobe.com
 .fptls.com
@@ -5654,7 +5628,6 @@ error-tracking.megamarket.tech
 .free-counter.com
 .free-counters.co.uk
 .free-counters.net
-.free-website-hit-counters.com
 .freeadd.me
 .freebestgames2025.com
 .freebloghitcounter.com
@@ -5692,7 +5665,6 @@ error-tracking.megamarket.tech
 .fruitflan.com
 .fsuooh.cc
 .ftbpro.com
-.ftl5li6yv2x4tio8pum64x.rest
 .fubuki-umami.space
 .fueldeck.com
 .fuelx.com
@@ -5709,12 +5681,10 @@ error-tracking.megamarket.tech
 .fuse.ubs.com
 .fusedeck.net
 .fusestats.com
-.futureup.ru
 .fuziontech.net
 .fvalid.appsflyer.com
 .fwpixel.com
 .fxgate.baidu.com
-.fxlcvd.icu
 .fxltsbl.com
 .fxprime-popular.com
 .fyber.com
@@ -5741,7 +5711,6 @@ error-tracking.megamarket.tech
 .ga.getresponse.com
 .ga.watchesorbit.se
 .ga2.getresponse.com
-.gacela.eu
 .gaconnector.com
 .gadata.motorpresse.de
 .gadsme.com
@@ -5758,7 +5727,6 @@ error-tracking.megamarket.tech
 .gamingfun.me
 .ganalytics.live
 .ganon.yahoo.com
-.gapp1.com
 .garudakrakatau.com
 .gatag.uplus.co.kr
 .gate.datacaciques.com
@@ -5771,7 +5739,6 @@ error-tracking.megamarket.tech
 .gator.volces.com
 .gau.groobee.io
 .gaug.es
-.gbhozynxmyxos.online
 .gbotvisit.com
 .gc.newsweek.com
 .gc.zgo.at
@@ -5789,7 +5756,6 @@ error-tracking.megamarket.tech
 .gdt.qq.com
 .gdtimg.com
 .gecko.me
-.geede.info
 .geegad.com
 .geistm.com
 .gekko.spiceworks.com
@@ -5891,13 +5857,11 @@ error-tracking.megamarket.tech
 .gjapplog.ucweb.com
 .gjtrack.uc.cn
 .gjtrack.ucweb.com
-.gjxmcla.pro
 .gl-product-analytics.com
 .glamipixel.com
 .glance.inmobi.com
 .glassboxdigital.io
 .glbtracker.com
-.glidersreplume.qpon
 .global-report.ml.youngjoygame.com
 .global-sis.engagelab.com
 .global.appnext.com
@@ -5905,7 +5869,6 @@ error-tracking.megamarket.tech
 .globalsiteanalytics.com
 .globalstat.thehost.ua
 .globalwebindex.net
-.globalwoldsinc.com
 .globase.com
 .globel.co.uk
 .globlemath.com
@@ -5932,7 +5895,6 @@ error-tracking.megamarket.tech
 .gocp.stroeermediabrands.de
 .godfather.yorck.de
 .godhat.com
-.goi08150kh.com
 .goingup.com
 .gointhe.space
 .gojsmanager.com
@@ -5978,7 +5940,6 @@ google-analytics-suite.ozon.ru
 .gopjn.com
 .goshare-fleet-ads.s3.ap-southeast-1.amazonaws.com
 .gosquared.com
-.gostat.com
 .gostats.com
 .gostats.de
 .gostats.pl
@@ -6010,7 +5971,6 @@ google-analytics-suite.ozon.ru
 .great12.org
 .greatpuppydogs.com
 .greatviews.de
-.greekexternal.com
 .greenbids.ai
 .greentrafsa.com
 .gresrv.com
@@ -6040,7 +6000,6 @@ google-analytics-suite.ozon.ru
 .gsdk-va.bytegsdk.com
 .gsdk19-va.bytegsdk.com
 .gsecondscreen.com
-.gsecurecontent.com
 .gsght.com
 .gsimedia.net
 .gsitrix.com
@@ -6114,7 +6073,6 @@ google-analytics-suite.ozon.ru
 .gumgum.com
 .guq9.vente-unique.it
 .gusion.space
-.gusoclji.com
 .gvisit.com
 .gw-dv.vip
 .gw-usa-tracker.zmaticoo.com
@@ -6122,7 +6080,6 @@ google-analytics-suite.ozon.ru
 .gwmtracking.com
 .gwrtdp-tn690bfadt.tclclouds.com
 .gx-target-experiments-frontend-api.gx.nvidia.com
-.gynax.com
 .gyro-n.com
 .gz-data.com
 .gzads.com
@@ -6151,7 +6108,6 @@ google-analytics-suite.ozon.ru
 .h5log-api-dualstack.miyoushe.com
 .h689.nydailynews.com
 .ha-api.pushwoosh.com
-.hacx60.com
 .hairsromance.com
 .hakurei.cdnbo.org
 .halldata.com
@@ -6165,7 +6121,6 @@ google-analytics-suite.ozon.ru
 .harvester.cms.markiza.sk
 .harvester.hbpl.co.uk
 .harvester.hnonline.sk
-.hashing.win
 .hatmiso.net
 .hatoltd.com
 .haveamint.com
@@ -6181,7 +6136,6 @@ google-analytics-suite.ozon.ru
 .hbzjht.com
 .hc-analytics.idp.clogin.att.com
 .hc.uralweb.ru
-.headshot.monster
 .healte.de
 .health-metrics-api.setapp.com
 .health.flowplayer.com
@@ -6220,11 +6174,8 @@ google-analytics-suite.ozon.ru
 .hey.tanqueo.com
 .heymatic.com
 .heystaks.com
-.heyzap.com
 .hfgaw.online
-.hfisngksng.com
 .hgads.com
-.hhvhpxvuu.com
 .hi.hellobar.com
 .hibiki-track.logica.bz
 .hiconversion.com
@@ -6296,7 +6247,6 @@ google-analytics-suite.ozon.ru
 .hookspf.com
 .horizon-track.globo.com
 .horizon.globo.com
-.horsed44.com
 .host0y.cfd
 .host2y.cfd
 .host40x.cfd
@@ -6307,18 +6257,14 @@ google-analytics-suite.ozon.ru
 .hostip.info
 .hostk.cfd
 .hot-count.com
-.hot-dating-here.life
 .hotapi-va.isnssdk.com
 .hothomefuck.com
 .hotjar.com
 .hotjar.io
 .hotlog.ru
 .hotrank.com.tw
-.houseads-prod.elasticbeanstalk.com
 .houseads.ttpsdk.info
 .houston.advgo.net
-.hoxha.nieuwspaal.network
-.hpfkvr.icu
 .hq-tracking.qq.com
 .hq1.appsflyer.com
 .hrtya.com
@@ -6451,17 +6397,12 @@ google-analytics-suite.ozon.ru
 .ifacelog.iqiyi.com
 .ifactz.com
 .iframe.porndudegirls.com
-.ig65.vip
-.ig66.vip
-.ig67.vip
 .igaming.biz
 .igniterads.com
-.igrid.org
 .iguazu.doordash.com
 .ih1.fileforums.com
 .ihi.flowplayer.com
 .ihmonitor.luckincoffee.us
-.iiageq.com
 .iivt.com
 .iljmp.com
 .ilk10.az
@@ -6479,8 +6420,6 @@ google-analytics-suite.ozon.ru
 .imetrix.it
 .img-bss.csdn.net
 .img-x.jd.com
-.img.175532.com
-.img.911787.com
 .img.sct.eu1.usercentrics.eu
 .imghost.pics
 .imglnkc.com
@@ -6502,7 +6441,6 @@ google-analytics-suite.ozon.ru
 .impassableretainerexplained.com
 .impbid.com
 .impdsp.meituan.com
-.impresivedate.com
 .impreslvedate.com
 .impression.appsflyer.com
 .impression.link
@@ -6544,7 +6482,6 @@ google-analytics-suite.ozon.ru
 .inflectionpointmedia.com
 .influid.co
 .infocollect.dk
-.infohimatalk77.net
 .infolinks.com
 .infonest.top
 .informer.yandex.ru
@@ -6593,7 +6530,6 @@ google-analytics-suite.ozon.ru
 .insight.ucweb.com
 .insightera.com
 .insightgrit.com
-.insightjs.com
 .insightjs.org
 .insights-categorizer-noneu.truecaller.com
 .insights-collector.gog.com
@@ -6616,7 +6552,6 @@ google-analytics-suite.ozon.ru
 .instaread-ads.s3.amazonaws.com
 .instore.biz
 .int.akisinn.info
-.int.akisinn.me
 .int.akisinn.site
 .int.dewrain.life
 .int.dewrain.site
@@ -6625,14 +6560,11 @@ google-analytics-suite.ozon.ru
 .int.vaicore.store
 .int.vaicore.xyz
 .int.vlancaa.fun
-.int.vlancaa.site
 .intake-analytics.wikimedia.org
 .intake-logging.wikimedia.org
 .intake-lr.com
-.intarget.ru
 .inte.sogou.com
 .inte.sogoucdn.com
-.integral-marketing.com
 .integrations-itbl.co
 .integrations.syncmedia.io
 .intelli-direct.com
@@ -6738,7 +6670,6 @@ google-analytics-suite.ozon.ru
 .itop.cz
 .itrackerpro.com
 .itracking.ikameglobal.com
-.itrustzone.site
 .iv-datatracker.spx.shopee.sg
 .iv.hautboyhellen.com
 .ivcbrasil.org.br
@@ -6749,7 +6680,6 @@ google-analytics-suite.ozon.ru
 .iwad.cachefly.net
 .iwanad.baidu.com
 .iwebtrack.com
-.iwstats.com
 .iyes.youku.com
 .iyi.net
 .izea.com
@@ -6761,7 +6691,6 @@ google-analytics-suite.ozon.ru
 .j.mrpdata.net
 .j.northbeam.io
 .j.uralweb.ru
-.j0v36abmdj.execute-api.us-east-1.amazonaws.com
 .j178.wmur.com
 .j198.registercitizen.com
 .j282.thetimes-tribune.com
@@ -6785,12 +6714,9 @@ google-analytics-suite.ozon.ru
 .jdoqocy.com
 .jdvzwpsfnjphs.com
 .jentii.online
-.jfvnerukf.it.com
 .jg.wensixuetang.com
-.jg1668.com
 .jg7y.quizlet.com
 .jgstny.com
-.jhu8u9.pro
 .jiankongbao.com
 .jicypigra.com
 .jijihy01.cfd
@@ -6824,7 +6750,6 @@ google-analytics-suite.ozon.ru
 .jp1media.com
 .jpaasne.e.shifen.com
 .jpush.io
-.jpvire.com
 .jqsstwk8o2.babyparadise.dk
 .js-agent.newrelic.com
 .js-collector.icewood.net
@@ -6845,8 +6770,6 @@ google-analytics-suite.ozon.ru
 .js.xz6d.com
 .jscdn.yieldbird.com
 .jscdndel.com
-.jsckjqr.com
-.jscounter.com
 .jsecoin.com
 .jsfilecdn.com
 .jsonads.upnerd.net
@@ -6857,7 +6780,6 @@ google-analytics-suite.ozon.ru
 .jtracking.lulusoft.com
 .jubbie.de
 .juicyads.com
-.jumpfiledoor.click
 .junbi-tracker.com
 .juneworewyjyna.com
 .justad.mobi
@@ -6867,7 +6789,6 @@ google-analytics-suite.ozon.ru
 .justuno.com
 .jwmstats.com
 .jwpltx.com
-.jybsb9oyss.com
 .jzq915.playmobil.com
 .jzt.jd.com
 .k-analytix.com
@@ -6897,7 +6818,6 @@ google-analytics-suite.ozon.ru
 .kataweb.it
 .kayzen.io
 .kctag.net
-.kcwcohcmsotlsyn.com
 .kdmupcsngkdoz.website
 .kdnvieos.my
 .kdpic.pchome.com.tw
@@ -6929,7 +6849,6 @@ google-analytics-suite.ozon.ru
 .kiwihk.net
 .kjbeseujnss.com
 .kjetdxtcammhc.com
-.kjfmvnuri.click
 .klert.com
 .klickly.com
 .klik.nrc.nl
@@ -6943,7 +6862,6 @@ google-analytics-suite.ozon.ru
 .kobel.services
 .kochava.com
 .kok.eroterest.net
-.kolsh.cn
 .komoona.com
 .komtrack.com
 .kooappslogs.com
@@ -6952,17 +6870,13 @@ google-analytics-suite.ozon.ru
 .koukoku.red
 .kqzyfj.com
 .kraken.rambler.ru
-.krbulhb.com
 .kropka.onet.pl
-.krt.asycxtz.cn
 .krum.vsct.fr
 .krutilka.net
 .krxd.net
 .ksks2.sportsonline.top
-.ktrackdata.com
 .kts.visitstats.com
 .ku1f68z792.rblbornholm.dk
-.ku7v49qghpkytrk537er.rest
 .kueezrtb.com
 .kujsc5.ru
 .kummelsmytilid.cfd
@@ -6973,7 +6887,6 @@ google-analytics-suite.ozon.ru
 .kuyun.com
 .kvaedit.site
 .kw0xlh4wig.com
-.kyemnphpymnyv.website
 .kzeaxmzil.in
 .l.da-te.jp
 .l.ffsagami.com
@@ -7017,9 +6930,7 @@ google-analytics-suite.ozon.ru
 .lacunads.com
 .ladsp.com
 .ladsp.jp
-.lafacw.xyz
 .lahar.com.br
-.lajeshuru.pro
 .lake.joongang.co.kr
 .lake.studydrive.net
 .lamp-shade.net
@@ -7081,8 +6992,6 @@ google-analytics-suite.ozon.ru
 .lgecokr.api.useinsider.com
 .lgforbes.akamaized.net
 .lgrckt-in.com
-.lgvlbd.icu
-.lh1dki82.com
 .lhe-beacon.team-rec.jp
 .lhinsights.com
 .liadm.com
@@ -7139,13 +7048,11 @@ google-analytics-suite.ozon.ru
 .livetrafficfeed.com
 .livewebstats.dk
 .lk.vectoranalytics.ru
-.lkqivtsnfvriw.website
 .lloogg.com
 .lltrck.com
 .lma.npaw.com
 .lmadps.jp
 .lmepbq.com
-.lmj8i.pro
 .lms.roblox.com
 .lndata.com
 .lndpy.com
@@ -7163,7 +7070,6 @@ google-analytics-suite.ozon.ru
 .loc.sexymilfspics.com
 .localbitcoins.com
 .localytics.com
-.location.cyou
 .location.dynabic.com
 .lockview.cn
 .loft-analytics.gtmcapital.com.br
@@ -7214,11 +7120,9 @@ log-sdk.gifshow.com
 .log.bandi.so
 .log.baomoi.com
 .log.bloodppressure.info
-.log.bloodsugars.live
 .log.bunjang.co.kr
 .log.calomeal.com
 .log.classting.com
-.log.cleandesigner.live
 .log.cleanertoolboxonline.live
 .log.cleanerwish.live
 .log.cleansweepplu.com
@@ -7328,7 +7232,6 @@ log-sdk.gifshow.com
 .log.stickflow.xyz
 .log.strawpoll.com
 .log.strm.yandex.ru
-.log.suddenclean.com
 .log.sweepycleanplus.com
 .log.t-chat.vip
 .log.talkie-ai.com
@@ -7339,7 +7242,6 @@ log-sdk.gifshow.com
 .log.tosspayments.com
 .log.tpns.gz2.tencent.com
 .log.tpns.tencent.com
-.log.trackingio.com
 .log.trend.rankify.best
 .log.ttbc-hcm.gov.vn
 .log.ultimatecleaner.pro
@@ -7461,7 +7363,6 @@ log5-applog.fqnovel.com
 .logs.gaana.com
 .logs.getfiddler.com
 .logs.gshopper.com
-.logs.insight.rapid7.com
 .logs.ironsrc.mobi
 .logs.mezmo.com
 .logs.nebulahoroscope.com
@@ -7492,23 +7393,19 @@ log5-applog.fqnovel.com
 .logz.ru
 .logz.tekiusa.com
 .lolostan.com
-.longansabortionrusin.com
 .longertail.pl
 .look-at.keyameleon.app
 .look.flowln.com
 .look.kfiopkln.com
 .lookery.com
 .lookfornews.net
-.lookit.cz
 .lookmy.info
 .looksmartppc.com
 .loopfuse.net
 .loopmeedge.net
-.loowhujoom.net
 .lopley.com
 .lordhq.biz
 .lordoftheentertainingostriches.com
-.los.2hisnd.com
 .losecounter.de
 .losstrack.com
 .loxodo-analytics.ext.nile.works
@@ -7571,10 +7468,7 @@ loyalnost-adv.ozon.ru
 .m.aty.sohu.com
 .m.ercos.cn
 .m.gemhog.com
-.m.m216j.cn
-.m.nanyangqiaoxiang.cn
 .m.privatesportshop.es
-.m.qhxcdmfj.cn
 .m.rape.ing
 .m.snitchmate.com
 .m.stat2k8y.top
@@ -7615,7 +7509,6 @@ loyalnost-adv.ozon.ru
 .mainclc.com
 .mainting-minues.xyz
 .maio.jp
-.malikiresids.com
 .maliva-mcs.byteoversea.com
 .malog.byapps.co.kr
 .mamka.aviasales.ru
@@ -7625,7 +7518,6 @@ loyalnost-adv.ozon.ru
 .maniteka.com
 .mantis-awx.com
 .manus-analytics.com
-.map-s.online
 .maper.info
 .maphuahin.com
 .maploco.com
@@ -8552,7 +8444,6 @@ marketplace-sentry.wb.ru
 .max-adserv.com
 .max21.info
 .maxesads.com
-.maxesads.ru
 .maxtracker.net
 .maxwell.france.tv
 .maxymiser.com
@@ -8582,7 +8473,6 @@ mc.yandex.net
 .mcs.tiktokw.us
 .mcs.zijieapi.com
 .mcs16-normal-us-ttp.capcutapi.us
-.mdfsbn.com
 .mdhv.io
 .mds.nipa.co.th
 .mdstats.info
@@ -8610,7 +8500,6 @@ mc.yandex.net
 .mediaarmor.com
 .mediacpc.com
 .mediad.co.jp
-.mediadstream.com
 .mediagauge.com
 .mediago.io
 .medialand.ru
@@ -8658,7 +8547,6 @@ mc.yandex.net
 .mercu-wgp.com
 .mercury.books.com.tw
 .mercury.coupang.com
-.mernrza.com
 .message-hub-svc.usw2.cordial.com
 .mesure.ad-works.fr
 .metalyzer.com
@@ -8769,7 +8657,6 @@ metrics.21-school.ru
 .metrics.viqeo.tv
 .metrics.washingtonpost.com
 .metrics0.com
-.metricsdirect.com
 .metricskey.com
 .metricslinks.com
 .metricswave.com
@@ -8895,7 +8782,6 @@ metrics.21-school.ru
 .mob2.bpt.apprevork.com
 .mob2.cactus-bp.com
 .mob2.healthapplines.com
-.mob2.healthtrackergroup.com
 .mob2.musicgostudio.com
 .mob2.mymusic2025.com
 .mob2.welltastic-app.com
@@ -8905,7 +8791,6 @@ metrics.21-school.ru
 .mobads-logs.bcebos.com
 .mobads-pre-config.cdn.bcebos.com
 .mobads.baidu.com
-.mobalyzer.net
 .mobclix.com
 .mobee2.jp
 .mobfox.com
@@ -8991,12 +8876,10 @@ metrics.21-school.ru
 .montelena.auction.co.kr
 .montelena.gmarket.co.kr
 .montmena.top
-.moofoonepaw.com
 .moonlighthathel.org
 .mopinion.com
 .mopub-win-us-east.bksn.se
 .mopub.com
-.more-data.ru
 .more-followers.com
 .moreusers.info
 .morevisits.info
@@ -9017,21 +8900,18 @@ metrics.21-school.ru
 .mousestats.com
 .mousetrace.com
 .movable-ink-6710.com
-.movies-flix.club
 .movies-watch-time.club
 .moviesflix4k.work
 .mp-gb-sdklog.kurogames.net
 .mp.cwtv.com
 .mp.imgur.com
 .mp.theepochtimes.com
-.mp3king.club
 .mparticle.com
 .mpartner.digital
 .mpc.nicequest.com
 .mpecom-analyticevents-prod.boyner.com.tr
 .mpianalytics.com
 .mplxtms.com
-.mpraven.org
 .mpstat.us
 .mpush.qq.com
 .mqqad.html5.qq.com
@@ -9047,7 +8927,6 @@ metrics.21-school.ru
 .ms.vk.com
 .ms.vk.ru
 .msads.net
-.mscs.svaeuzh.cn
 .msg-intl.qy.net
 .msg-na.hismarttv.com
 .msg.71.am
@@ -9063,7 +8942,6 @@ metrics.21-school.ru
 .msite.baidu.com
 .msmetrics.ws.sonos.com
 .msp.newsbreak.com
-.mssdk-boot.cpacutapi.com
 .mssdk-sg.byteoversea.com
 .mssdk-va.byteoversea.com
 .mssdk.bytedance.com
@@ -9129,7 +9007,6 @@ metrics.21-school.ru
 .myfastcounter.com
 .myiads.com
 .mymap.icu
-.mymap.quest
 .mynewcounter.com
 .myntelligence.com
 .myomnistar.com
@@ -9138,7 +9015,6 @@ metrics.21-school.ru
 .myreferer.com
 .myreqdcompany.com
 .myseostats.com
-.mysitetraffic.net
 .mysocialpixel.com
 .mystat-in.net
 .mystat.hu
@@ -9167,7 +9043,6 @@ metrics.21-school.ru
 .n0611.com
 .n152adserv.com
 .n475.pilotonline.com
-.n55ylc001.vip
 .n6pwo7whs2.com
 .n730.timesunion.com
 .n818.timesherald.com
@@ -9178,7 +9053,6 @@ metrics.21-school.ru
 .nalook.com
 .namebrain.org
 .nanigans.com
-.nao.kagane.to
 .nasimobi.com
 .native-log-collect.gryphline.com
 .native.ai
@@ -9188,7 +9062,6 @@ metrics.21-school.ru
 .natpal.com
 .naturaltracking.com
 .navdmp.com
-.nave.foone.com.br
 .navegg.com
 .naverpa-phinf.pstatic.net
 .navilytics.com
@@ -9206,7 +9079,6 @@ metrics.21-school.ru
 .ndct-data.video.iqiyi.com
 .ndg.io
 .nearbyad.com
-.neatstats.com
 .nedstatbasic.net
 .nehalist.io
 .nelo2-col.linecorp.com
@@ -9224,7 +9096,6 @@ metrics.21-school.ru
 .netagent.cz
 .netapm.music.163.com
 .netapplications.com
-.netavenir.com
 .netbiscuits.net
 .netclickstats.com
 .netcoresmartech.com
@@ -9232,7 +9103,6 @@ metrics.21-school.ru
 .netcrew-analysis.jp
 .netdeal.com.br
 .netdebit-counter.de
-.netflame.cc
 .netgraviton.net
 .netmarbleslog.netmarble.com
 .netminers.dk
@@ -9263,7 +9133,6 @@ new-adv.ozon.ru
 .newlog.overwolf.com
 .newmedia.az
 .newrevive.detik.com
-.newrrb.bid
 .news-app-events.apple.com
 .news-cdn.site
 .news-events.apple.com
@@ -9284,7 +9153,6 @@ new-adv.ozon.ru
 .ng.virgul.com
 .ngacm.com
 .ngastatic.com
-.ngmco.net
 .nhgmymxth.com
 .nicelymodulo.com
 .nickhel.com
@@ -9295,21 +9163,18 @@ new-adv.ozon.ru
 .ninestats.com
 .ninja.data.olxcdn.com
 .ninja.onap.io
-.njhlvz.icu
 .njoevqi1nx.hockerty.com
-.nkdccsiwixvzj.world
 .nkdyzf.com
 .nkis.nikkei.com
 .nlog.instajob.ai
 .nlog.shinhan.com
 .nmetrics.samsung.com
+.nmgassets.com
 .nmrodam.com
 .nmtracking.netflix.com
-.nmxcvnue.it.com
 .noa.yahoo.com
 .nocodelytics.com
 .noibu.com
-.noodshare.pics
 .noonewillshop.com
 .noowho.com
 .nordicresearch.com
@@ -9341,12 +9206,10 @@ new-adv.ozon.ru
 .nst.trex.media
 .nstracking.com
 .nt-stream-log.profilepassport.jp
-.nta1vb6cdlrl.com
 .ntlab.org
 .ntracker-collector.naver.com
 .ntus.bidease.com
 .ntvk1.ru
-.nuclearads.com
 .nugh2om.txxx.com
 .numbers.md
 .numerino.cz
@@ -9362,7 +9225,6 @@ new-adv.ozon.ru
 .nzydzsw.com
 .o2o.api.xiaomi.com
 .o333o.com
-.o365diagtelemetry.trafficmanager.net
 .o398.trumbulltimes.com
 .o5ei2c69bm.centroabb.com
 .oadz.com
@@ -9370,9 +9232,9 @@ new-adv.ozon.ru
 .ob.cheqzone.com
 .ob.esnlocco.com
 .ob.leap.app
-.obnoljac.com
 .obs.forseasky.com
 .obs.mts.ru
+.observability.x5.ru
 .observare.de
 .observerapp.com
 .obseu.netgreencolumn.com
@@ -9390,18 +9252,14 @@ new-adv.ozon.ru
 .odoscope.com
 .odtrtadl.com
 .ofbtrorzo.in
-.ofd.meng-an.cn
-.offclaydolon.com
 .offer-extensions.com
 .offer-go.com
 .offermatica.com
-.offerreality.com
 .offerstrategy.com
 .offerwall-adnative.com
 .offerwall.yandex.net
 .officialkmspico.com
 .ofroztlmyo.in
-.og.zyzjpx.cn
 .ogads-pa.clients6.google.com
 .ogt.jp
 .ogury.co
@@ -9413,7 +9271,6 @@ new-adv.ozon.ru
 .ojrq.net
 .ok88okg.infinityscans.net
 .okbp.xyz
-.okloib88.com
 .okr.sbdv.ru
 .okt.to
 .oktopost.com
@@ -9453,7 +9310,6 @@ new-adv.ozon.ru
 .onelink.appsflyer.com
 .onelink.me
 .onelinksmartscript.appsflyer.com
-.onemediawork.com
 .onemob.mobi
 .onergogogo.com
 .onesignal.com
@@ -9543,7 +9399,6 @@ openai.qualtrics.com
 .otik.de
 .otl.minefun.io
 .otoshiana.com
-.ouiokaq.top
 .ournet-analytics.com
 .ourstats.de
 .outbanner.hu.co.kr
@@ -9619,7 +9474,6 @@ p6-ad-sign.byteimg.com
 .p644.thereporter.com
 .p769.wgal.com
 .p7cloud.net
-.p7tycr5jcw42r2pflvo7.cfd
 p9-ad-sign.byteimg.com
 .pa-cd.com
 .pa-oa.com
@@ -9685,7 +9539,6 @@ p9-ad-sign.byteimg.com
 .pappagallu.onefootball.com
 .paradise1972.com
 .parameter.dk
-.parcelconsists.com
 .paripartner.com
 .parklogic.com
 .parrable.com
@@ -9723,7 +9576,6 @@ p9-ad-sign.byteimg.com
 .pbd.yahoo.com
 .pbjs-stream.bydata.com
 .pbjs.sskzlabs.com
-.pbl3citto.com
 .pblog-vmap.getpublica.com
 .pbmp.ali213.net
 .pbox.photobox.de
@@ -9777,7 +9629,6 @@ p9-ad-sign.byteimg.com
 .perr.l-err.biz
 .perseus-productanalytics.deliveryhero.net
 .persianstat.com
-.persianstat.ir
 .personyze.com
 .pertholin.com
 .perzonalization.com
@@ -9828,9 +9679,7 @@ p9-ad-sign.byteimg.com
 .pi-stats.com
 .pi.ispot.tv
 .pic-stash.com
-.pichost.pics
 .piclick.kr
-.picshost.pics
 .pimlog.baidu.com
 .pimpmypr.de
 .ping.fastsimon.com
@@ -9855,7 +9704,6 @@ p9-ad-sign.byteimg.com
 .pippio.com
 .piratepc.net
 .pirsch.io
-.pithyiwgz.top
 .piwik.agglo-larochelle.fr
 .piwik.astiga.com
 .piwik.bistum-essen.de
@@ -9894,12 +9742,12 @@ p9-ad-sign.byteimg.com
 .pixel-conversion.apps.seabroadnet.com
 .pixel-frontend.avito.ru
 .pixel-img.com
+.pixel-pinger.aistrm.net
 .pixel-see.com
 .pixel-static.spotify.com
 .pixel.1und1.de
 .pixel.4pcdn.de
 .pixel.ad
-.pixel.admobclick.com
 .pixel.anyclip.com
 .pixel.aws.pfnetwork.net
 .pixel.barion.com
@@ -9964,7 +9812,6 @@ pixel.yandex.com
 .pixelcounter.marca.com
 .pixeleze.com
 .pixelhere.com
-.pixelinteractivemedia.com
 .pixelpluses.com
 .pixelpop.co
 .pixelrevenue.com
@@ -10056,17 +9903,14 @@ pixel.yandex.com
 .plush-abuse.com
 .plw6buurmlxhrlkm6wy3uk7cia0mprkq.lambda-url.ap-south-1.on.aws
 .plxnt.com
-.pm.poqwua.cn
 .pm.redbull.com
 .pm0.net
 .pmir.3g.qq.com
 .pn.ybp.yahoo.com
-.pngme.ru
 .pntra.com
 .pntrac.com
 .pntrs.com
 .pnwrs5xz.click
-.pnzekbgdcsumd.com
 .po.ponant.com
 .pob-mob2.websearchbrowser.com
 .pocitadlo.cz
@@ -10095,7 +9939,6 @@ pixel.yandex.com
 .popclck.org
 .popsample.com
 .popt.in
-.poptival.com
 .populr.me
 .popupplus.ir
 .poqup.com
@@ -10125,7 +9968,6 @@ pixel.yandex.com
 .postitial.com
 .postmedia-ai.wehaacdn.com
 .postmedia.app
-.postut.cn
 .powderencouraged.com
 .power.adhacker.online
 .powerbiz.co
@@ -10161,7 +10003,6 @@ pixel.yandex.com
 .prebid.scope3.com
 .prebid.tapatalk.com
 .precisioncounter.com
-.precoxwurzels.qpon
 .predataclient.b-cdn.net
 .predicta.net
 .predictivadnetwork.com
@@ -10174,7 +10015,6 @@ pixel.yandex.com
 .presage.io
 .presco.ai
 .presentationtracking.netflix.com
-.pressizer.net
 .prettytube.net
 .preview-collector.scopely.io
 .prime-ever.com
@@ -10193,7 +10033,6 @@ pixel.yandex.com
 .pro100news.ru
 .proclivitysystems.com
 .prod-analytics.royal.drmgms.com
-.prod-blocking.workers.dev
 .prod-clientlog.fastly.newssuite.sinfony.ne.jp
 .prod-collector.bigbasket.com
 .prod-mhaa.mhtr.be
@@ -10209,7 +10048,6 @@ pixel.yandex.com
 .prod.us-east-1.cxm-bcn.publisher-services.amazon.dev
 .prodalet.ru
 .prodmp.ru
-.productdownload.pro
 .productsup.com
 prodvizhenie-adv.ozon.ru
 .proext.com
@@ -10224,10 +10062,10 @@ prodvizhenie-adv.ozon.ru
 .programmatica.com
 .projecta-common-1258344701.file.myqcloud.com
 .projectsunblock.com
-.prologguisedputid.qpon
 .promclickapp.biz
 .promediaspace.my
 .promo-images.ttpsdk.info
+.promo-sp.com
 .promo.evvnt.com
 .promolayer.io
 .promoted.sndcdn.com
@@ -10241,7 +10079,6 @@ prodvizhenie-adv.ozon.ru
 .propeller-tracking.com
 .props.id
 .prospecteye.com
-.protect-myphone.com
 .protectcrev.com
 .protected-api.branch.io
 .protected-by.clarium.io
@@ -10298,7 +10135,6 @@ prodvizhenie-adv.ozon.ru
 .pulsar.ebay.com
 .pulse.abuniverse.com
 .pulse.ftools.fluege.de
-.pulse.neurostreamlink10.cfd
 .pulse.perfmetrics.netflix.com
 .pulse.rasmlabs.com
 .pulselog.com
@@ -10315,7 +10151,7 @@ prodvizhenie-adv.ozon.ru
 .pushd.netky.tech
 .pushfilefind.click
 .pushpad.xyz
-.pusqfnqjeekvd.website
+.pv-track.pxtrkapp.com
 .pv-track.venatus.com
 .pv.dakawm.cc
 .pv.datacaciques.com
@@ -10347,9 +10183,7 @@ prodvizhenie-adv.ozon.ru
 .pxl.retaku.net
 .pxlctl.elpais.com
 .pxx.tnklrs.cn
-.pymx5.com
 .pyxis.atp.fox
-.pzaawtgujvim.com
 .pzapi-nb.com
 .pzd.rakuten.co.jp
 .q-counter.com
@@ -10411,7 +10245,6 @@ questions-adv.ozon.ru
 .qwapi.com
 .qwfh39851jtfvkurf21hf.com
 .qwooxrmixmzi.com
-.qxaz2xcw.com
 .qxif497o6q61e2nep.cyou
 .qxwoiv.com
 .qzlog.com
@@ -10441,7 +10274,6 @@ r1.mail.ru
 .r255.wmtw.com
 .r2d2.aotter.net
 .r451.jamanetwork.com
-.r528e.cn
 .r541.houstonchronicle.com
 .r566.timescall.com
 .r7ls.net
@@ -10481,7 +10313,6 @@ r1.mail.ru
 .rapidcounter.com
 .rapidfire.cc
 .rapidlinkhub.click
-.rapidstats.net
 .rapidtrk.net
 .rat.rakuten.co.jp
 .ratel-ad.com
@@ -10530,7 +10361,6 @@ r1.mail.ru
 .receiver.habby.mobi
 .reco.target2sell.com
 .recommender.jp
-.recordedfuseexecuted.com
 .recoset.com
 .recruitbox.media.iid.jp
 .recs.atgsvcs.com
@@ -10538,19 +10368,15 @@ r1.mail.ru
 .recv-entry.tbs.co.jp
 .recv-jnn.tbs.co.jp
 .recv.tbs.co.jp
-.red-swimming.com
 .red12flyw2.site
 .redcounter.net
-.redetaailshilet.com
 .redichat.com
 .redirectvoluum.com
 .redistats.com
-.redstatcounter.com
 .redtram.com
 .reedbusiness.net
 .referer.org
 .referer.pixplug.in
-.referforex.com
 .referrer.disqus.com
 .referrer.website
 .refersion.com
@@ -10590,7 +10416,6 @@ reklama.mail.ru
 .relmaxtop.com
 .remarketstats.com
 .remehealth.net
-.renrenkanpian.com
 .rentracks.jp
 .rep0pkgr.com
 .repdata.usatoday.com
@@ -10614,7 +10439,6 @@ report.ap.yandex-net.ru
 .report.tencentmusic.com
 .report2.iciba.com
 .reporting-api.gannettinnovation.com
-.reportions.club
 .reportmyads.com
 .reports.koalametrics.com
 .reports.omegacommerce.com
@@ -10700,12 +10524,10 @@ report.ap.yandex-net.ru
 .robin-flow.com
 .rocks.io
 .rodexchange.com
-.roewnand.biz
 .roiservice.com
 .roku-beacons.xumo.com
 .rollgosize.com
 .rollingcounters.com
-.roosterfirework.com
 .ropeshippingcatchy.com
 .ropsumemu.com
 .roselip-fetish.com
@@ -10722,7 +10544,6 @@ report.ap.yandex-net.ru
 .rrss.abc.es
 rs.mail.ru
 .rs.sinajs.cn
-.rs0.co.uk
 .rs6.net
 .rsptkogqvascs.site
 .rsra-ph.cdn-fileserver.com
@@ -10806,14 +10627,12 @@ rtlog5-applog.fqnovel.com
 .runative-syndicate.com
 .rusty-heartbeat.services.ps.axelspringer.de
 .rutarget.ru
-.ruuaqkw.com
 .rva.outbrain.com
 .rvgfc.com
 .rvmessage.online
 .rvv.emol.com
 .ry6wy3dr62usd0fnicfk.com
 .ryrv0j.greenbeanbuddy.com
-.rz261.cn
 .rztrkr.com
 .s-ad.rmp.rakuten.co.jp
 .s-adashx.ut.youku.com
@@ -10837,7 +10656,6 @@ rtlog5-applog.fqnovel.com
 .s.clim94.fr
 .s.conyak.com
 .s.deepl.com
-.s.dt6ycu.com
 .s.filmcraft.online
 .s.frida.vse42.ru
 .s.gofile.io
@@ -10961,7 +10779,6 @@ rtlog5-applog.fqnovel.com
 .sci.intuit.com
 .sciencerevenue.com
 .sclick.baidu.com
-.scmn0di.com
 .scollect.17173.com
 .scorecardresearch.com
 .scounter.rambler.ru
@@ -11002,16 +10819,13 @@ rtlog5-applog.fqnovel.com
 .sdk.adtiming.com
 .sdk.airbridge.io
 .sdk.appsflyer.com
-.sdk.conscent.in
 .sdk.mrf.io
 .sdk.optimove.net
 .sdk.out.usbla.net
 .sdk.starbolt.io
-.sdk.stats-locations.com
 .sdkapi-prod.dfinery.ai
 .sdkc.vervegroupinc.net
 .sdkclick.mobile.sina.cn
-.sdks.stats-locations.com
 .sdkv2.imaginationunwired.com
 .sdnstatistic.com
 .sdqoi2d.com
@@ -11025,7 +10839,6 @@ rtlog5-applog.fqnovel.com
 .searchfeed.com
 .searchignite.com
 .searchmarquis.com
-.searchplow.com
 .sec.webeyez.com
 .secure-analytics.com
 .secure-wa-na.unileversolutions.com
@@ -11114,7 +10927,6 @@ sentry.x5.ru
 .seomoz.org
 .seoparts.com
 .seoparts.net
-.sepyra.com
 .serie-vostfr.com
 .serious-partners.com
 .sersh.com
@@ -11144,7 +10956,6 @@ sentry.x5.ru
 .services.wetek.com
 .serving-sys.com
 .servustats.com
-.sesehj110.sbs
 .session.timecommerce.net
 .sessioncam.com
 .sessionm.com
@@ -11162,7 +10973,6 @@ sentry.x5.ru
 .sfp.safe.baidu.com
 .sftrack.searchforce.net
 .sg-public-data-api.hoyoverse.com
-.sg.log.ulivetv.net
 .sgali-mcs.byteoversea.com
 .sgmcdn.racingpost.com
 .sgmnt.beacons.ai
@@ -11222,7 +11032,6 @@ sentry.x5.ru
 .sharpspring.com
 .shealth-analytics-api.samsunghealth.com
 .sheeme.com
-.sheilaqeb.com
 .shepherd.ff.avast.com
 .sherlock-events-sampler.ebay.com
 .shgcdn3.com
@@ -11246,8 +11055,6 @@ sentry.x5.ru
 .shoplytics.com
 .shopnetic.com
 .shoppingads.cn
-.shouldercommandmentlimitless.com
-.shrekis.life
 .shrinktheweb.com
 .shtrack.kingsoft.jp
 .shuzilm.cn
@@ -11264,7 +11071,6 @@ sentry.x5.ru
 .signals.carrefoursa.com
 .signifyd.com
 .signup-way.com
-.sikncs.com
 .silimbompom.com
 .silvermob.com
 .silverpop.com
@@ -11346,7 +11152,6 @@ sentry.x5.ru
 .smart-digital-solutions.com
 .smart-ip.net
 .smart-placements-sdk.ex.co
-.smart-redirecting.com
 .smart.idmnet.pl
 .smartcallback.ru
 .smartcard.apps.coloros.com
@@ -11358,11 +11163,9 @@ sentry.x5.ru
 .smartmnews.pro
 .smartnews-ads.com
 .smartocto.com
-.smartoffer.site
 .smartracker.net
 .smarttag.rubiconproject.com
 .smartytouch.co
-.smartzonessva.com
 .smatr.net
 .smb-ecommerce-upsell.rokt.com
 .smct.co
@@ -11382,7 +11185,6 @@ sentry.x5.ru
 .smetrics.sbs.com.au
 .smetrics.uhc.com
 .smilered.com
-.smileyhost.net
 .smind.hr
 .smog.gentlecork.com
 .smp.tus.ac.jp
@@ -11571,7 +11373,6 @@ sentry.x5.ru
 .speedybytes.cfd
 .speee-ad.akamaized.net
 .spelar.org
-.spellsalsa.com
 .spicyrtb.com
 .spider-mich.com
 .spider-tracker.xiaohongshu.com
@@ -11687,7 +11488,6 @@ srch-telemeter10.g.smailru.net
 .sst.wuestenrot.de
 .sst.yousty.ch
 .ssts.adsxpress.de
-.st-5cva8vttppvjafpc7jvj.kodik.biz
 .st-fly.b-cdn.net
 .st.autohaus-golbeck.de
 .st.dynamicyield.com
@@ -11724,12 +11524,10 @@ stacks.vk-portal.net
 .stat.airdroid.com
 .stat.alibaba.com
 .stat.alloha.tv
-.stat.apfgexfusion.com
 .stat.aporntv.com
 .stat.arzamas.academy
 .stat.botdetector.ru
 .stat.chinauscargo.com
-.stat.clickfrog.ru
 .stat.cncenter.cz
 .stat.dealtime.com
 .stat.doktorarbeit-ghostwriter.de
@@ -11791,7 +11589,6 @@ stacks.vk-portal.net
 .stat24.meta.ua
 .stat24.ru
 .statad.ru
-.statafun.ru
 .statclick.nate.com
 .statcollector.sidearmsports.com
 .statcounterfree.com
@@ -11834,8 +11631,6 @@ stacks.vk-portal.net
 .statistic.xiaoxiezi886.cn
 .statistic.yzyc.org
 .statistical-report.djiservice.org
-.statistiche-free.com
-.statistiche-web.com
 .statistiche.it
 .statistiche.openzampa.it
 .statistichegratis.net
@@ -11885,7 +11680,6 @@ stacks.vk-portal.net
 .statlytic.net
 .statok.net
 .statowl.com
-.statpipe.ru
 .stats-001.easybuild.website
 .stats-001.sitiosimple.com
 .stats-a.maxthon.com
@@ -11932,7 +11726,6 @@ stacks.vk-portal.net
 .stats.avalu.se
 .stats.avendox.io
 .stats.avg.com
-.stats.aviaeuro.com
 .stats.avisboost.ch
 .stats.avito.ru
 .stats.avv.nu
@@ -12216,7 +12009,6 @@ stats.dev.telega.info
 .stats.opoloo.de
 .stats.osnovia.com
 .stats.otempo.com.br
-.stats.overhyped.pro
 .stats.packetloss.wtf
 .stats.paieapaie.fr
 .stats.pandora.com
@@ -12280,12 +12072,10 @@ stats.dev.telega.info
 .stats.sdk.banuba.net
 .stats.searchftps.net
 .stats.searchftps.org
-.stats.seotraff.team
 .stats.septum.id
 .stats.sg-light-edge.com
 .stats.sgdinternal.com
 .stats.sharenet.co.za
-.stats.shiftfed.com
 .stats.shopify.com
 .stats.shortformkit.com
 .stats.sifabric.si
@@ -12429,7 +12219,6 @@ stats.telega.info
 .statsrely.com
 .statssheet.com
 .statsw.com
-.stattooz.com
 .stattrax.com
 .statun.com
 .statuncore.com
@@ -12442,7 +12231,6 @@ stats.telega.info
 .steadfastsystem.com
 .stealth.nl
 .steelhousemedia.com
-.stellaservice.com
 .stg-apigw.samsungdmroute.com
 .stg-data-collector.playbuzz.com
 .stg.hutanwakaf.org
@@ -12462,7 +12250,6 @@ stats.telega.info
 .stormcontainertag.com
 .stormiq.com
 .storystack.com
-.stpmgo.com
 .stracker.rmg.ru
 .strands.com
 .stream-log.profilepassport.jp
@@ -12540,7 +12327,6 @@ stats.telega.info
 .sync.getpublica.com
 .sync.gonet-ads.com
 .sync.inmobi.com
-.sync.morgdm.ru
 .sync.opendsp.ru
 .sync.outbrain.com
 .syncbm.com
@@ -12552,7 +12338,6 @@ stats.telega.info
 .sysmon.kakaku.com
 .sysomos.com
 .system-debug-1.b-cdn.net
-.szsmtk.com
 .szubtepzaka.com
 .t-ak.hulu.com
 .t-dsp.pinduoduo.com
@@ -12566,7 +12351,6 @@ stats.telega.info
 .t.adbr.io
 .t.adcell.com
 .t.adclr.jp
-.t.adii.se
 .t.adlpo.com
 .t.adrili.com
 .t.adx.opera.com
@@ -12584,11 +12368,9 @@ stats.telega.info
 .t.boisehousekeepers.com
 .t.briandoylewealth.com
 .t.bunnyinvoice.com
-.t.c-rtb.com
 .t.calven.ai
 .t.campercan.net
 .t.canvasdiscount.com
-.t.casatocolombo.com
 .t.castle.io
 .t.channeladvisor.com
 .t.cinemablend.com
@@ -12602,7 +12384,6 @@ stats.telega.info
 .t.draftbit.com
 .t.dtscdn.com
 .t.eastagile.com
-.t.easywebland.my
 .t.eharmony.com
 .t.elasticsuite.io
 .t.electricitylive.com
@@ -12687,9 +12468,7 @@ t.mail.ru
 .t.zekhes.com
 .t.zhipin.com
 .t002.myjournalcourier.com
-.t01.capcutapp.top
 .t01.dramawave.app
-.t01.pinedramaapk.com
 .t01.pizzaboya.app
 .t133.sun-sentinel.com
 .t2.hulu.com
@@ -12781,7 +12560,6 @@ t.mail.ru
 .tagging.on-route.nl
 .tagging.plissehordeurenwebshop.nl
 .tagging.poederbaas.com
-.tagging.pu.nl
 .tagging.qminder.com
 .tagging.rentwereld.nl
 .tagging.rodimedia.nl
@@ -12842,7 +12620,6 @@ t.mail.ru
 .tapjoy.com
 .tapjoy.net
 .taplytics.com
-.tapone.jp
 .tappx.com
 .taps.io
 .tapsell.ir
@@ -12863,7 +12640,6 @@ target.vk.com
 .targeting.tbt.arcpublishing.com
 .targeting.washpost.nile.works
 .targetman.ru
-.targetpush.co.kr
 .targetrtb.com
 .targetspot.com
 .tarqivo.com
@@ -12892,7 +12668,6 @@ target.vk.com
 .td573.com
 .tda.io
 .tdbc.redgalaxy.com
-.tdcegypt.com
 .tdep.hema.nl
 .tdep.kvk.nl
 .tdk.petsplace.nl
@@ -12995,15 +12770,10 @@ target.vk.com
 .thecatmachine.com
 .thecounter.com
 .thenetwork18.com
-.thepsusiwho.com
-.thequin.ai
-.thesearchagency.net
 .thestat.net
 .theta.sogoucdn.com
 .thetrafficstat.net
-.theupgradedata.com
 .thevtk.com
-.theweeklydonut.org
 .thind-gke-euw.prd.data.corp.unity3d.com
 .think.ugc.ink
 .thinkingdata.cn
@@ -13031,11 +12801,9 @@ target.vk.com
 .tiser.com.au
 .tisoomi-services.com
 .titag.com
-.tiu6ij9yqn.com
 .tivan.naver.com
 .tiz-cc95ue-309.com
 .tizerclik.com
-.tizermedias.com
 .tj.4p4pq.com
 .tj.56lv.com
 .tj.666400.xyz
@@ -13058,7 +12826,6 @@ target.vk.com
 .tjk-njk.com
 .tjqonline.cn
 .tjsbs003.sbs
-.tjskjndukyk.com
 .tk.jtbc.co.kr
 .tk.kaufda.de
 .tk.mediacategory.com
@@ -13077,7 +12844,6 @@ target.vk.com
 .tkrecorder.aotter.net
 .tktracker.aotter.net
 .tl.tradetracker.net
-.tl7x928g7l3ppnqnc7ngy8wue3qgkvnb.cfd
 .tl813.com
 .tlmtr.org
 .tm-banners.gamingadult.com
@@ -13127,14 +12893,12 @@ target.vk.com
 .tomog.pro
 .tomonavi.xyz
 .tonefuse.com
-.tongbaimi.cn
 .tongji.cam
 .tongji.misew.top
 .tongji.qd8.cn
 .tongji.ttongji9.in
 .tongji001.sbs
 .tongjiniao.com
-.tongqing2015.com
 .tontent.powv1deo.cc
 .tooasthmaloose.com
 .toodlerehouse.com
@@ -13169,7 +12933,6 @@ target.vk.com
 .topspin.npo.nl
 .topstat.com
 .torbit.com
-.toro-tags.com
 .toru0vane.com
 .totem.tvmaze.com
 .touchclarity.com
@@ -13372,12 +13135,9 @@ tracing-http.megamarket.tech
 .track.special-offers.online
 .track.ssg.com
 .track.starmakerstudios.com
-.track.stat.pet
 .track.storm.mg
-.track.streak.ninja
 .track.swaptrap.live
 .track.taimi.com
-.track.tcppu.com
 .track.technikmuseum.berlin
 .track.tel1mekar.com
 .track.tenjin.com
@@ -13492,7 +13252,6 @@ tracing-http.megamarket.tech
 .tracker.tianmu.mobi
 .tracker.tubecj.com
 .tracker.uira.live
-.tracker.ulivetv.net
 .tracker.unbxdapi.com
 .tracker.uprinting.com
 .tracker.wordstream.com
@@ -13502,7 +13261,6 @@ tracing-http.megamarket.tech
 .tracker.zmaticoo.com
 .trackerapi.service.echobox.com
 .trackerhqu.com
-.trackernew.ulivetv.net
 .trackers.fubo.tv
 .trackerscript.sqreemtech.com
 .trackersimulator.org
@@ -13721,7 +13479,6 @@ tracing-http.megamarket.tech
 .traffinity.pro
 .trafic.ro
 .trafico.prensaiberica.es
-.trafikkfondet.no
 .trafit.com
 .trafix.ro
 .trafmag.com
@@ -13743,7 +13500,6 @@ tracing-http.megamarket.tech
 .trck.digiteka.com
 .trck.linkster.co
 .trck.spoteffects.net
-.trckkkk.com
 .trckng.dainese.com
 .trckng.web55708.greatnet-hosting.de
 .trcksp.cordial.io
@@ -13753,7 +13509,6 @@ tracing-http.megamarket.tech
 .trek.powtoon.com
 .treker.fun
 .trendemon.com
-.trenhdg.com
 .trentham.ohwow.directory
 .trgfx.b-cdn.net
 .tri-table.com
@@ -13792,7 +13547,6 @@ tracing-http.megamarket.tech
 .trkn.us
 .trknex.com
 .trl.upperbooking.com
-.troubledtail.com
 .trovo-tag.com
 .trt-scripts.usedrop.io
 .trt.usedrop.io
@@ -13819,12 +13573,10 @@ tracing-http.megamarket.tech
 .ts.line-apps.com
 .ts.tradetracker.net
 .ts166.net
-.tscounter.com
 .tsj0.madeindesign.com
 .tsk4.com
 .tsk5.com
 .tsn.dmcmedia.co.kr
-.tsrrygodropvq.space
 .tsyndicate.com
 .tt.ttarget.ru
 .ttauri.laptopmag.com
@@ -13866,7 +13618,6 @@ tracing-http.megamarket.tech
 .twstat.lifenewsjr.com
 .tx-ad.a.yximgs.com
 .tx-kmpaudio.pull.yximgs.com
-.txhywh.cn
 .tycollectproxy.tiyalive.com
 .tynt.com
 .typicallyuncovernull.com
@@ -13889,7 +13640,6 @@ tracing-http.megamarket.tech
 .u082.wapt.com
 .u1n.top
 .u300.dailybulletin.com
-.u40pdqw.com
 .u542.dailycamera.com
 .u566.chron.com
 .u578.wlwt.com
@@ -13897,7 +13647,6 @@ tracing-http.megamarket.tech
 .u652.myplainview.com
 .u654.santacruzsentinel.com
 .u660.theheraldreview.com
-.u7z5fgj3k9c0vkah2v8zj1zj7v6gkm2f8zjc9j2vk6o9p2zks3a6sjc2mj6h.me
 .u8.hujiang.com
 .u896.weekand.com
 .u927.sfgate.com
@@ -13916,16 +13665,13 @@ tracing-http.megamarket.tech
 .ub-analytics.com
 .ub-xjp.vvbrd.com
 .ub.finanzfrage.net
-.ubbrobccheck20.cc
 .uberads.com
 .ubertags.com
-.ubiquitousyard.com
 .ubmcvideo.baidustatic.com
 .ubt-sgp.trip.com
 .ubt-sin.tripcdn.com
 .ubuyanalytics.ubuy.com
 .uc.ucweb.com
-.uc.xddi.ru
 .uc9.ucweb.com
 .ucads.ucweb.com
 .ucounter.ucoz.net
@@ -13941,8 +13687,6 @@ tracing-http.megamarket.tech
 .ue.flipboard.com
 .ue8im.com
 .uep.gaijin.net
-.ufbcrgms.com
-.ufz.doesxyz.com
 .ug-sg.byteoversea.com
 .ugdtimg.com
 .ugdturner.com
@@ -13954,14 +13698,12 @@ tracing-http.megamarket.tech
 .ujm.hansel.io
 .ukadh.livelyroot.com
 .ukoffzeh.com
-.ulclick.ru
 .ulog-sdk.gifshow.com
 .ulog.ksapisrv.com
 .ulog.kwai-pro.com
 .ulog.kwaipros.com
 .ulog1-us.kwai-pro.com
 .ulog2-us.kwaipros.com
-.ulogin-stats.ru
 .ulogjs.ksapisrv.com
 .ulogs.umengcloud.com
 .ulogs1.ksapisrv.com
@@ -14033,9 +13775,7 @@ tracing-http.megamarket.tech
 .umengjmacs.m.taobao.com
 .umini.shujupie.com
 .umommy.cyou
-.umphek.com
 .umscwgu7fi.laestiba.info
-.unalaskamiaskitewormproof.monster
 .unami.24frames.ru
 .unami.delt.io
 .unami.tripinfohub.com
@@ -14043,7 +13783,6 @@ tracing-http.megamarket.tech
 .uncn.jp
 .unddeliv.com
 .unfoldedtrade.com
-.unicume.com
 .unid.go.com
 .unidentifiedanalytics.web.app
 .unif-id.ssp.inmobi.com
@@ -14069,7 +13808,6 @@ tracing-http.megamarket.tech
 .uoutube.com
 .up-hl.3g.qq.com
 .up-rank.com
-.up.ousabq.tech
 .upalytics.com
 .upapi.net
 .upasiansex.com
@@ -14113,7 +13851,6 @@ tracing-http.megamarket.tech
 .usageanalytics.coveo.com
 .usdiagnosis.icocofun.com
 .use-cr.svr-algorix.com
-.use-trk.monetune.com
 .use.ergotherapie-obergruber.de
 .use.hetzner.com
 .usekahuna.com
@@ -14133,7 +13870,6 @@ tracing-http.megamarket.tech
 .users.vidy.st
 .userwave.com
 .usesfathom.com
-.usheebainaut.com
 .usp1.baidu.com
 .usrpubtrck.com
 .usrpubtrk.com
@@ -14154,7 +13890,6 @@ tracing-http.megamarket.tech
 .uue2.destinia.ir
 .uxlog-api.danawa.com
 .uxlog.next.koapp.com
-.uydeqs9.xyz
 .uz-analysis.akamaized.net
 .uzrating.com
 .v-collector.dp.aws.charter.com
@@ -14179,7 +13914,6 @@ tracing-http.megamarket.tech
 .v6-adashx.ut.taobao.com
 .v6-adashx.ut.youku.com
 .v812.lakecountystar.com
-.v8b9c0x1z2.sai7348.xyz
 .vahqmyowjp.com
 .valencia-beacons.xumo.com
 .validate.appsflyer.com
@@ -14214,7 +13948,6 @@ tracing-http.megamarket.tech
 .veri.koobi.business
 .verifysession.uxcam.com
 .verint-cdn.com
-.vernaellac.com
 .vertical-leap.co.uk
 .vertical-leap.net
 .verticalscope.com
@@ -14228,7 +13961,6 @@ tracing-http.megamarket.tech
 .vgs-collect-keeper.apps.verygood.systems
 .vgwort.de
 .vhsrwd.aip24.pl
-.viaklera.com
 .viavideo.digital
 .vibeaconstr.onezapp.com
 .vidapi.expepp.de
@@ -14254,7 +13986,6 @@ tracing-http.megamarket.tech
 .views.hulu.com
 .views.romaniatv.net
 .vihtori-analytics.fi
-.viiadr.com
 .viidedss.com
 .vik-analytics.moonactive.net
 .villagybullion.cyou
@@ -14391,7 +14122,6 @@ tracing-http.megamarket.tech
 .visit.voxcpm.pro
 .visit.vrew.pro
 .visit.webhosting.yahoo.com
-.visit.xchina.pics
 .visit.youtubeintro.online
 .visitas.agendanube.com
 .visitor-analytics.io
@@ -14429,8 +14159,6 @@ tracing-http.megamarket.tech
 .vm.target-video.com
 .vm5apis.com
 .vmmpxl.com
-.vmweb.net
-.vniddlg.xyz
 .vo2.qrlsx.com
 .vod-mplayer.sooplive.com
 .voicefive.com
@@ -14453,7 +14181,6 @@ tracing-http.megamarket.tech
 .vtracker.net
 .vtrk.dv.tech
 .vungle.com
-.vuryua.ru
 .vuukle.net
 .vvbox.cz
 .vxcholycr.com
@@ -14491,7 +14218,6 @@ tracing-http.megamarket.tech
 .wanlycoxier.com
 .wap.qqbiquge.net
 .wap.wovn.io
-.wapempire.com
 .waplog.mobi
 .wapstart.ru
 .wapwbclick.mobile.sina.cn
@@ -14553,7 +14279,6 @@ web-analytics.wildberries.ru
 .webcounter.ws
 .webed.dm-event.net
 .webest.info
-.webflowmetrics.com
 .webforensics.co.uk
 .webgains.com
 .webglstats.com
@@ -14576,7 +14301,6 @@ web-analytics.wildberries.ru
 .webmedxml.com
 .webmeter.ws
 .webmetrics.mayoclinic.org
-.webmine.cz
 .webminepool.com
 .weborama-tech.ru
 .weborama.com
@@ -14642,7 +14366,6 @@ web-analytics.wildberries.ru
 .whatismyip.win
 .wheelroot.com
 .wheelwheel.space
-.whehilru.com
 .wheredoyoucomefrom.ovh
 whiteline.mail.ru
 .whitepixel.com
@@ -14669,7 +14392,6 @@ whiteline.mail.ru
 .wikia-beacon.com
 .wilacrepark.com
 .wild-match.com
-.wildwist.com
 .willalland.info
 .windsurf-telemetry.codeium.com
 .winsurbox.com
@@ -14684,12 +14406,10 @@ whiteline.mail.ru
 .wivowu.my
 .wix-engage-visitors-prod-6.firebaseio.com
 .wizaly.com
-.wizensbuphaga.sh
 .wkclick.baidu.com
 .wkctj.baidu.com
 .wkzw.me
 .wl.gl
-.wl.uqwjdhgv.top
 .wl.yna.co.kr
 .wlg.shinhancard.com
 .wlog.ifdo.co.kr
@@ -14699,7 +14419,6 @@ wlog.kuaishou.com
 .wmbd.gamersky.com
 .wmctjd.com
 .wnwtfmpsmslwi.site
-.wobbly-birth.com
 .wobs.route.com
 .wompanalytics.azurewebsites.net
 .wonder-ma.com
@@ -14720,7 +14439,6 @@ wlog.kuaishou.com
 .wrating.com
 .wrc.shinhancard.com
 .wrmcfyzl.com
-.wrupqrdcwvjar.space
 .ws-goguardian.pusher.com
 .ws.audioeye.com
 .ws.ksmobile.net
@@ -14731,7 +14449,6 @@ wlog.kuaishou.com
 .wsmetrics.batch.com
 .wstat.ozon.ru
 .wstats.ageverif.com
-.wstatslive.com
 .wt-eu02.net
 .wt-safetag.com
 .wt.soundestlink.com
@@ -14740,10 +14457,8 @@ wlog.kuaishou.com
 .wtbevents.pricespider.com
 .wtm.monitoringservice.co
 .wtp101.com
-.wtraff.com
 .wtsdc.uhc.com
 .wtstats.com
-.wtstats.ro
 .wuliao.epro.sogou.com
 .wundercounter.com
 .wunderloop.net
@@ -14809,7 +14524,6 @@ xapi.ozonru.me
 .xda.xiaodutv.com
 .xdowl0adxd0wnloadx.com
 .xdrig.com
-.xdrlthfhikvgm.club
 .xg4ken.com
 .xgdata.xoyo.games
 .xhit.com
@@ -14853,7 +14567,6 @@ xapi.ozonru.me
 .xtaztxiibmcgwv.com
 .xtr.tos.sktelecom.com
 .xtractor.no
-.xtremline.com
 .xtube.chat
 .xwdsofoflwimy.website
 .xxsmtz1.com
@@ -14865,7 +14578,6 @@ xapi.ozonru.me
 .xxsmtz7.com
 .xxsmtz8.com
 .xxsmtz9.com
-.xxxc2c.org
 .xxxcounter.com
 .xxxxxxxx.jp
 .xy-log.tagtic.cn
@@ -14897,11 +14609,9 @@ xapi.ozonru.me
 .yango-ads.com
 .yariman.online
 .yatr.ru
-.yaudience.com
 .ybotvisit.com
 .ybx.yahoo.co.jp
 .yc-ads.s3.amazonaws.com
-.ydxdg.xyz
 .ye.dun.163yun.com
 .yeahmobi.com
 .yearlyartist.com
@@ -14928,9 +14638,7 @@ xapi.ozonru.me
 .yinyouapp.com
 .yip.su
 .yippeeidle.com
-.yitongfang.com
 .yixiu.us
-.yjibimcrcylrg.website
 .yjtag.jp
 .ykad-data.youku.com
 .yllix.com
@@ -14938,7 +14646,6 @@ xapi.ozonru.me
 .ylog.huya.com
 .ylog.nimo.tv
 .ym-tack.b-cdn.net
-.ymdxl.com
 .ymetrica.com
 .ymetrica1.com
 .ymprove.gmx.net
@@ -14954,7 +14661,6 @@ xapi.ozonru.me
 .yottlyscript.com
 .youborafds01.com
 .youdaoads.com
-.youguess.stdseek.com
 .youle55.com
 .youmi.net
 .youqunjx.com
@@ -14969,8 +14675,6 @@ xapi.ozonru.me
 .ysm.yahoo.com
 .ysx8.vip
 .ythingy.com
-.ytru4.pro
-.yuhuads.com
 .yun-hl.3g.qq.com
 .yunit.org
 .yxgfcj.com
@@ -14987,7 +14691,6 @@ xapi.ozonru.me
 .z371.chicoer.com
 .z492.ctinsider.com
 .z680.beaumontenterprise.com
-.z8g0wlq5p0f6jg3k7eh2kyd58hjeskx0w9g5eu7q3m5hyq8l0xwofj3ap2nv.me
 .z929.fuelfix.com
 .z953.marinij.com
 .za.baomoi.com
@@ -15017,7 +14720,6 @@ xapi.ozonru.me
 .zgzxs.weathercn.com
 .zhanzhang.toutiao.com
 .zhihu-web-analytics.zhihu.com
-.zhongwangmy.cn
 .zhugeapi.com
 .zhugeapi.net
 .zhugeio.com
@@ -15030,8 +14732,6 @@ xapi.ozonru.me
 .zipstat.dk
 .zipup.click
 .zipzirim.com
-.ziwelatum.com
-.ziweuu.com
 .ziyu.net
 .zjgfq.com
 .zml-apm-prd.dbv4.noncd.db.de

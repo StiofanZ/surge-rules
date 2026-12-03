@@ -1,6 +1,6 @@
 # Surge RULE-SET: direct.list (direct)
 # Description: Domains that should connect directly. Upstream Loyalsoldier/surge-rules ruleset/direct.txt converted from Surge RULE-SET format.
-# Generated: 2026-12-02T15:11:34+00:00
+# Generated: 2026-12-03T19:44:10+00:00
 # Sources:
 #   [surge_rule_set] https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/direct.txt
 #   [include] includes/direct/bitget.txt
@@ -9,7 +9,7 @@
 #   [exclude] excludes/direct/recaptcha.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/reject/google-telemetry.txt
-# Counts: upstream=110256, local=2, total(deduped)=110093, excluded=33
+# Counts: upstream=110260, local=2, total(deduped)=110097, excluded=33
 #
 # Use in Surge config: RULE-SET,<url>,DIRECT
 # Format:
@@ -36288,6 +36288,7 @@ DOMAIN-SUFFIX,gdokpackaging.com
 DOMAIN-SUFFIX,gdolai.com
 DOMAIN-SUFFIX,gdou.com
 DOMAIN-SUFFIX,gdpace.com
+DOMAIN-SUFFIX,gdpass.com
 DOMAIN-SUFFIX,gdpcdz.com
 DOMAIN-SUFFIX,gdpdd.com
 DOMAIN-SUFFIX,gdpengquan.com
@@ -41329,6 +41330,7 @@ DOMAIN-SUFFIX,gzmould.com
 DOMAIN-SUFFIX,gzmpc.com
 DOMAIN-SUFFIX,gzmri.com
 DOMAIN-SUFFIX,gzmstech.com
+DOMAIN-SUFFIX,gzmtr.cc
 DOMAIN-SUFFIX,gzmtr.com
 DOMAIN-SUFFIX,gzmtrticket.com
 DOMAIN-SUFFIX,gzmylike.com
@@ -79687,6 +79689,7 @@ DOMAIN-SUFFIX,shenzheninvestment.com
 DOMAIN-SUFFIX,shenzhenjgw.com
 DOMAIN-SUFFIX,shenzhenlianhua.com
 DOMAIN-SUFFIX,shenzhenmakerfaire.com
+DOMAIN-SUFFIX,shenzhenmc.com
 DOMAIN-SUFFIX,shenzhenshouxin.com
 DOMAIN-SUFFIX,shenzhenshuixie.com
 DOMAIN-SUFFIX,shenzhentong.com
@@ -103618,6 +103621,7 @@ DOMAIN-SUFFIX,yoyojlb.com
 DOMAIN-SUFFIX,yoyokko.com
 DOMAIN-SUFFIX,yoyoogo.com
 DOMAIN-SUFFIX,yoyosc.com
+DOMAIN-SUFFIX,yoyoticket.com
 DOMAIN-SUFFIX,yoyotown.com
 DOMAIN-SUFFIX,yoyou.com
 DOMAIN-SUFFIX,yoytang.com
