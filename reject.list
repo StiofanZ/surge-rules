@@ -1,6 +1,6 @@
 # Surge RULE-SET: reject.list (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-12-03T19:44:09+00:00
+# Generated: 2026-12-05T01:05:34+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=15379, local=1, total(deduped)=14739, excluded=29
+# Counts: upstream=15383, local=1, total(deduped)=14744, excluded=29
 #
 # Use in Surge config: RULE-SET,<url>,REJECT
 # Format:
@@ -4566,6 +4566,7 @@ DOMAIN-SUFFIX,data.web-enseignes.com
 DOMAIN-SUFFIX,data2.doodlemobile.com
 DOMAIN-SUFFIX,data4.ojto.pl
 DOMAIN-SUFFIX,databrain.com
+DOMAIN-SUFFIX,datacollector-drru.dt.dbankcloud.ru
 DOMAIN-SUFFIX,datacygnal.io
 DOMAIN-SUFFIX,datadoghq-browser-agent.com
 DOMAIN-SUFFIX,datafa.st
@@ -4574,6 +4575,7 @@ DOMAIN-SUFFIX,datafast.yash.ceo
 DOMAIN-SUFFIX,datafeedfile.com
 DOMAIN-SUFFIX,datafinder-beacon.starii-rover.com
 DOMAIN-SUFFIX,dataflow.biliapi.com
+DOMAIN-SUFFIX,datahighway-web.fancode.com
 DOMAIN-SUFFIX,datam.com
 DOMAIN-SUFFIX,datamaster.com.cn
 DOMAIN-SUFFIX,dataperforma.com
@@ -4857,7 +4859,6 @@ DOMAIN-SUFFIX,dsptrack.mobshark.net
 DOMAIN-SUFFIX,dspunion.com
 DOMAIN-SUFFIX,dsxlez.com
 DOMAIN-SUFFIX,dt.beyla.site
-DOMAIN-SUFFIX,dt.dbankcloud.ru
 DOMAIN-SUFFIX,dt.louis.info
 DOMAIN-SUFFIX,dtam.thrive.today
 DOMAIN-SUFFIX,dtasrvr.com
@@ -8828,6 +8829,7 @@ DOMAIN-SUFFIX,mobwithad.com
 DOMAIN-SUFFIX,mobylog.jp
 DOMAIN-SUFFIX,mochibot.com
 DOMAIN-SUFFIX,mod.leftnewsex.com
+DOMAIN-SUFFIX,model-api.learnings.ai
 DOMAIN-SUFFIX,moduleanalysis.aliexpress.com
 DOMAIN-SUFFIX,modusygunaciro.com
 DOMAIN-SUFFIX,mofox.com
@@ -10552,6 +10554,7 @@ DOMAIN-SUFFIX,rsra-ph.cdn-fileserver.com
 DOMAIN-SUFFIX,rsra.cdn-fileserver.com
 DOMAIN-SUFFIX,rsras-ph.cdn-fileserver.com
 DOMAIN-SUFFIX,rsras.cdn-fileserver.com
+DOMAIN-SUFFIX,rsrgkzgjaoxwo.website
 DOMAIN-SUFFIX,rst.pornyhd.com
 DOMAIN-SUFFIX,rt.buzzni.com
 DOMAIN-SUFFIX,rt.flix360.com
@@ -11458,6 +11461,7 @@ DOMAIN-SUFFIX,ssp.emol.com
 DOMAIN-SUFFIX,ssp.igaw.io
 DOMAIN-SUFFIX,ssp.mediation.trnox.com
 DOMAIN-SUFFIX,ssp.otm-r.com
+DOMAIN-SUFFIX,ssp.qq.com
 DOMAIN-SUFFIX,sspapi-prd.samsungrs.com
 DOMAIN-SUFFIX,sspnm.emol.com
 DOMAIN-SUFFIX,sst.altenpflege-online.net
@@ -14160,6 +14164,7 @@ DOMAIN-SUFFIX,vlcdownloads.com
 DOMAIN-SUFFIX,vliplatform.com
 DOMAIN-SUFFIX,vm.target-video.com
 DOMAIN-SUFFIX,vm5apis.com
+DOMAIN-SUFFIX,vmax-ads.fancode.com
 DOMAIN-SUFFIX,vmmpxl.com
 DOMAIN-SUFFIX,vo2.qrlsx.com
 DOMAIN-SUFFIX,vod-mplayer.sooplive.com

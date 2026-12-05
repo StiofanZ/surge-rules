@@ -1,6 +1,6 @@
 # Surge RULE-SET: proxy.list (proxy)
 # Description: Domains that should go through a proxy. Upstream Loyalsoldier/surge-rules proxy.txt and ruleset/gfw.txt plus local OpenAI/ChatGPT allowlist supplement.
-# Generated: 2026-12-03T19:43:55+00:00
+# Generated: 2026-12-05T01:05:08+00:00
 # Sources:
 #   [domain_set] https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/proxy.txt
 #   [surge_rule_set] https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/gfw.txt
@@ -8,7 +8,7 @@
 #   [include] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=31777, local=27, total(deduped)=26629, excluded=3, rule_set_only=12
+# Counts: upstream=31786, local=27, total(deduped)=26634, excluded=3, rule_set_only=12
 #
 # Use in Surge config: RULE-SET,<url>,PROXY
 # Format:
@@ -5179,7 +5179,6 @@ DOMAIN-SUFFIX,cdn-vk.net
 DOMAIN-SUFFIX,cdn-vk.ru
 DOMAIN-SUFFIX,cdn.arstechnica.net
 DOMAIN,cdn.js7k.com
-DOMAIN,cdn.openaimerge.com
 DOMAIN-SUFFIX,cdn.printfriendly.com
 DOMAIN-SUFFIX,cdn.seatguru.com
 DOMAIN-SUFFIX,cdn.softlayer.net
@@ -17598,6 +17597,7 @@ DOMAIN-SUFFIX,opac-project.eu
 DOMAIN-SUFFIX,open.firstory.me
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openamt.com
 DOMAIN-SUFFIX,openapiplatform.com
 DOMAIN-SUFFIX,openapiservice.com
@@ -18084,6 +18084,7 @@ DOMAIN-SUFFIX,paysitesreviews.net
 DOMAIN-SUFFIX,paywb.com
 DOMAIN-SUFFIX,paywb.ru
 DOMAIN-SUFFIX,payypal.com
+DOMAIN-SUFFIX,payzonaecom.com
 DOMAIN-SUFFIX,pbabes.com
 DOMAIN-SUFFIX,pbjar1205.pro
 DOMAIN-SUFFIX,pbs.org
@@ -19249,6 +19250,7 @@ DOMAIN-SUFFIX,qcmod.xyz
 DOMAIN-SUFFIX,qcomgeo2.com
 DOMAIN-SUFFIX,qctconnect.com
 DOMAIN-SUFFIX,qdiehzz7.me
+DOMAIN-SUFFIX,qgcmz.com
 DOMAIN-SUFFIX,qgirl.com.tw
 DOMAIN-SUFFIX,qi-gong.me
 DOMAIN-SUFFIX,qianbai.tw
@@ -20327,6 +20329,7 @@ DOMAIN-SUFFIX,seaporn.org
 DOMAIN-SUFFIX,search.aol.com
 DOMAIN-SUFFIX,search.com
 DOMAIN-SUFFIX,search.xxx
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,searchlightpictures.com
 DOMAIN-SUFFIX,searx.me
 DOMAIN-SUFFIX,seasidestory.tokyo
@@ -24490,6 +24493,7 @@ DOMAIN-SUFFIX,waa.tw
 DOMAIN-SUFFIX,waccas.com
 DOMAIN-SUFFIX,wadax.ne.jp
 DOMAIN-SUFFIX,waffle1999.com
+DOMAIN-SUFFIX,waifulabs.com
 DOMAIN-SUFFIX,waildberies.ru
 DOMAIN-SUFFIX,wainao.me
 DOMAIN-SUFFIX,waisongcha.com
@@ -25472,6 +25476,7 @@ DOMAIN-SUFFIX,xn--r8jwklh769hk43amcfoyl3z3a.com
 DOMAIN-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e
 DOMAIN-SUFFIX,xn--sgt856gbjl.cc
 DOMAIN-SUFFIX,xn--sjqr38j.com
+DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com
 DOMAIN-SUFFIX,xn--tkry91n.com
 DOMAIN-SUFFIX,xn--u2u927b.com
 DOMAIN-SUFFIX,xn--ubt498knmf.com

@@ -1,6 +1,6 @@
 # Surge DOMAIN-SET: reject.txt (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-12-03T19:44:09+00:00
+# Generated: 2026-12-05T01:05:34+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=15379, local=1, total(deduped)=14739, excluded=29
+# Counts: upstream=15383, local=1, total(deduped)=14744, excluded=29
 #
 # Use in Surge config: DOMAIN-SET,<url>,REJECT
 # Format:
@@ -4564,6 +4564,7 @@ crashlyticsreports-pa.googleapis.com
 .data2.doodlemobile.com
 .data4.ojto.pl
 .databrain.com
+.datacollector-drru.dt.dbankcloud.ru
 .datacygnal.io
 .datadoghq-browser-agent.com
 .datafa.st
@@ -4572,6 +4573,7 @@ crashlyticsreports-pa.googleapis.com
 .datafeedfile.com
 .datafinder-beacon.starii-rover.com
 .dataflow.biliapi.com
+.datahighway-web.fancode.com
 .datam.com
 .datamaster.com.cn
 .dataperforma.com
@@ -4855,7 +4857,6 @@ crashlyticsreports-pa.googleapis.com
 .dspunion.com
 .dsxlez.com
 .dt.beyla.site
-.dt.dbankcloud.ru
 .dt.louis.info
 .dtam.thrive.today
 .dtasrvr.com
@@ -8826,6 +8827,7 @@ metrics.21-school.ru
 .mobylog.jp
 .mochibot.com
 .mod.leftnewsex.com
+.model-api.learnings.ai
 .moduleanalysis.aliexpress.com
 .modusygunaciro.com
 .mofox.com
@@ -10550,6 +10552,7 @@ rs.mail.ru
 .rsra.cdn-fileserver.com
 .rsras-ph.cdn-fileserver.com
 .rsras.cdn-fileserver.com
+.rsrgkzgjaoxwo.website
 .rst.pornyhd.com
 .rt.buzzni.com
 .rt.flix360.com
@@ -11456,6 +11459,7 @@ srch-telemeter10.g.smailru.net
 .ssp.igaw.io
 .ssp.mediation.trnox.com
 .ssp.otm-r.com
+.ssp.qq.com
 .sspapi-prd.samsungrs.com
 .sspnm.emol.com
 .sst.altenpflege-online.net
@@ -14158,6 +14162,7 @@ tracing-http.megamarket.tech
 .vliplatform.com
 .vm.target-video.com
 .vm5apis.com
+.vmax-ads.fancode.com
 .vmmpxl.com
 .vo2.qrlsx.com
 .vod-mplayer.sooplive.com
