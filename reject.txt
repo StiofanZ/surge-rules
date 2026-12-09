@@ -1,6 +1,6 @@
 # Surge DOMAIN-SET: reject.txt (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-12-08T06:09:22+00:00
+# Generated: 2026-12-09T03:49:34+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=15391, local=1, total(deduped)=14752, excluded=29
+# Counts: upstream=15394, local=1, total(deduped)=14755, excluded=29
 #
 # Use in Surge config: DOMAIN-SET,<url>,REJECT
 # Format:
@@ -2929,7 +2929,6 @@ b2.mail.ru
 .beacon.gutefrage.net
 .beacon.itmedia.jp
 .beacon.kmi-us.com
-.beacon.logging.zozo.com
 .beacon.lycos.com
 .beacon.nc-net.or.jp
 .beacon.necotracks.jp
@@ -4758,6 +4757,7 @@ crashlyticsreports-pa.googleapis.com
 .dlso-ap96.macgamingdb.app
 .dm.isnssdk.com
 .dm.pstatp.com
+.dm.slim01.jp
 .dm.toutiao.com
 .dmads.dailymotion.com
 .dmanalytics1.com
@@ -7333,6 +7333,7 @@ log5-applog.fqnovel.com
 .logging.h3z.jp
 .logging.prefixbox.com
 .logging.pw.adn.cloud
+.logging.zozo.com
 .loggly.cheatsheet.com
 .loggw-ex.alipay.com
 .loggw-exsdk.alipay.com
@@ -11827,6 +11828,7 @@ stats.dev.telega.info
 .stats.edlinkremote.com
 .stats.eknmedia.com
 .stats.elcrucerista.es
+.stats.eliasruiz.com
 .stats.elramones13.com
 .stats.emol.com
 .stats.empor.fi
@@ -12405,6 +12407,7 @@ stats.telega.info
 .t.flipworth.app
 .t.flix360.com
 .t.frtyi.com
+.t.fullres.net
 .t.games.gg
 .t.ghostboard.io
 .t.gutsy.so

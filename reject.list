@@ -1,6 +1,6 @@
 # Surge RULE-SET: reject.list (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-12-08T06:09:22+00:00
+# Generated: 2026-12-09T03:49:34+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=15391, local=1, total(deduped)=14752, excluded=29
+# Counts: upstream=15394, local=1, total(deduped)=14755, excluded=29
 #
 # Use in Surge config: RULE-SET,<url>,REJECT
 # Format:
@@ -2931,7 +2931,6 @@ DOMAIN-SUFFIX,beacon.gu-web.net
 DOMAIN-SUFFIX,beacon.gutefrage.net
 DOMAIN-SUFFIX,beacon.itmedia.jp
 DOMAIN-SUFFIX,beacon.kmi-us.com
-DOMAIN-SUFFIX,beacon.logging.zozo.com
 DOMAIN-SUFFIX,beacon.lycos.com
 DOMAIN-SUFFIX,beacon.nc-net.or.jp
 DOMAIN-SUFFIX,beacon.necotracks.jp
@@ -4760,6 +4759,7 @@ DOMAIN-SUFFIX,dls2s.appsflyer.com
 DOMAIN-SUFFIX,dlso-ap96.macgamingdb.app
 DOMAIN-SUFFIX,dm.isnssdk.com
 DOMAIN-SUFFIX,dm.pstatp.com
+DOMAIN-SUFFIX,dm.slim01.jp
 DOMAIN-SUFFIX,dm.toutiao.com
 DOMAIN-SUFFIX,dmads.dailymotion.com
 DOMAIN-SUFFIX,dmanalytics1.com
@@ -7335,6 +7335,7 @@ DOMAIN-SUFFIX,logging.goodgamestudios.com
 DOMAIN-SUFFIX,logging.h3z.jp
 DOMAIN-SUFFIX,logging.prefixbox.com
 DOMAIN-SUFFIX,logging.pw.adn.cloud
+DOMAIN-SUFFIX,logging.zozo.com
 DOMAIN-SUFFIX,loggly.cheatsheet.com
 DOMAIN-SUFFIX,loggw-ex.alipay.com
 DOMAIN-SUFFIX,loggw-exsdk.alipay.com
@@ -11829,6 +11830,7 @@ DOMAIN-SUFFIX,stats.eddycode.dev
 DOMAIN-SUFFIX,stats.edlinkremote.com
 DOMAIN-SUFFIX,stats.eknmedia.com
 DOMAIN-SUFFIX,stats.elcrucerista.es
+DOMAIN-SUFFIX,stats.eliasruiz.com
 DOMAIN-SUFFIX,stats.elramones13.com
 DOMAIN-SUFFIX,stats.emol.com
 DOMAIN-SUFFIX,stats.empor.fi
@@ -12407,6 +12409,7 @@ DOMAIN-SUFFIX,t.firstpromoter.com
 DOMAIN-SUFFIX,t.flipworth.app
 DOMAIN-SUFFIX,t.flix360.com
 DOMAIN-SUFFIX,t.frtyi.com
+DOMAIN-SUFFIX,t.fullres.net
 DOMAIN-SUFFIX,t.games.gg
 DOMAIN-SUFFIX,t.ghostboard.io
 DOMAIN-SUFFIX,t.gutsy.so
