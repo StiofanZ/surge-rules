@@ -1,6 +1,6 @@
 # Surge DOMAIN-SET: reject.txt (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-12-09T03:49:34+00:00
+# Generated: 2026-12-10T07:43:45+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=15394, local=1, total(deduped)=14755, excluded=29
+# Counts: upstream=15406, local=1, total(deduped)=14766, excluded=29
 #
 # Use in Surge config: DOMAIN-SET,<url>,REJECT
 # Format:
@@ -600,6 +600,8 @@
 .ad-blocker-1.static-cloudflare.workers.dev
 .ad-bls-tracking.lemino.docomo.ne.jp
 .ad-brix.com
+.ad-cdn.qingting.fm
+.ad-cdn.qtfm.cn
 ad-channel.diwodiwo.xyz
 .ad-channel.wikawika.xyz
 .ad-count.jp
@@ -713,7 +715,9 @@ ad.ozone.ru
 .ad.plus
 .ad.pornimg.xyz
 .ad.presco.asia
+.ad.qingting.fm
 .ad.qq.com
+.ad.qtfm.cn
 .ad.qun.qq.com
 .ad.rarure.com
 .ad.serv1for.pro
@@ -898,6 +902,8 @@ adblogger.vk.ru
 .adku.co
 .adku.com
 .adkwai.com
+.adlaunch.qingting.fm
+.adlaunch.qtfm.cn
 .adlc-exchange.toast.com
 .adleads.com
 .adleap.jp
@@ -3601,6 +3607,7 @@ bs.mail.ru
 .clarity.ms
 .claritytag.com
 .clarivoy.com
+.classify-app-in.allawnos.com
 .claydar.com
 .clb.yahoo.co.jp
 .clb.yahooapis.jp
@@ -3739,6 +3746,7 @@ click.rustore.ru
 .cls.vrvm.com
 .clt.banggood.com
 .clubcollector.com
+.clumsy.xhamster.com
 .clustrmaps.com
 .clvk.viki.io
 .cm-exchange.toast.com
@@ -6570,6 +6578,7 @@ google-analytics-suite.ozon.ru
 .inte.sogoucdn.com
 .integrations-itbl.co
 .integrations.syncmedia.io
+.intel.thehub.ca
 .intelli-direct.com
 .intelliad.de
 .intelligence.xnews.one
@@ -9245,6 +9254,7 @@ new-adv.ozon.ru
 .observerapp.com
 .obseu.netgreencolumn.com
 .obtaintrout.com
+.obus-conf-in.heytapmobile.com
 .obus-in.dc.heytapmobile.com
 .ocolt.com
 .oconner.biz
@@ -9402,6 +9412,7 @@ openai.qualtrics.com
 .otel-collector.reliability.smartnews.net
 .otel-mobile.doordash.com
 .othbmudutr.in
+.otidapi.com
 .otik.de
 .otl.minefun.io
 .otoshiana.com

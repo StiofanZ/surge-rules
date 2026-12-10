@@ -1,13 +1,13 @@
 # Surge DOMAIN-SET: proxy.txt (proxy)
 # Description: Domains that should go through a proxy. Upstream Loyalsoldier/surge-rules proxy.txt and ruleset/gfw.txt plus local OpenAI/ChatGPT allowlist supplement.
-# Generated: 2026-12-09T03:49:05+00:00
+# Generated: 2026-12-10T07:43:18+00:00
 # Sources:
 #   [domain_set] https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/proxy.txt
 #   [surge_rule_set] https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/gfw.txt
 #   [include] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=31792, local=27, total(deduped)=26640, excluded=3
+# Counts: upstream=31791, local=27, total(deduped)=26642, excluded=3
 #
 # Use in Surge config: DOMAIN-SET,<url>,PROXY
 # Format:
@@ -17117,7 +17117,6 @@ nbbb1bb7.pmhcjk.com
 .nthlink.com
 .ntl.fyi
 .ntnews.com.au
-ntp-c.colorado.edu
 .ntp-os01.ocn.ad.jp
 .ntp-tk01.ocn.ad.jp
 .ntp-tk02.ocn.ad.jp
@@ -17135,7 +17134,7 @@ ntp-c.colorado.edu
 ntp.time.nl
 .ntp.tohoku.ac.jp
 .ntp.tut.ac.jp
-.ntp.ufe.cz
+ntp.ufe.cz
 ntp0.ntp-servers.net
 .ntp0.ring.gr.jp
 .ntp1.jst.mfeed.ad.jp
@@ -19368,6 +19367,8 @@ q676790b.pmhcjk.com
 .qwant.de
 .qwant.fr
 .qwant.it
+.qwen.ai
+.qwenlm.ai
 .qysg.cc
 .qysg7.buzz
 .qysg8.buzz
@@ -21622,6 +21623,7 @@ statsigapi.net
 .stc.com.sa
 .stcroixmosquito.com
 .stcroixmosquitoproject.com
+stdtime.gov.hk
 .stealthex.io
 .steam-api.com
 .steam-chat.com
@@ -22605,9 +22607,13 @@ supercell.helpshift.com
 .tiltbrush.com
 .timdir.com
 .time-messenger.ru
+time.chu.nrc.ca
 .time.com
 .time.gov
-.time.nrc.ca
+time.hko.hk
+time.nrc.ca
+time.smg.gov.mo
+time.ufe.cz
 .timefxapp.com
 .timelinestoryteller.com
 .timerbank.ru
@@ -23448,10 +23454,6 @@ ubisoft.siteintercept.qualtrics.com
 .ustream.tv
 .usvimosquito.com
 .usvimosquitoproject.com
-ut1-time.colorado.edu
-utcnist.colorado.edu
-utcnist2.colorado.edu
-utcnist3.colorado.edu
 .utdstc.com
 .utopianpal.com
 .uug22.com
