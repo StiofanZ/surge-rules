@@ -1,6 +1,6 @@
 # Surge DOMAIN-SET: reject.txt (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-12-10T07:43:45+00:00
+# Generated: 2026-12-11T09:18:17+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=15406, local=1, total(deduped)=14766, excluded=29
+# Counts: upstream=15411, local=1, total(deduped)=14770, excluded=29
 #
 # Use in Surge config: DOMAIN-SET,<url>,REJECT
 # Format:
@@ -1441,6 +1441,7 @@ agency-adv.ozon.ru
 .airlytics.airlock.twcmobile.weather.com
 .airpr.com
 .aisiteanalytics.com
+.aixczpyxgcbiu.space
 .aixmqgygvui.com
 .aizhantj.com
 .aj2204.online
@@ -1752,6 +1753,7 @@ analytics-stage.wildberries.ru
 .analytics.chefnudge.com
 .analytics.churchtools.website
 .analytics.churnzero.net
+.analytics.cinecat.eu
 .analytics.cinematoday.jp
 .analytics.claudelog.com
 .analytics.clic2buy.com
@@ -6985,6 +6987,7 @@ google-analytics-suite.ozon.ru
 .leafmedia.io
 .leanplum.com
 .legolas-media.com
+.leo-common.hepsiburada.com
 .leo.hepsiburada.com
 .leo.tridge.com
 .lepidpomps.com
@@ -12299,6 +12302,7 @@ stats.telega.info
 .submitnet.net
 .successfultogether.co.uk
 .suchanalytik.hideandsec.sh
+.sufae.com
 .sugar.zhihu.com
 .sumatoad.com
 .sumatra.ai
