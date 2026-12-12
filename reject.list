@@ -1,6 +1,6 @@
 # Surge RULE-SET: reject.list (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-12-11T09:18:17+00:00
+# Generated: 2026-12-12T09:47:36+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=15411, local=1, total(deduped)=14770, excluded=29
+# Counts: upstream=15417, local=1, total(deduped)=14776, excluded=29
 #
 # Use in Surge config: RULE-SET,<url>,REJECT
 # Format:
@@ -2589,6 +2589,7 @@ DOMAIN-SUFFIX,app.crossengage.io
 DOMAIN-SUFFIX,app.here2winlobby.com
 DOMAIN-SUFFIX,app.kuvio.io
 DOMAIN-SUFFIX,app.leadsrx.com
+DOMAIN-SUFFIX,app.mirozen.com
 DOMAIN-SUFFIX,app.monetrack.com
 DOMAIN-SUFFIX,app.optibase.io
 DOMAIN-SUFFIX,app.ownmailserver.com
@@ -5327,6 +5328,7 @@ DOMAIN-SUFFIX,events.cardsmobile.ru
 DOMAIN-SUFFIX,events.character.ai
 DOMAIN-SUFFIX,events.claspws.tv
 DOMAIN-SUFFIX,events.demoup.com
+DOMAIN-SUFFIX,events.easyterra.com
 DOMAIN-SUFFIX,events.engager.ecbsn.com
 DOMAIN-SUFFIX,events.flagship.io
 DOMAIN-SUFFIX,events.framer.com
@@ -7077,6 +7079,7 @@ DOMAIN-SUFFIX,lndrsapi.com
 DOMAIN-SUFFIX,lng.xiaohongshu.com
 DOMAIN-SUFFIX,lngtd.com
 DOMAIN-SUFFIX,lnhsjob.com
+DOMAIN-SUFFIX,lnkx.one
 DOMAIN-SUFFIX,load.getaphotographer.com
 DOMAIN-SUFFIX,load.ss.altafitgymclub.com
 DOMAIN-SUFFIX,load.sumome.com
@@ -8922,6 +8925,7 @@ DOMAIN-SUFFIX,mousetrace.com
 DOMAIN-SUFFIX,movable-ink-6710.com
 DOMAIN-SUFFIX,movies-watch-time.club
 DOMAIN-SUFFIX,moviesflix4k.work
+DOMAIN-SUFFIX,mowell.tech
 DOMAIN-SUFFIX,mp-gb-sdklog.kurogames.net
 DOMAIN-SUFFIX,mp.cwtv.com
 DOMAIN-SUFFIX,mp.imgur.com
@@ -10062,6 +10066,7 @@ DOMAIN-SUFFIX,prod-ue1-metrics.hingeprod.net
 DOMAIN-SUFFIX,prod.adjoe.zone
 DOMAIN-SUFFIX,prod.cm.publishers.advertising.a2z.com
 DOMAIN-SUFFIX,prod.event.mwm-asset-manager.mwmwebapis.com
+DOMAIN-SUFFIX,prod.events.mwm-publishing-platform.mwmwebapis.com
 DOMAIN-SUFFIX,prod.fennec.atp.fox
 DOMAIN-SUFFIX,prod.otel.kaizen.nvidia.com
 DOMAIN-SUFFIX,prod.report.nacustomerexperience.citi.com
@@ -13789,6 +13794,7 @@ DOMAIN-SUFFIX,umami.mango.nyc
 DOMAIN-SUFFIX,umami.mcpgood.com
 DOMAIN-SUFFIX,umami.mertwang.top
 DOMAIN-SUFFIX,umami.napoboczu.pl
+DOMAIN-SUFFIX,umami.reelix.ac
 DOMAIN-SUFFIX,umami.shiaqiang.cv
 DOMAIN-SUFFIX,umami.trackiq.com
 DOMAIN-SUFFIX,umami.trapilot.ai

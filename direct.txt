@@ -1,6 +1,6 @@
 # Surge DOMAIN-SET: direct.txt (direct)
 # Description: Domains that should connect directly. Upstream Loyalsoldier/surge-rules ruleset/direct.txt converted from Surge RULE-SET format.
-# Generated: 2026-12-11T09:18:18+00:00
+# Generated: 2026-12-12T09:47:37+00:00
 # Sources:
 #   [surge_rule_set] https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/direct.txt
 #   [include] includes/direct/bitget.txt
@@ -9,7 +9,7 @@
 #   [exclude] excludes/direct/recaptcha.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/reject/google-telemetry.txt
-# Counts: upstream=108732, local=2, total(deduped)=108572, excluded=33
+# Counts: upstream=108681, local=2, total(deduped)=108521, excluded=33
 #
 # Use in Surge config: DOMAIN-SET,<url>,DIRECT
 # Format:
@@ -2016,7 +2016,6 @@
 .17mqw.com
 .17ms.com
 .17neo.com
-.17oh.com
 .17ok.com
 .17only.net
 .17p.co
@@ -2840,7 +2839,6 @@
 .258zw.com
 .25992.com
 .25az.com
-.25dir.com
 .25dx.com
 .25game.com
 .25kf.com
@@ -8974,7 +8972,6 @@ adcdownload.apple.com.akadns.net
 .adjdds.com
 .adjucai.com
 .adjwl.com
-.adjyc.com
 .adkjpx.com
 .adkwai.com
 .adl163.com
@@ -10019,7 +10016,6 @@ adservice.google.com
 .aixin-life.net
 .aixinmusic.com
 .aixinwechat.com
-.aixinwu.org
 .aixiu.net
 .aixiuyingyu.com
 .aixq.cc
@@ -11961,7 +11957,6 @@ apptrailers.itunes.apple.com
 .atzjg.net
 .atzlinux.com
 .atzuche.com
-.au-daiwa.shop
 .aube-archi.com
 .aubemobile.com
 .aubor-ind.com
@@ -12523,7 +12518,6 @@ avail.googleflights.net
 .b93a0ccdfcd1d26c.com
 .b9ad.com
 .b9bdc7d62dfb0e5e.com
-.b9noqayb1s.work
 .ba-hospital.com
 .ba1400.com
 .ba20db47708bc51f.com
@@ -14421,7 +14415,6 @@ beacons3.gvt2.com
 .bifiv.com
 .big-bit.com
 .big-shanghai.com
-.bigaaa.net
 .bigaka.com
 .bigan.net
 .bigbaicai.com
@@ -15369,6 +15362,7 @@ beacons3.gvt2.com
 .bjxzlou.com
 .bjyah.com
 .bjyald.com
+.bjybzjx.com
 .bjyc.online
 .bjycwa.com
 .bjycxh.com
@@ -15630,6 +15624,7 @@ beacons3.gvt2.com
 .bluetowngroup.com
 .bluetrum.com
 .bluewhaleremote.com
+.blueyeeeee.xyz
 .bluezz.net
 .blurdev.com
 .blwire.com
@@ -17274,7 +17269,6 @@ cache.pack.google.com
 .can-lead.com
 .can.tv
 .cana.space
-.canaan-creative.com
 .canaanmt.com
 .canalmuseum.net
 .canasy.com
@@ -17593,7 +17587,6 @@ cache.pack.google.com
 .cbd-china.com
 .cbd0512.com
 .cbd263.com
-.cbdcn.com
 .cbdio.com
 .cbdstest.download.prss.microsoft.com
 .cbdz13.com
@@ -20594,7 +20587,6 @@ checkin.gstatic.com
 .chinauwei.com
 .chinava.net
 .chinavalin.com
-.chinavas.com
 .chinavcpe.com
 .chinavfx.net
 .chinavideo.org
@@ -21616,7 +21608,6 @@ cl5.apple.com
 .cleverschool.com
 .clewm.net
 .clfcgc.com
-.clfdked.icu
 .clfile.com
 .clfzsn.com
 .clgcxs.com
@@ -22854,7 +22845,6 @@ cn.windowssearch.com
 .cnszjlt.com
 .cnszxw.com
 .cnszyzz.com
-.cntagore.com
 .cntaiping.com
 .cntally.com
 .cntangka.com
@@ -28526,7 +28516,6 @@ doubleclick.net
 .douyabo.com
 .douyadaili.com
 .douyin.com
-.douyin766.com
 .douyinact.com
 .douyinact.net
 .douyincdn.com
@@ -31959,7 +31948,6 @@ experiments.apple.com
 .faniuwenda.com
 .fanjianhome.com
 .fanjinyan.com
-.fanjunyang.zone
 .fankebang.com
 .fankhome.com
 .fankuweb.com
@@ -34585,7 +34573,6 @@ g3.gstatic.com
 .gai.net
 .gaiamount.com
 .gaiaworkforce.com
-.gaibang365.com
 .gaibar.com
 .gaibieshu.net
 .gaicas.com
@@ -40739,7 +40726,6 @@ guzzoni.smoot.apple.com
 .haha33.com
 .haha360.com
 .haha365.com
-.haha9911.com
 .hahack.com
 .hahaertong.com
 .hahait.com
@@ -41078,7 +41064,6 @@ guzzoni.smoot.apple.com
 .handfree.work
 .handone.com
 .handongkj.com
-.handongruanjian.com
 .handpk.com
 .handsfree.work
 .handu.com
@@ -41941,7 +41926,6 @@ guzzoni.smoot.apple.com
 .hbnz.net
 .hbomick.com
 .hbooker.com
-.hboxs.com
 .hbpangu.net
 .hbpch.com
 .hbpengxi.com
@@ -41967,7 +41951,6 @@ guzzoni.smoot.apple.com
 .hbrcxcl.com
 .hbrdt.com
 .hbrebond.com
-.hbrfxh.com
 .hbriso.com
 .hbrmhospital.com
 .hbrsks.co
@@ -45387,7 +45370,6 @@ guzzoni.smoot.apple.com
 .huajianmed.com
 .huajiantong.com
 .huajiao.com
-.huajiaow.com
 .huajiaowu.com
 .huajicnc.com
 .huajieai.com
@@ -48479,7 +48461,6 @@ i.pki.goog
 .ijunxun.com
 .ijuzhong.com
 .ijzhang.com
-.ik123.com
 .ik3cloud.com
 .ikafan.com
 .ikahe.com
@@ -49296,7 +49277,6 @@ iosapps.itunes.g.aaplimg.com
 .iotyeas.com
 .iotyes.com
 .iouluo.com
-.ioxunyun.com
 .ip-guard.net
 .ip-soc.com
 .ip.plus
@@ -49405,7 +49385,6 @@ iphone-ld.origin-apple.com.akadns.net
 .ipplus360.com
 .ippsport.com
 .ippzone.com
-.ipr007.com
 .ipr114.net
 .ipr123.com
 .iprabc.com
@@ -50434,7 +50413,6 @@ izattime.qcomgeo2.com
 .jcbmt.com
 .jccchina.com
 .jccinema.com
-.jccjtwl.com
 .jccpay.com
 .jccsoc.com
 .jccug.com
@@ -50824,7 +50802,6 @@ izattime.qcomgeo2.com
 .jfagroup.com
 .jfapp.net
 .jfbcb.com
-.jfbuilding.com
 .jfchinese.com
 .jfcjt.com
 .jfcoo.com
@@ -53486,7 +53463,6 @@ js-cdn.music.apple.com
 .jsjdzf.com
 .jsjeda.com
 .jsjform.com
-.jsjfz.com
 .jsjgbxg.com
 .jsjgtz.com
 .jsjhtz.com
@@ -55927,7 +55903,6 @@ js-cdn.music.apple.com
 .kjycx.com
 .kjyicdn.com
 .kjykcdn.com
-.kjyun123.com
 .kjzhan.com
 .kjzj.com
 .kjzx.net
@@ -57176,7 +57151,6 @@ ksn-verdict.geoksn.kaspersky.com
 .laimaidi.com
 .lainzy.net
 .laiqi.net
-.laiqm.com
 .laiqukankan.com
 .laird-tek.com
 .laisai.com
@@ -57510,7 +57484,6 @@ ksn-verdict.geoksn.kaspersky.com
 .laomaotao.net
 .laomaotao.org
 .laomaotaopan.com
-.laomatou.com
 .laomo.me
 .laomoe.com
 .laomu.net
@@ -59372,7 +59345,6 @@ ksn-verdict.geoksn.kaspersky.com
 .liunian.info
 .liunianbanxia.com
 .liunn.com
-.liurq.com
 .liushen.fun
 .liushidong.com
 .liushuishiyin.com
@@ -59829,7 +59801,6 @@ ksn-verdict.geoksn.kaspersky.com
 .logodao.com
 .logodashi.com
 .logohhh.com
-.logoly.pro
 .logoqq.com
 .logory.com
 .logosheji.com
@@ -61907,7 +61878,6 @@ maps.apple.com
 .mashangshijie.com
 .mashangxue123.com
 .mashiro.me
-.mashrabiya-screen.com
 .masikkk.com
 .masjfc.com
 .masjinquan.com
@@ -63094,7 +63064,6 @@ mesu.apple.com
 .microdiode.com
 .microdreams.com
 .microfotos.com
-.microfountain.com
 .micronetpay.com
 .microrui.net
 .microsate.com
@@ -63322,7 +63291,6 @@ mesu.apple.com
 .mineharmony.cc
 .minei.com
 .minekuai.com
-.mineplugin.org
 .minerhome.com
 .mineru.net
 .minesage.com
@@ -65721,7 +65689,6 @@ mzstorekit.itunes.apple.com
 .ncwsxh.org
 .ncwsxx.com
 .ncxhrc.com
-.ncxinshou.com
 .ncxuw.com
 .ncyscb.com
 .ncyunqi.com
@@ -67013,7 +66980,6 @@ mzstorekit.itunes.apple.com
 .nmpfkj.com
 .nmrdata.com
 .nmslwsnd.com
-.nmt2.com
 .nmufh.com
 .nmvps.com
 .nmwbk.com
@@ -69198,7 +69164,6 @@ pagead-googlehosted.l.google.com
 .pan-good.com
 .pan-ics.com
 .pan-key.com
-.pan131.com
 .pan8.net
 .panabit.com
 .panaihua.com
@@ -74256,7 +74221,6 @@ recaptcha-cn.net
 .reconova.com
 .recordpharm.com
 .recovery-soft.com
-.recovery-transfer.com
 .recoye.com
 .recuvachina.com
 .recycle366.com
@@ -78839,7 +78803,6 @@ shell.cdn.office.net
 .shjyou.com
 .shjyyx.com
 .shjzfs.com
-.shjzfutures.com
 .shjzzjf.net
 .shkaihang.com
 .shkamoer.com
@@ -80147,7 +80110,6 @@ shell.cdn.office.net
 .siomxity.net
 .sipai.com
 .sipaphoto.com
-.sipatsaw.com
 .sipcdc.com
 .sipco.com
 .sipedu.net
@@ -82530,7 +82492,6 @@ su.itunes.apple.com
 .suoluomei.com
 .suorang.com
 .suosihulian.com
-.suotn.com
 .suoxin5.com
 .suoyiren.com
 .supafa.com
@@ -82833,7 +82794,6 @@ swdist.apple.com.akadns.net
 .swordofmorning.com
 .swords.center
 .swordtt.com
-.swpubar.com
 .swq242xc54.com
 .swrjzxw.com
 .swsbw.com
@@ -83944,7 +83904,6 @@ sync.itunes.apple.com
 .szstariver.com
 .szstartec.com
 .szsti.org
-.szstndzsw.com
 .szstyle.cc
 .szsuanli.com
 .szsunwin.com
@@ -83966,6 +83925,7 @@ sync.itunes.apple.com
 .sztalent.org
 .sztanzo.com
 .sztara.com
+.sztbkj.com
 .sztc.com
 .sztd123.com
 .szte.com
@@ -86825,7 +86785,6 @@ tj-pod3-smp-device.apple.com
 .togocareer.com
 .togogo.net
 .togoo.com
-.tohfox.com
 .tohosting.com
 .tohosting.net
 .tohours.com
@@ -89231,7 +89190,6 @@ upp.itunes.apple.com
 .upxuan.com
 .upyun.com
 .upzxt.com
-.upzxt.net
 .uq-express.com
 .uqbike.com
 .uqche.com
@@ -89573,7 +89531,6 @@ upp.itunes.apple.com
 .v78q.com
 .v84tz11w7.com
 .v8gb.com
-.v977.com
 .v9b5n91.com
 .va-etong.com
 .vaakwe.com
@@ -91433,7 +91390,6 @@ valid.origin-apple.com.akadns.net
 .wdfxw.net
 .wdgf.com
 .wdghy.com
-.wdiyi.com
 .wdj21.com
 .wdjimg.com
 .wdjiyili.com
@@ -92704,7 +92660,6 @@ weatherkit.apple.com
 .whptc.org
 .whpx.net
 .whqcbj.com
-.whqcpx.com
 .whqcst.com
 .whqianxing.com
 .whqjjt.com
@@ -93667,7 +93622,6 @@ weatherkit.apple.com
 .workbuddy.ai
 .workbuddy.host
 .workbuddy.link
-.workchat.com
 .workec.com
 .workehr.com
 .workerman.net
@@ -98934,7 +98888,6 @@ xtratime.qcomgeo2.com
 .xzgtjt.com
 .xzgxwq.com
 .xzhclub.com
-.xzhh966888.com
 .xzhhbfesco.com
 .xzhichang.com
 .xzhizao.com
@@ -100700,7 +100653,6 @@ xtratime.qcomgeo2.com
 .yingyuxiaoshuo.com
 .yingzhantong.com
 .yingzhongshare.com
-.yingzicms.com
 .yingzt.com
 .yinhai.com
 .yinhang123.net
@@ -102487,7 +102439,6 @@ xtratime.qcomgeo2.com
 .yu-electronics.net
 .yu163.com
 .yu4l.com
-.yu7l.com
 .yu7s.com
 .yuaigongwu.com
 .yuaiweiwu.com
@@ -102723,7 +102674,6 @@ xtratime.qcomgeo2.com
 .yuetu.tech
 .yuetuvip.com
 .yuetuvip.net
-.yuewanggd.com
 .yuewei007.com
 .yueweimusic.com
 .yuewen.com
@@ -105186,7 +105136,6 @@ xtratime.qcomgeo2.com
 .zhengwutong.com
 .zhengxiaoling.com
 .zhengxinbao.com
-.zhengxing021.com
 .zhengxingzhijia.com
 .zhengyang-tek.com
 .zhengyaokeji.net
