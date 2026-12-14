@@ -1,6 +1,6 @@
 # Surge DOMAIN-SET: reject.txt (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-12-13T07:37:27+00:00
+# Generated: 2026-12-14T08:03:52+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=15418, local=1, total(deduped)=14777, excluded=29
+# Counts: upstream=15422, local=1, total(deduped)=14781, excluded=29
 #
 # Use in Surge config: DOMAIN-SET,<url>,REJECT
 # Format:
@@ -2670,6 +2670,7 @@ apilog-web.acfun.cn
 .araklet.mediagene.co.jp
 .araplhn.org
 .arcadeweb.com
+.archivedetpartitionvi.shop
 .arcspire.io
 .ardance.org
 .ariane.abtasty.com
@@ -3338,6 +3339,7 @@ bs.mail.ru
 .caerulus.io
 .cafe-latte.myshoplus.com
 .cafe-log.myshoplus.com
+.cafe24hosting.weblog.cafe24.com
 .cafflekiloton.com
 .calameo-beacon.global.ssl.fastly.net
 .call-tracking.co.uk
@@ -11888,6 +11890,7 @@ stats.dev.telega.info
 .stats.getleadq.ru
 .stats.geumseongyoon.com
 .stats.ghiles.shop
+.stats.ghostflix.st
 .stats.gochalkboard.com
 .stats.gogrin.co.uk
 .stats.golv4.com
@@ -12210,6 +12213,7 @@ stats.telega.info
 .stats.wielkareklama.eu
 .stats.wired.com
 .stats.wirobox.com
+.stats.wolftv.st
 .stats.wordladderdaily.com
 .stats.wordpress.com
 .stats.work-life-freedom.com

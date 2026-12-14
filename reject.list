@@ -1,6 +1,6 @@
 # Surge RULE-SET: reject.list (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-12-13T07:37:27+00:00
+# Generated: 2026-12-14T08:03:52+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=15418, local=1, total(deduped)=14777, excluded=29
+# Counts: upstream=15422, local=1, total(deduped)=14781, excluded=29
 #
 # Use in Surge config: RULE-SET,<url>,REJECT
 # Format:
@@ -2672,6 +2672,7 @@ DOMAIN-SUFFIX,ar-x.site
 DOMAIN-SUFFIX,araklet.mediagene.co.jp
 DOMAIN-SUFFIX,araplhn.org
 DOMAIN-SUFFIX,arcadeweb.com
+DOMAIN-SUFFIX,archivedetpartitionvi.shop
 DOMAIN-SUFFIX,arcspire.io
 DOMAIN-SUFFIX,ardance.org
 DOMAIN-SUFFIX,ariane.abtasty.com
@@ -3340,6 +3341,7 @@ DOMAIN-SUFFIX,cads.scalemonk.com
 DOMAIN-SUFFIX,caerulus.io
 DOMAIN-SUFFIX,cafe-latte.myshoplus.com
 DOMAIN-SUFFIX,cafe-log.myshoplus.com
+DOMAIN-SUFFIX,cafe24hosting.weblog.cafe24.com
 DOMAIN-SUFFIX,cafflekiloton.com
 DOMAIN-SUFFIX,calameo-beacon.global.ssl.fastly.net
 DOMAIN-SUFFIX,call-tracking.co.uk
@@ -11890,6 +11892,7 @@ DOMAIN-SUFFIX,stats.getfurio.com
 DOMAIN-SUFFIX,stats.getleadq.ru
 DOMAIN-SUFFIX,stats.geumseongyoon.com
 DOMAIN-SUFFIX,stats.ghiles.shop
+DOMAIN-SUFFIX,stats.ghostflix.st
 DOMAIN-SUFFIX,stats.gochalkboard.com
 DOMAIN-SUFFIX,stats.gogrin.co.uk
 DOMAIN-SUFFIX,stats.golv4.com
@@ -12212,6 +12215,7 @@ DOMAIN-SUFFIX,stats.whatsmynameapps.us
 DOMAIN-SUFFIX,stats.wielkareklama.eu
 DOMAIN-SUFFIX,stats.wired.com
 DOMAIN-SUFFIX,stats.wirobox.com
+DOMAIN-SUFFIX,stats.wolftv.st
 DOMAIN-SUFFIX,stats.wordladderdaily.com
 DOMAIN-SUFFIX,stats.wordpress.com
 DOMAIN-SUFFIX,stats.work-life-freedom.com
