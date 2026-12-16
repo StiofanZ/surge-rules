@@ -1,13 +1,13 @@
 # Surge DOMAIN-SET: proxy.txt (proxy)
 # Description: Domains that should go through a proxy. Upstream Loyalsoldier/surge-rules proxy.txt and ruleset/gfw.txt plus local OpenAI/ChatGPT allowlist supplement.
-# Generated: 2026-12-15T14:12:20+00:00
+# Generated: 2026-12-16T08:43:26+00:00
 # Sources:
 #   [domain_set] https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/proxy.txt
 #   [surge_rule_set] https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/gfw.txt
 #   [include] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=31804, local=27, total(deduped)=26647, excluded=3
+# Counts: upstream=31811, local=27, total(deduped)=26654, excluded=3
 #
 # Use in Surge config: DOMAIN-SET,<url>,PROXY
 # Format:
@@ -22628,6 +22628,7 @@ time.ufe.cz
 .timestalks.com
 .timeweb.cloud
 .timeweb.com
+.timeweb.org
 .timeweb.tech
 .timewebcloud.kz
 .timi1.me
@@ -23092,11 +23093,14 @@ time.ufe.cz
 .tw-blog.com
 .tw.jiepang.com
 .tw01.org
+.tw1.ru
+.tw1.su
 .tw985.com
 .twapperkeeper.com
 .twaud.io
 .twavking.com
 .twblogger.com
+.twc1.net
 .twca.com.tw
 .twcomix.com
 .twcstorage.ru
@@ -23348,6 +23352,7 @@ ubisoft.siteintercept.qualtrics.com
 .underhentai.net
 .underlords.com
 .underwoodammo.com
+.undetectable.ai
 .unext-info.jp
 .unext.co.jp
 .unext.jp
@@ -24697,6 +24702,7 @@ vsmarketplacebadge.apphb.com
 .webshare.io
 .website-files.com
 .website.new
+.webtm.ru
 .webtoons.com
 .webtoonscorp.com
 .webtype.com
@@ -26219,6 +26225,7 @@ yangzhi.app
 .youtrannytube.com
 .youtu.be
 .youtube
+.youtube-3rd-party.com
 .youtube-nocookie.com
 .youtube.ae
 .youtube.al
