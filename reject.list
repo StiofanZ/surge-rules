@@ -1,6 +1,6 @@
 # Surge RULE-SET: reject.list (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-12-16T08:43:55+00:00
+# Generated: 2026-12-17T00:23:52+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=19071, local=1, total(deduped)=18432, excluded=29
+# Counts: upstream=19077, local=1, total(deduped)=18438, excluded=29
 #
 # Use in Surge config: RULE-SET,<url>,REJECT
 # Format:
@@ -1454,6 +1454,7 @@ DOMAIN-SUFFIX,agentinteractive.com
 DOMAIN-SUFFIX,aghtag.tech
 DOMAIN-SUFFIX,agi-static.indiatimes.com
 DOMAIN-SUFFIX,agilemedia.jp
+DOMAIN-SUFFIX,agilesrv.com
 DOMAIN-SUFFIX,agillic.eu
 DOMAIN-SUFFIX,agilone.com
 DOMAIN-SUFFIX,agkn.com
@@ -5466,6 +5467,7 @@ DOMAIN-SUFFIX,download.350.com
 DOMAIN-SUFFIX,download.gameanalytics.com
 DOMAIN-SUFFIX,download.jword.jp
 DOMAIN-SUFFIX,downloadshi.b-cdn.net
+DOMAIN-SUFFIX,dp-collect.elementagames.com
 DOMAIN-SUFFIX,dp1fzft1fdb84.cloudfront.net
 DOMAIN-SUFFIX,dpbolvw.net
 DOMAIN-SUFFIX,dpdvx.com
@@ -6119,6 +6121,7 @@ DOMAIN-SUFFIX,evt.24.com
 DOMAIN-SUFFIX,evt.houzz.com
 DOMAIN-SUFFIX,evt.ilovepdf.com
 DOMAIN-SUFFIX,evt.mxplay.com
+DOMAIN-SUFFIX,evt.red-conversion.com
 DOMAIN-SUFFIX,evts.ecocart.io
 DOMAIN-SUFFIX,evyy.net
 DOMAIN-SUFFIX,ew1.reg.bigdata.ssp.samsung.com
@@ -7994,6 +7997,7 @@ DOMAIN-SUFFIX,log.dramaboxdb.com
 DOMAIN-SUFFIX,log.dzen.ru
 DOMAIN-SUFFIX,log.easy39.com
 DOMAIN-SUFFIX,log.ecgh.dk
+DOMAIN-SUFFIX,log.elementagames.com
 DOMAIN-SUFFIX,log.enuri.com
 DOMAIN-SUFFIX,log.espn.com
 DOMAIN-SUFFIX,log.estand.jp
@@ -12770,6 +12774,7 @@ DOMAIN-SUFFIX,realizerecess.com
 DOMAIN-SUFFIX,realsrv.com
 DOMAIN-SUFFIX,realtime-logger.production-public.tubi.io
 DOMAIN-SUFFIX,realtime-profiling.datarize.ai
+DOMAIN-SUFFIX,realtime-signalr.roblox.com
 DOMAIN-SUFFIX,realtimely.io
 DOMAIN-SUFFIX,realtracker.com
 DOMAIN-SUFFIX,realytics.io
@@ -15409,6 +15414,7 @@ DOMAIN-SUFFIX,stormcontainertag.com
 DOMAIN-SUFFIX,stormiq.com
 DOMAIN-SUFFIX,storystack.com
 DOMAIN-SUFFIX,stracker.rmg.ru
+DOMAIN-SUFFIX,stralia.link
 DOMAIN-SUFFIX,strands.com
 DOMAIN-SUFFIX,stream-log.profilepassport.jp
 DOMAIN-SUFFIX,stream.corporatefinanceinstitute.com
