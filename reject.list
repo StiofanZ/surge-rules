@@ -1,6 +1,6 @@
 # Surge RULE-SET: reject.list (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-12-17T00:23:52+00:00
+# Generated: 2026-12-17T22:18:00+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=19077, local=1, total(deduped)=18438, excluded=29
+# Counts: upstream=19095, local=1, total(deduped)=18455, excluded=29
 #
 # Use in Surge config: RULE-SET,<url>,REJECT
 # Format:
@@ -886,6 +886,7 @@ DOMAIN-SUFFIX,adentifi.com
 DOMAIN-SUFFIX,adeqmedia.com
 DOMAIN-SUFFIX,adeventtracker.spotify.com
 DOMAIN-SUFFIX,adeventtrackermonitoring.spotify.com
+DOMAIN-SUFFIX,adexchangeclear.com
 DOMAIN-SUFFIX,adf.shinobi.jp
 DOMAIN-SUFFIX,adf.underhentai.net
 DOMAIN-SUFFIX,adfenix.com
@@ -962,6 +963,7 @@ DOMAIN-SUFFIX,admaster.com.cn
 DOMAIN-SUFFIX,admaster.cz
 DOMAIN-SUFFIX,admatrix.jp
 DOMAIN-SUFFIX,admedia.com
+DOMAIN-SUFFIX,admediacore.com
 DOMAIN-SUFFIX,admetrica.ru
 DOMAIN-SUFFIX,admi49236.check-out.shop
 DOMAIN-SUFFIX,admicro1.vcmedia.vn
@@ -2970,6 +2972,7 @@ DOMAIN-SUFFIX,api.fusepowered.com
 DOMAIN-SUFFIX,api.gameanalytics.com
 DOMAIN-SUFFIX,api.gimbal.com
 DOMAIN-SUFFIX,api.grumft.com
+DOMAIN-SUFFIX,api.haobird.site
 DOMAIN-SUFFIX,api.horseweb.com
 DOMAIN-SUFFIX,api.imdb.us-east-1.prod.mario.imdbtv.amazon.dev
 DOMAIN-SUFFIX,api.instant.one
@@ -3705,6 +3708,7 @@ DOMAIN-SUFFIX,bonitrust.de
 DOMAIN-SUFFIX,bonnieradnetwork.se
 DOMAIN-SUFFIX,bonuscake.ru
 DOMAIN-SUFFIX,bonuscounter.de
+DOMAIN-SUFFIX,bony-teaching.com
 DOMAIN-SUFFIX,books-analytics-events.apple.com
 DOMAIN-SUFFIX,books-analytics-events.news.apple-dns.net
 DOMAIN-SUFFIX,boomerang.com.au
@@ -3770,6 +3774,7 @@ DOMAIN-SUFFIX,browser.pipe.aria.microsoft.com
 DOMAIN-SUFFIX,browsercfg-drcn.cloud.dbankcloud.cn
 DOMAIN-SUFFIX,brsrvr.com
 DOMAIN-SUFFIX,brt.studylabs.cn
+DOMAIN-SUFFIX,bruisedpollution.com
 DOMAIN-SUFFIX,brunettemattersrefused.com
 DOMAIN-SUFFIX,brwsrfrm.com
 DOMAIN,bs.mail.ru
@@ -6612,6 +6617,7 @@ DOMAIN-SUFFIX,ggbond.peaksite.tech
 DOMAIN-SUFFIX,gggpppht.com
 DOMAIN-SUFFIX,ggsfq.xyz
 DOMAIN-SUFFIX,gh.fanatical.com
+DOMAIN-SUFFIX,ghjyujgygjk.live
 DOMAIN-SUFFIX,ghtinc.com
 DOMAIN-SUFFIX,gia.jd.com
 DOMAIN-SUFFIX,gid.tapapis.cn
@@ -6951,6 +6957,7 @@ DOMAIN-SUFFIX,hentheautumnca.org
 DOMAIN-SUFFIX,henwilkson.com
 DOMAIN-SUFFIX,hepsiads-gw.hepsiburada.com
 DOMAIN-SUFFIX,hermes.allo-media.net
+DOMAIN-SUFFIX,heroagigo.com
 DOMAIN-SUFFIX,herogrid.com
 DOMAIN-SUFFIX,hesads.akamaized.net
 DOMAIN-SUFFIX,hestherchiffer.com
@@ -10804,6 +10811,7 @@ DOMAIN-SUFFIX,mercury.coupang.com
 DOMAIN-SUFFIX,message-hub-svc.usw2.cordial.com
 DOMAIN-SUFFIX,mesure.ad-works.fr
 DOMAIN-SUFFIX,mesure.pilovane.com
+DOMAIN-SUFFIX,meta.rtb.hurelax.com
 DOMAIN-SUFFIX,metalyzer.com
 DOMAIN-SUFFIX,metamx.com
 DOMAIN-SUFFIX,metcon.hulu.com
@@ -11466,6 +11474,7 @@ DOMAIN-SUFFIX,nmtracking.netflix.com
 DOMAIN-SUFFIX,noa.yahoo.com
 DOMAIN-SUFFIX,nocodelytics.com
 DOMAIN-SUFFIX,noibu.com
+DOMAIN-SUFFIX,noobstriker.com
 DOMAIN-SUFFIX,noonewillshop.com
 DOMAIN-SUFFIX,noowho.com
 DOMAIN-SUFFIX,nordicresearch.com
@@ -12300,6 +12309,7 @@ DOMAIN-SUFFIX,plugin.mediavoice.com
 DOMAIN-SUFFIX,plugin.mobopay.baidu.com
 DOMAIN-SUFFIX,plugin.ws
 DOMAIN-SUFFIX,plugins.soclminer.com.br
+DOMAIN-SUFFIX,plump-plastic.com
 DOMAIN-SUFFIX,plush-abuse.com
 DOMAIN-SUFFIX,plw6buurmlxhrlkm6wy3uk7cia0mprkq.lambda-url.ap-south-1.on.aws
 DOMAIN-SUFFIX,plxnt.com
@@ -12633,6 +12643,7 @@ DOMAIN-SUFFIX,qlitics.com
 DOMAIN-SUFFIX,qlog.adap.tv
 DOMAIN-SUFFIX,qmds-dev-samsung.com
 DOMAIN-SUFFIX,qnajplxtvz-a.akamaihd.net
+DOMAIN-SUFFIX,qobbt.top
 DOMAIN-SUFFIX,qobuz.surveysparrow.com
 DOMAIN-SUFFIX,qoijertneio.com
 DOMAIN-SUFFIX,qoopler.ru
@@ -12950,6 +12961,7 @@ DOMAIN-SUFFIX,richmediaads.com
 DOMAIN-SUFFIX,rigelink.com
 DOMAIN-SUFFIX,rightstats.com
 DOMAIN-SUFFIX,ringsrecord.com
+DOMAIN-SUFFIX,riskaudioblinked.com
 DOMAIN-SUFFIX,riskpoc.trip.com
 DOMAIN-SUFFIX,ritzumafma.com
 DOMAIN-SUFFIX,rixengine.com
@@ -13029,6 +13041,7 @@ DOMAIN-SUFFIX,rtblab.net
 DOMAIN-SUFFIX,rtbplatform.net
 DOMAIN-SUFFIX,rtbscale.com
 DOMAIN-SUFFIX,rtbserve.io
+DOMAIN-SUFFIX,rtbtrackie.com
 DOMAIN-SUFFIX,rtbuniverse.com
 DOMAIN-SUFFIX,rtc-logger-va.tiktokv.com
 DOMAIN-SUFFIX,rtc-logger.bytevcloud.com
@@ -16039,6 +16052,7 @@ DOMAIN-SUFFIX,tiser.com.au
 DOMAIN-SUFFIX,tisoomi-services.com
 DOMAIN-SUFFIX,titag.com
 DOMAIN-SUFFIX,tivan.naver.com
+DOMAIN-SUFFIX,tivan.video.yahoo.com
 DOMAIN-SUFFIX,tiz-cc95ue-309.com
 DOMAIN-SUFFIX,tizerclik.com
 DOMAIN-SUFFIX,tj.4p4pq.com
@@ -17015,10 +17029,12 @@ DOMAIN-SUFFIX,trueroas.io
 DOMAIN-SUFFIX,trusted-collector-bk.tmocce.com
 DOMAIN-SUFFIX,trustiseverything.de
 DOMAIN-SUFFIX,trustkiwi.com
+DOMAIN-SUFFIX,truthful-game.com
 DOMAIN-SUFFIX,truthfulsensor.com
 DOMAIN-SUFFIX,trv.upperbooking.com
 DOMAIN-SUFFIX,trx-hub.com
 DOMAIN-SUFFIX,trx.feeeda.com
+DOMAIN-SUFFIX,tryvisitor.com
 DOMAIN-SUFFIX,tryzens-analytics.com
 DOMAIN-SUFFIX,ts-analysis.shoalter.com
 DOMAIN-SUFFIX,ts.delfi.lt
@@ -18398,6 +18414,7 @@ DOMAIN-SUFFIX,zaimlytics.ru
 DOMAIN-SUFFIX,zanox-affiliate.de
 DOMAIN-SUFFIX,zanox.com
 DOMAIN-SUFFIX,zap.cdn.zynga.com
+DOMAIN-SUFFIX,zbhuafx.com
 DOMAIN-SUFFIX,zc.adswizz.com
 DOMAIN-SUFFIX,zcode11.me
 DOMAIN-SUFFIX,zdbb.net

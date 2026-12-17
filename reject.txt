@@ -1,6 +1,6 @@
 # Surge DOMAIN-SET: reject.txt (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-12-17T00:23:52+00:00
+# Generated: 2026-12-17T22:18:00+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=19077, local=1, total(deduped)=18438, excluded=29
+# Counts: upstream=19095, local=1, total(deduped)=18455, excluded=29
 #
 # Use in Surge config: DOMAIN-SET,<url>,REJECT
 # Format:
@@ -884,6 +884,7 @@ adblogger.vk.ru
 .adeqmedia.com
 .adeventtracker.spotify.com
 .adeventtrackermonitoring.spotify.com
+.adexchangeclear.com
 .adf.shinobi.jp
 .adf.underhentai.net
 .adfenix.com
@@ -960,6 +961,7 @@ adblogger.vk.ru
 .admaster.cz
 .admatrix.jp
 .admedia.com
+.admediacore.com
 .admetrica.ru
 .admi49236.check-out.shop
 .admicro1.vcmedia.vn
@@ -2968,6 +2970,7 @@ api.dashlytrack.app
 .api.gameanalytics.com
 .api.gimbal.com
 .api.grumft.com
+.api.haobird.site
 .api.horseweb.com
 .api.imdb.us-east-1.prod.mario.imdbtv.amazon.dev
 .api.instant.one
@@ -3703,6 +3706,7 @@ bloodhound.spotify.com
 .bonnieradnetwork.se
 .bonuscake.ru
 .bonuscounter.de
+.bony-teaching.com
 .books-analytics-events.apple.com
 .books-analytics-events.news.apple-dns.net
 .boomerang.com.au
@@ -3768,6 +3772,7 @@ bloodhound.spotify.com
 .browsercfg-drcn.cloud.dbankcloud.cn
 .brsrvr.com
 .brt.studylabs.cn
+.bruisedpollution.com
 .brunettemattersrefused.com
 .brwsrfrm.com
 bs.mail.ru
@@ -6610,6 +6615,7 @@ error-tracking.megamarket.tech
 .gggpppht.com
 .ggsfq.xyz
 .gh.fanatical.com
+.ghjyujgygjk.live
 .ghtinc.com
 .gia.jd.com
 .gid.tapapis.cn
@@ -6949,6 +6955,7 @@ google-analytics-suite.ozon.ru
 .henwilkson.com
 .hepsiads-gw.hepsiburada.com
 .hermes.allo-media.net
+.heroagigo.com
 .herogrid.com
 .hesads.akamaized.net
 .hestherchiffer.com
@@ -10802,6 +10809,7 @@ mc.yandex.net
 .message-hub-svc.usw2.cordial.com
 .mesure.ad-works.fr
 .mesure.pilovane.com
+.meta.rtb.hurelax.com
 .metalyzer.com
 .metamx.com
 .metcon.hulu.com
@@ -11464,6 +11472,7 @@ new-adv.ozon.ru
 .noa.yahoo.com
 .nocodelytics.com
 .noibu.com
+.noobstriker.com
 .noonewillshop.com
 .noowho.com
 .nordicresearch.com
@@ -12298,6 +12307,7 @@ pixel.yandex.com
 .plugin.mobopay.baidu.com
 .plugin.ws
 .plugins.soclminer.com.br
+.plump-plastic.com
 .plush-abuse.com
 .plw6buurmlxhrlkm6wy3uk7cia0mprkq.lambda-url.ap-south-1.on.aws
 .plxnt.com
@@ -12631,6 +12641,7 @@ prodvizhenie-adv.ozon.ru
 .qlog.adap.tv
 .qmds-dev-samsung.com
 .qnajplxtvz-a.akamaihd.net
+.qobbt.top
 .qobuz.surveysparrow.com
 .qoijertneio.com
 .qoopler.ru
@@ -12948,6 +12959,7 @@ report.ap.yandex-net.ru
 .rigelink.com
 .rightstats.com
 .ringsrecord.com
+.riskaudioblinked.com
 .riskpoc.trip.com
 .ritzumafma.com
 .rixengine.com
@@ -13027,6 +13039,7 @@ rs.mail.ru
 .rtbplatform.net
 .rtbscale.com
 .rtbserve.io
+.rtbtrackie.com
 .rtbuniverse.com
 .rtc-logger-va.tiktokv.com
 .rtc-logger.bytevcloud.com
@@ -16037,6 +16050,7 @@ target.vk.com
 .tisoomi-services.com
 .titag.com
 .tivan.naver.com
+.tivan.video.yahoo.com
 .tiz-cc95ue-309.com
 .tizerclik.com
 .tj.4p4pq.com
@@ -17013,10 +17027,12 @@ tracing-http.megamarket.tech
 .trusted-collector-bk.tmocce.com
 .trustiseverything.de
 .trustkiwi.com
+.truthful-game.com
 .truthfulsensor.com
 .trv.upperbooking.com
 .trx-hub.com
 .trx.feeeda.com
+.tryvisitor.com
 .tryzens-analytics.com
 .ts-analysis.shoalter.com
 .ts.delfi.lt
@@ -18396,6 +18412,7 @@ xapi.ozonru.me
 .zanox-affiliate.de
 .zanox.com
 .zap.cdn.zynga.com
+.zbhuafx.com
 .zc.adswizz.com
 .zcode11.me
 .zdbb.net
