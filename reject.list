@@ -1,6 +1,6 @@
 # Surge RULE-SET: reject.list (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-12-22T00:51:15+00:00
+# Generated: 2026-12-22T23:22:19+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=19123, local=1, total(deduped)=18481, excluded=29
+# Counts: upstream=19130, local=1, total(deduped)=18488, excluded=29
 #
 # Use in Surge config: RULE-SET,<url>,REJECT
 # Format:
@@ -4015,7 +4015,6 @@ DOMAIN-SUFFIX,cdn.defractal.com
 DOMAIN-SUFFIX,cdn.deviceinf.com
 DOMAIN-SUFFIX,cdn.dezacibesodexi.com
 DOMAIN-SUFFIX,cdn.dfsdk.com
-DOMAIN-SUFFIX,cdn.diginetica.net
 DOMAIN-SUFFIX,cdn.dsspn.com
 DOMAIN-SUFFIX,cdn.duospin-cz.com
 DOMAIN-SUFFIX,cdn.duospincasino1.cz
@@ -4125,7 +4124,6 @@ DOMAIN-SUFFIX,celxkpdir.com
 DOMAIN-SUFFIX,cengqinglin.cn
 DOMAIN-SUFFIX,centent.slreamplay.cc
 DOMAIN-SUFFIX,center.io
-DOMAIN-SUFFIX,centinelanalytica.com
 DOMAIN-SUFFIX,centralheat.me
 DOMAIN-SUFFIX,cerdmann.com
 DOMAIN-SUFFIX,cerineas.com
@@ -6750,6 +6748,7 @@ DOMAIN-SUFFIX,gpm-mon-va.bytegsdk.com
 DOMAIN-SUFFIX,gpm-mon-va.byteoversea.com
 DOMAIN-SUFFIX,gpskeeper.popinfo.jp
 DOMAIN-SUFFIX,graffiti-tags.apple.com
+DOMAIN-SUFFIX,grahuzvawo.de
 DOMAIN-SUFFIX,grandiose-object.com
 DOMAIN-SUFFIX,graph-fallback.instagram.com
 DOMAIN-SUFFIX,graph.instagram.com
@@ -8470,6 +8469,7 @@ DOMAIN-SUFFIX,matomo.1viemeilleure.eu
 DOMAIN-SUFFIX,matomo.21stcenturyskills.eu
 DOMAIN-SUFFIX,matomo.22kf.com
 DOMAIN-SUFFIX,matomo.3dpcs.eu
+DOMAIN-SUFFIX,matomo.5element.by
 DOMAIN-SUFFIX,matomo.5sinnekaffee.de
 DOMAIN-SUFFIX,matomo.77bombaystreet.de
 DOMAIN-SUFFIX,matomo.7creative.eu
@@ -12620,6 +12620,7 @@ DOMAIN-SUFFIX,px.dmp.zaloapp.com
 DOMAIN-SUFFIX,px.dynamicyield.com
 DOMAIN-SUFFIX,px.gfycat.com
 DOMAIN-SUFFIX,px.mountain.com
+DOMAIN-SUFFIX,px.srvcs.tumblr.com
 DOMAIN-SUFFIX,px.staticfiles.at
 DOMAIN-SUFFIX,px.ucweb.com
 DOMAIN-SUFFIX,px.wpk.quark.cn
@@ -13028,6 +13029,7 @@ DOMAIN-SUFFIX,rrss.abc.es
 DOMAIN,rs.mail.ru
 DOMAIN-SUFFIX,rs.sinajs.cn
 DOMAIN-SUFFIX,rs6.net
+DOMAIN-SUFFIX,rsc-ads.vidaahub.com
 DOMAIN-SUFFIX,rsptkogqvascs.site
 DOMAIN-SUFFIX,rsra-ph.cdn-fileserver.com
 DOMAIN-SUFFIX,rsra.cdn-fileserver.com
@@ -13734,6 +13736,7 @@ DOMAIN-SUFFIX,smrtads.com
 DOMAIN-SUFFIX,smrtb.com
 DOMAIN-SUFFIX,smrtlnks.com
 DOMAIN-SUFFIX,smv.to
+DOMAIN-SUFFIX,snap.licdn.com
 DOMAIN-SUFFIX,snapads.com
 DOMAIN-SUFFIX,snat.goguardian.com
 DOMAIN-SUFFIX,sngmta.qq.com
@@ -13961,6 +13964,7 @@ DOMAIN-SUFFIX,spxx7cb5jt.elmquist.info
 DOMAIN-SUFFIX,spylog.com
 DOMAIN-SUFFIX,spylog.ru
 DOMAIN-SUFFIX,sq.requestads.com
+DOMAIN-SUFFIX,sqm.telemetry.microsoft.com
 DOMAIN-SUFFIX,squeezely.tech
 DOMAIN-SUFFIX,squidanalytics.com
 DOMAIN-SUFFIX,sr-client-cfg.amplitude.com
@@ -16012,6 +16016,7 @@ DOMAIN-SUFFIX,temptation.ad.nl
 DOMAIN-SUFFIX,tenant-content.apm.appfolio-analytics.com
 DOMAIN-SUFFIX,tencentads.com
 DOMAIN-SUFFIX,tentaculos.net
+DOMAIN-SUFFIX,ter-jrnl-na.vidaahub.com
 DOMAIN-SUFFIX,terabytemedia.com
 DOMAIN-SUFFIX,teralog.techhub.co.kr
 DOMAIN-SUFFIX,teraverseapp.com
@@ -16480,6 +16485,7 @@ DOMAIN-SUFFIX,trackedweb.net
 DOMAIN-SUFFIX,tracker-api.my.com
 DOMAIN-SUFFIX,tracker-beam.aktuality.sk
 DOMAIN-SUFFIX,tracker-dot-optimeeze.appspot.com
+DOMAIN-SUFFIX,tracker-ec-force.com
 DOMAIN-SUFFIX,tracker-proxy.getmimo.com
 DOMAIN-SUFFIX,tracker-rec.smart-bdash.com
 DOMAIN-SUFFIX,tracker-v4.gamedock.io
@@ -16589,6 +16595,7 @@ DOMAIN-SUFFIX,tracking-sales-pop.carecart.io
 DOMAIN-SUFFIX,tracking-sap.frodx.com
 DOMAIN-SUFFIX,tracking-server-prod-1.zenmxapps.com
 DOMAIN-SUFFIX,tracking-service.glority.com
+DOMAIN-SUFFIX,tracking-vss.vidaahub.com
 DOMAIN-SUFFIX,tracking-widget.fillr.com
 DOMAIN-SUFFIX,tracking.2048.com.hk
 DOMAIN-SUFFIX,tracking.2048.com.my

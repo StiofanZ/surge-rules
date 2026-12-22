@@ -1,6 +1,6 @@
 # Surge DOMAIN-SET: direct.txt (direct)
 # Description: Domains that should connect directly. Upstream Loyalsoldier/surge-rules ruleset/direct.txt converted from Surge RULE-SET format.
-# Generated: 2026-12-22T00:51:16+00:00
+# Generated: 2026-12-22T23:22:20+00:00
 # Sources:
 #   [surge_rule_set] https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/direct.txt
 #   [include] includes/direct/bitget.txt
@@ -9,7 +9,7 @@
 #   [exclude] excludes/direct/recaptcha.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/reject/google-telemetry.txt
-# Counts: upstream=108202, local=2, total(deduped)=108166, excluded=33
+# Counts: upstream=108156, local=2, total(deduped)=108120, excluded=33
 #
 # Use in Surge config: DOMAIN-SET,<url>,DIRECT
 # Format:
@@ -543,7 +543,6 @@
 .0577-it.com
 .0577365.net
 .0577cnw.com
-.0577gyy.com
 .0577home.net
 .0577hr.com
 .0577job.com
@@ -2209,7 +2208,6 @@
 .191game.com
 .192ly.com
 .192sm.com
-.1934xjzy.com
 .1937china.com
 .1937cn.com
 .1937nanjing.org
@@ -2242,7 +2240,6 @@
 .198game.com
 .198game.net
 .1990i.com
-.199238.vip
 .199508.com
 .199604.com
 .1997sty.com
@@ -2366,7 +2363,6 @@
 .1mushroom.com
 .1mutian.com
 .1mxian.com
-.1n1v97c96h.com
 .1nami.com
 .1nfinite.ai
 .1nmob.com
@@ -2557,7 +2553,6 @@
 .21cake.com
 .21cccc.com
 .21ccnn.com
-.21cd.com
 .21cloudbox.com
 .21cn.com
 .21cn.net
@@ -2835,7 +2830,6 @@
 .25mao.com
 .25nc.com
 .25pp.com
-.25q7ekcc67.com
 .25rk.com
 .25tmw.com
 .25un.com
@@ -3041,7 +3035,6 @@
 .2tt.net
 .2tubaobao.xyz
 .2tx.com
-.2umj.com
 .2v8d.com
 .2v9t3xf9z2.com
 .2w.com
@@ -5058,7 +5051,6 @@
 .51yes.com
 .51yey.com
 .51yhdai.com
-.51yhzp.com
 .51yidun.com
 .51yilu.com
 .51yip.com
@@ -5581,7 +5573,6 @@
 .56360.com
 .564.cc
 .5648.cc
-.56506666.com
 .5654.com
 .565882.com
 .56597.vip
@@ -6475,7 +6466,6 @@
 .6diy.com
 .6ds.me
 .6dsdcms.com
-.6du.in
 .6duoyu.com
 .6eat.com
 .6edigital.com
@@ -9296,7 +9286,6 @@
 .ahgssh.com
 .ahguangbo.com
 .ahgyrn.com
-.ahgzedu.com
 .ahhaige.com
 .ahhanmi.com
 .ahhaoze.com
@@ -9498,7 +9487,6 @@
 .aibaoxian.com
 .aibase.com
 .aibeike.com
-.aibiaomei.com
 .aibiaow.com
 .aibilun.com
 .aibo123.com
@@ -10000,6 +9988,7 @@
 .aixuejun.com
 .aixuekku.com
 .aixuetang.com
+.aixuex8.com
 .aixuexi.com
 .aixyy.com
 .aixzu.com
@@ -11273,7 +11262,6 @@ api.blipsandchitz.me
 .apichina.com
 .apicloud.com
 .apicx.asia
-.apifabric.net
 .apifox.com
 .apifoxmock.com
 .apigateway.info
@@ -11846,7 +11834,6 @@ api.blipsandchitz.me
 .atcc360.com
 .atchip.com
 .atcloudbox.com
-.atcontainer.com
 .atcpu.com
 .atengyun.com
 .aterminal.net
@@ -13181,7 +13168,6 @@ api.blipsandchitz.me
 .baoshuo.ren
 .baoshuo.xyz
 .baosight.com
-.baosiwushidhex.work
 .baosteel.com
 .baosteel.info
 .baosteelpackaging.com
@@ -13462,7 +13448,6 @@ api.blipsandchitz.me
 .bcisz.org
 .bcitb.com
 .bcjkcloud.com
-.bclcraft.com
 .bcmcdn.com
 .bcmonomial.xyz
 .bcn.cc
@@ -15146,7 +15131,6 @@ api.blipsandchitz.me
 .bjpcyd.com
 .bjpfh.com
 .bjpifu.com
-.bjpinweixuan.com
 .bjpmhyxh.com
 .bjpowernode.com
 .bjppa.com
@@ -15991,7 +15975,6 @@ api.blipsandchitz.me
 .boway.com
 .boweifeng.com
 .bowenkj.com
-.bowerp.com
 .bowok.com
 .bowu66.com
 .box-anchor.com
@@ -16212,7 +16195,6 @@ api.blipsandchitz.me
 .bsh-tech.com
 .bsh.com
 .bshare.com
-.bshark.com
 .bshgem.com
 .bshmzx.com
 .bshsrl.com
@@ -16902,7 +16884,6 @@ api.blipsandchitz.me
 .c4ys.com
 .c4yx.com
 .c50forum.com
-.c54sauo3y85m2g.com
 .c5b6bpoq7q.world
 .c5game.com
 .c5iot.com
@@ -16943,7 +16924,6 @@ api.blipsandchitz.me
 .ca168.com
 .ca315.com
 .ca39.com
-.ca9ce6rv872ce1.com
 .caa86.org
 .caaa-spacechina.com
 .caaad.com
@@ -19053,7 +19033,6 @@ api.blipsandchitz.me
 .chaping.tv
 .chappell1811.com
 .char123.com
-.charcaius.com
 .charge-mobile.com
 .chargedot.com
 .chargerlink.com
@@ -30405,7 +30384,6 @@ api.blipsandchitz.me
 .eleme.io
 .elemecdn.com
 .element3ds.com
-.elementaw.com
 .elementfresh.com
 .elenet.me
 .elephant-base.com
@@ -30624,7 +30602,6 @@ end.shallow.ink
 .engz.net
 .enianteam.com
 .enicn.com
-.eniu.com
 .enjerr.com
 .enjlink.com
 .enjoy.link
@@ -30680,6 +30657,7 @@ end.shallow.ink
 .ens4.com
 .enshide.com
 .enshijob.com
+.enshiparking.com
 .ensignworld.com
 .enstylement.com
 .ent001.com
@@ -31156,7 +31134,6 @@ end.shallow.ink
 .europewatch.com
 .europewatch.com.hk
 .eursell.com
-.eusercenter.com
 .eusoftbank.com
 .euwan.com
 .euzw.net
@@ -31183,7 +31160,6 @@ end.shallow.ink
 .evefashion.com
 .evening.me
 .event-lightning.com
-.eventown.com
 .events.pub
 .ever9527.com
 .everbox.net
@@ -31249,7 +31225,6 @@ end.shallow.ink
 .ew80.com
 .ew80.net
 .ew80yun.com
-.ew9z.com
 .ewang.com
 .ewaninfo.com
 .ewarecomputer.com
@@ -38111,7 +38086,6 @@ end.shallow.ink
 .gxbaidutg.com
 .gxbaikuang.com
 .gxbakj.com
-.gxbaozhiyue.com
 .gxbasic.com
 .gxbbwsw.com
 .gxbbwyl.com
@@ -39614,7 +39588,6 @@ end.shallow.ink
 .gxzhenghua.com
 .gxzhenhang.com
 .gxzhgz.com
-.gxzhicui.com
 .gxzhihui.com
 .gxzhisai.com
 .gxzhiyuanxing.com
@@ -42755,6 +42728,7 @@ end.shallow.ink
 .hfhuamei.com
 .hfi-health.com
 .hfish.net
+.hfjiyuan.com
 .hfjnxh.com
 .hfjscn.com
 .hfjsj.com
@@ -46192,7 +46166,6 @@ end.shallow.ink
 .huyanbao.com
 .huyanjie.com
 .huyaos.com
-.huyaruanwen.com
 .huyatvns.com
 .huyayue.com
 .huyn.com
@@ -50867,7 +50840,6 @@ izattime.qcomgeo2.com
 .jiangidea.com
 .jiangjizhong.com
 .jianglinminingindustry.com
-.jiangmama.net
 .jiangmike.com
 .jiangmin.com
 .jiangnan-group.com
@@ -51670,7 +51642,6 @@ izattime.qcomgeo2.com
 .jinianri.com
 .jining.com
 .jiningcoal.com
-.jiniu.work
 .jiniutech.com
 .jinjia.com
 .jinjiang-group.com
@@ -57308,6 +57279,7 @@ izattime.qcomgeo2.com
 .lattecake.com
 .lattefinance.com
 .lattice.vip
+.lattoflex-cn.com
 .laungee.com
 .laupqc.com
 .laurelfilms.com
@@ -59062,7 +59034,6 @@ izattime.qcomgeo2.com
 .liulantao.com
 .liulian.com
 .liulianga.com
-.liuliangcanmou.com
 .liuliangdada.com
 .liulianggo.com
 .liuliangguo.com
@@ -60709,7 +60680,6 @@ izattime.qcomgeo2.com
 .lylme.com
 .lylxjxc.com
 .lymarathon.com
-.lymxj.com
 .lymy1684.com
 .lyngrhec.sbs
 .lynjoy.com
@@ -61918,6 +61888,7 @@ izattime.qcomgeo2.com
 .mczhihui.com
 .mczsok.com
 .mczwlt.net
+.mczytech.com
 .mczyz.com
 .mczz.net
 .md5ma.com
@@ -63371,12 +63342,10 @@ izattime.qcomgeo2.com
 .mk-yiliao.com
 .mk1688.shop
 .mk2048.com
-.mk5.xyz
 .mkadept.com
 .mkaq.org
 .mkb0898.com
 .mkf.com
-.mki7rxcwmfe7c.com
 .mkjump.com
 .mkkcn.com
 .mklimg.com
@@ -63766,7 +63735,6 @@ izattime.qcomgeo2.com
 .mokatyper.com
 .mokayuedu.com
 .mokexapp.tv
-.mokeyjay.com
 .moko.cc
 .mokxing.com
 .molbase.com
@@ -70469,7 +70437,6 @@ izattime.qcomgeo2.com
 .pqyhigh.com
 .pqylow.com
 .pqymiddle.com
-.pqyvzr56aceitx.com
 .pqzhichan.com
 .pr020.com
 .pr027.com
@@ -72558,7 +72525,6 @@ izattime.qcomgeo2.com
 .qqq937.com
 .qqqiyemail.com
 .qqqiyeyouxiang.com
-.qqqmmm.com
 .qqrain.com
 .qqread.com
 .qqrizhi.com
@@ -73593,7 +73559,6 @@ izattime.qcomgeo2.com
 .rabbitpre.me
 .rabbitserve.com
 .rabschina.com
-.race604.com
 .racent.com
 .racetigertiming.com
 .rachina.org
@@ -81745,7 +81710,6 @@ izattime.qcomgeo2.com
 .studyfor.work
 .studyget.com
 .studygolang.com
-.studyhub.fun
 .studyingtours.com
 .studypay.com
 .studyquicks.com
@@ -82967,7 +82931,6 @@ izattime.qcomgeo2.com
 .sz-hyauto.com
 .sz-hzt.com
 .sz-iso.com
-.sz-jiahong.com
 .sz-jlc.co
 .sz-jlc.com
 .sz-jyd.net
@@ -84271,7 +84234,6 @@ izattime.qcomgeo2.com
 .taotoken.net
 .taotu8.net
 .taou.com
-.taourl.com
 .taoweng.site
 .taoxiangyoushu.com
 .taoxiaolu.com
@@ -84522,7 +84484,6 @@ izattime.qcomgeo2.com
 .tcping8.com
 .tcrcb.com
 .tcrcsc.com
-.tcs-y.com
 .tcsae.org
 .tcsasac.com
 .tcsdk.com
@@ -85636,7 +85597,6 @@ izattime.qcomgeo2.com
 .tianqihoubao.com
 .tianqiip.com
 .tianqijun.com
-.tianqilithium.com
 .tianqistatic.com
 .tianqiweiqi.com
 .tianqiyubao3.com
@@ -92564,7 +92524,6 @@ time.xtracloud.net
 .willwin91.com
 .wimetro.com
 .wimiar.com
-.win-haoxiang-win.com
 .win-man.com
 .win007.com
 .win1032.com
@@ -93624,7 +93583,6 @@ time.xtracloud.net
 .wtobj.com
 .wtoip.com
 .wtojob.com
-.wtoutiao.com
 .wtown.com
 .wtqianming.com
 .wts999.com
@@ -94166,7 +94124,6 @@ time.xtracloud.net
 .wxpmc.com
 .wxq.today
 .wxqcgc.com
-.wxqxbxg.com
 .wxrb.com
 .wxrc.com
 .wxrcgz.com
@@ -96090,7 +96047,6 @@ time.xtracloud.net
 .xinchengbio.com
 .xinchengge13.com
 .xinchengyue.com
-.xincheping.com
 .xinchess.com
 .xinchong.com
 .xinchuanbo.com
@@ -104525,7 +104481,6 @@ xtratime.qcomgeo2.com
 .zhangyupeng.com
 .zhangzepower.com
 .zhangzhao.me
-.zhangzhengfan.com
 .zhangzhongpei.com
 .zhangzhongyun.com
 .zhangzhuo.ltd
@@ -105192,7 +105147,6 @@ xtratime.qcomgeo2.com
 .zhiyoubao.com
 .zhiyousx.com
 .zhiys.com
-.zhiyu-china.com
 .zhiyuan-robot.com
 .zhiyuanbang.com
 .zhiyuanshijie.com

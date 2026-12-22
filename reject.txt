@@ -1,6 +1,6 @@
 # Surge DOMAIN-SET: reject.txt (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-12-22T00:51:15+00:00
+# Generated: 2026-12-22T23:22:19+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=19123, local=1, total(deduped)=18481, excluded=29
+# Counts: upstream=19130, local=1, total(deduped)=18488, excluded=29
 #
 # Use in Surge config: DOMAIN-SET,<url>,REJECT
 # Format:
@@ -4013,7 +4013,6 @@ bs.mail.ru
 .cdn.deviceinf.com
 .cdn.dezacibesodexi.com
 .cdn.dfsdk.com
-.cdn.diginetica.net
 .cdn.dsspn.com
 .cdn.duospin-cz.com
 .cdn.duospincasino1.cz
@@ -4123,7 +4122,6 @@ bs.mail.ru
 .cengqinglin.cn
 .centent.slreamplay.cc
 .center.io
-.centinelanalytica.com
 .centralheat.me
 .cerdmann.com
 .cerineas.com
@@ -6748,6 +6746,7 @@ google-analytics-suite.ozon.ru
 .gpm-mon-va.byteoversea.com
 .gpskeeper.popinfo.jp
 .graffiti-tags.apple.com
+.grahuzvawo.de
 .grandiose-object.com
 .graph-fallback.instagram.com
 .graph.instagram.com
@@ -8468,6 +8467,7 @@ marketplace-sentry.wb.ru
 .matomo.21stcenturyskills.eu
 .matomo.22kf.com
 .matomo.3dpcs.eu
+.matomo.5element.by
 .matomo.5sinnekaffee.de
 .matomo.77bombaystreet.de
 .matomo.7creative.eu
@@ -12618,6 +12618,7 @@ prodvizhenie-adv.ozon.ru
 .px.dynamicyield.com
 .px.gfycat.com
 .px.mountain.com
+.px.srvcs.tumblr.com
 .px.staticfiles.at
 .px.ucweb.com
 .px.wpk.quark.cn
@@ -13026,6 +13027,7 @@ report.ap.yandex-net.ru
 rs.mail.ru
 .rs.sinajs.cn
 .rs6.net
+.rsc-ads.vidaahub.com
 .rsptkogqvascs.site
 .rsra-ph.cdn-fileserver.com
 .rsra.cdn-fileserver.com
@@ -13732,6 +13734,7 @@ sentry.x5.ru
 .smrtb.com
 .smrtlnks.com
 .smv.to
+.snap.licdn.com
 .snapads.com
 .snat.goguardian.com
 .sngmta.qq.com
@@ -13959,6 +13962,7 @@ sentry.x5.ru
 .spylog.com
 .spylog.ru
 .sq.requestads.com
+.sqm.telemetry.microsoft.com
 .squeezely.tech
 .squidanalytics.com
 .sr-client-cfg.amplitude.com
@@ -16010,6 +16014,7 @@ target.vk.com
 .tenant-content.apm.appfolio-analytics.com
 .tencentads.com
 .tentaculos.net
+.ter-jrnl-na.vidaahub.com
 .terabytemedia.com
 .teralog.techhub.co.kr
 .teraverseapp.com
@@ -16478,6 +16483,7 @@ tracing-http.megamarket.tech
 .tracker-api.my.com
 .tracker-beam.aktuality.sk
 .tracker-dot-optimeeze.appspot.com
+.tracker-ec-force.com
 .tracker-proxy.getmimo.com
 .tracker-rec.smart-bdash.com
 .tracker-v4.gamedock.io
@@ -16587,6 +16593,7 @@ tracing-http.megamarket.tech
 .tracking-sap.frodx.com
 .tracking-server-prod-1.zenmxapps.com
 .tracking-service.glority.com
+.tracking-vss.vidaahub.com
 .tracking-widget.fillr.com
 .tracking.2048.com.hk
 .tracking.2048.com.my
