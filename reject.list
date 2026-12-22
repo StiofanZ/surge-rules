@@ -1,6 +1,6 @@
 # Surge RULE-SET: reject.list (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-12-20T21:48:23+00:00
+# Generated: 2026-12-22T00:51:15+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=19113, local=1, total(deduped)=18473, excluded=29
+# Counts: upstream=19123, local=1, total(deduped)=18481, excluded=29
 #
 # Use in Surge config: RULE-SET,<url>,REJECT
 # Format:
@@ -1361,7 +1361,6 @@ DOMAIN-SUFFIX,advnet.xyz
 DOMAIN-SUFFIX,advolve.io
 DOMAIN-SUFFIX,advombat.ru
 DOMAIN-SUFFIX,advortex.cloud
-DOMAIN-SUFFIX,adwell.app
 DOMAIN-SUFFIX,adword.ge
 DOMAIN-SUFFIX,adwords-community.com
 DOMAIN-SUFFIX,adwords.com
@@ -3655,6 +3654,7 @@ DOMAIN-SUFFIX,black6adv.com
 DOMAIN-SUFFIX,black77854.com
 DOMAIN-SUFFIX,blackcard-umami.netlify.app
 DOMAIN-SUFFIX,blakeunwanted.com
+DOMAIN-SUFFIX,blazingcdn.link
 DOMAIN-SUFFIX,bleua.ecefibwja.xyz
 DOMAIN-SUFFIX,blink.fra-01.braze.eu
 DOMAIN-SUFFIX,blink.willowmovies.com
@@ -4464,6 +4464,7 @@ DOMAIN-SUFFIX,collector.moderntv.eu
 DOMAIN-SUFFIX,collector.pi.spectrum.net
 DOMAIN-SUFFIX,collector.plarium.com
 DOMAIN-SUFFIX,collector.prod.expedia.com
+DOMAIN-SUFFIX,collector.pulse-internal-pre.schibsted.io
 DOMAIN-SUFFIX,collector.quizzop.com
 DOMAIN-SUFFIX,collector.reelevant.com
 DOMAIN-SUFFIX,collector.retailcrm.pro
@@ -5254,6 +5255,7 @@ DOMAIN-SUFFIX,dc.di.atlas.samsung.com
 DOMAIN-SUFFIX,dc.dqa.samsung.com
 DOMAIN-SUFFIX,dc.letv.com
 DOMAIN-SUFFIX,dc.oppomobile.com
+DOMAIN-SUFFIX,dc.schibsted.io
 DOMAIN-SUFFIX,dc121677.com
 DOMAIN-SUFFIX,dc5ig2fc8lg83.cloudfront.net
 DOMAIN-SUFFIX,dcjg1gv1px1h.cloudfront.net
@@ -5616,6 +5618,7 @@ DOMAIN-SUFFIX,e.geomaf.com
 DOMAIN-SUFFIX,e.getbageled.tech
 DOMAIN-SUFFIX,e.getsteerco.com
 DOMAIN-SUFFIX,e.gettankly.app
+DOMAIN-SUFFIX,e.higgsfield.ai
 DOMAIN-SUFFIX,e.homeenergyatlas.com
 DOMAIN-SUFFIX,e.houses-for-sale.co.il
 DOMAIN-SUFFIX,e.incomestories.org
@@ -6479,6 +6482,7 @@ DOMAIN-SUFFIX,g.wiser.day
 DOMAIN-SUFFIX,g1.tagtic.cn
 DOMAIN-SUFFIX,g10498469755.co
 DOMAIN-SUFFIX,g3.letv.com
+DOMAIN-SUFFIX,g4blin.ru
 DOMAIN-SUFFIX,g650.delcotimes.com
 DOMAIN-SUFFIX,g986.themorningsun.com
 DOMAIN-SUFFIX,ga-bq-py-1.appspot.com
@@ -7459,6 +7463,7 @@ DOMAIN-SUFFIX,ipcounter.de
 DOMAIN-SUFFIX,iper2.com
 DOMAIN-SUFFIX,iperceptions.com
 DOMAIN-SUFFIX,ipfingerprint.com
+DOMAIN-SUFFIX,ipfounder.net
 DOMAIN-SUFFIX,ipfrom.com
 DOMAIN-SUFFIX,ipgeolocation.abstractapi.com
 DOMAIN-SUFFIX,ipgrabber.ru
@@ -12989,6 +12994,7 @@ DOMAIN-SUFFIX,rlog.baifentan.com
 DOMAIN-SUFFIX,rlog.popin.cc
 DOMAIN-SUFFIX,rm.aarki.net
 DOMAIN-SUFFIX,rma.homedepot.com
+DOMAIN-SUFFIX,rmetrics.ru
 DOMAIN-SUFFIX,rmonitor.qq.com
 DOMAIN-SUFFIX,rmtag.com
 DOMAIN-SUFFIX,rnengage.com
@@ -16451,6 +16457,7 @@ DOMAIN-SUFFIX,track.ugamezone.com
 DOMAIN-SUFFIX,track.ullrai.com
 DOMAIN-SUFFIX,track.ultimate-guitar.com
 DOMAIN-SUFFIX,track.unidata.ai
+DOMAIN-SUFFIX,track.usa-memoryhealth.com
 DOMAIN-SUFFIX,track.wattpad.com
 DOMAIN-SUFFIX,track.wg-aff.com
 DOMAIN-SUFFIX,track.wildblue.com
@@ -18481,6 +18488,7 @@ DOMAIN-SUFFIX,zoossoft.net
 DOMAIN-SUFFIX,zowiedead.com
 DOMAIN-SUFFIX,zprk.io
 DOMAIN-SUFFIX,zqtk.net
+DOMAIN-SUFFIX,zripuzonhtuh.de
 DOMAIN-SUFFIX,zrraksfxccuop.online
 DOMAIN-SUFFIX,zstnzufw.com
 DOMAIN-SUFFIX,ztevents.zaloapp.com

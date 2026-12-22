@@ -1,13 +1,13 @@
 # Surge DOMAIN-SET: proxy.txt (proxy)
 # Description: Domains that should go through a proxy. Upstream Loyalsoldier/surge-rules proxy.txt and ruleset/gfw.txt plus local OpenAI/ChatGPT allowlist supplement.
-# Generated: 2026-12-20T21:47:54+00:00
+# Generated: 2026-12-22T00:50:59+00:00
 # Sources:
 #   [domain_set] https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/proxy.txt
 #   [surge_rule_set] https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/gfw.txt
 #   [include] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=31364, local=27, total(deduped)=26729, excluded=3
+# Counts: upstream=31395, local=27, total(deduped)=26760, excluded=3
 #
 # Use in Surge config: DOMAIN-SET,<url>,PROXY
 # Format:
@@ -2277,6 +2277,7 @@ api-p.videomarket.jp
 .arabysexy.mobi
 .aranzadi.es
 .arcadewank.com
+.arcane.com
 .arcgis.com
 .arcgisonline.com
 .architectural-cadcam.com
@@ -2962,6 +2963,7 @@ aurora-customization-usw2.lithium.com
 .bandag.cc
 .bandag.com
 .bandcamp.com
+.bandletale.com
 .bandpage.com
 .bandwagonhost.com
 .bang-dream.com
@@ -3113,7 +3115,9 @@ bbs.boingboing.net
 .bdsmtv.cc
 .bearteach.com
 .beascoremodel.com
+.beastgames.com
 .beastiegals.com
+.beastphilanthropy.org
 .beastysexlinks.com
 .beastythumbs.com
 .beatbd.com
@@ -5922,6 +5926,7 @@ cisco.evergage.com
 .compass-system.com
 .compass-systems.com
 .compass.is
+.competetft.com
 .compileheart.com
 .componentkit.org
 .compose-spec.io
@@ -7898,6 +7903,7 @@ elib.maruzen.co.jp
 .embs.org
 .emc.com
 .emcs.org
+.emea-competitiveops.com
 .emerald.com
 .emergingsolutions.com
 .emojipedia.org
@@ -8813,6 +8819,7 @@ faronics.kayako.com
 .feacbooke.com
 .feacebook.com
 .feanonlinear.com
+.feastables.com
 featureassets.org
 .featurecam.com
 .featuregates.org
@@ -11264,6 +11271,7 @@ hb4bbbbb.pmhcjk.com
 .hexdocs.pm
 .hexieshe.com
 .hexieshe.xyz
+.hextechmayhem.com
 .hexxeh.net
 .hey.boo
 .heydoga.com
@@ -13865,6 +13873,7 @@ imperial.insendi.com
 .kktv.com.tw
 .kktv.me
 .klik.me
+.kling.ai
 .kmdhyy.com
 .kmeleonbrowser.org
 .kmff17.com
@@ -14490,6 +14499,7 @@ live-patreon-marketing.pantheonsite.io
 .luckysrv.de
 .ludepress.com
 .lululu.one
+.lunchly.com
 .lunchwithpype.com
 .luoli.info
 .luotihg-tv.buzz
@@ -16045,6 +16055,9 @@ medone-education.thieme.com
 .mradx.net
 .mray.club
 .mrbdsm.com
+.mrbeast.store
+.mrbeastburger.com
+.mrbeastjobs.com
 .mrchewsasianbeaver.com
 .mrcong.com
 .mrdeepfakes.com
@@ -18510,6 +18523,8 @@ p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
 .playporngame.com
 .playporngames.com
 .playpornogames.com
+.playriftbound.com
+.playruneterra.com
 .playsexgames.xxx
 .playsexygame.com
 .playshow.io
@@ -19573,6 +19588,7 @@ q676790b.pmhcjk.com
 .rcl07.xyz
 .rclon.com
 .rd.com
+.rdatasrv.net
 .rdb.ru
 .rdrom.ru
 .rds-yes.buzz
@@ -19810,6 +19826,7 @@ report.ap.yandex-net.ru
 .rferl.org
 .rfi.fr
 .rfi.my
+.rgmerch.io
 .rgpub.io
 .rhodeislandbmw.com
 .rhyw.me
@@ -19823,19 +19840,25 @@ report.ap.yandex-net.ru
 rink.hockeyapp.net
 .rinvdh7.xyz
 .riot-games.com
+.riot-store.co.kr
 .riot.com
 .riot.im
 .riot.net
+.riotcdn.com
 .riotcdn.net
+.riotesports.com
+.riotesportsdata.com
 .riotforgegames.com
 .riotgames.co.kr
 .riotgames.com
 .riotgames.info
+.riotgames.io
 .riotgames.jp
 .riotgames.net
 .riotgames.tv
 .riotpin.com
 .riotpoints.com
+.riotsports.com
 .ripple.com
 .riseup.net
 .risextube.com
@@ -21234,6 +21257,7 @@ setup.workos.com
 .sonematic.net
 .sonemic.com
 .songjianjun.com
+.songofnunu.com
 .sonorousporn.com
 .sony
 .sony-africa.com
@@ -22172,6 +22196,7 @@ supercell.helpshift.com
 .teacherfucksteens.com
 .teachmyass.com
 .teachparentstech.org
+.teamfighttactics.com
 .teamneedforspeed.com
 .teamskeet.com
 .teamspeak-services.com
@@ -22265,6 +22290,7 @@ supercell.helpshift.com
 .tellapart.com
 .tellme.pw
 .tellmewhygame.com
+.tellstones.com
 .temetube.xyz
 .temp-mail.org
 .templatemonster.com
@@ -22424,6 +22450,7 @@ supercell.helpshift.com
 .theleakbay.com
 .thelegendarystarfy.com
 .thelittleslush.com
+.themageseeker.com
 .theman.in
 .themarvelexperiencetour.com
 .themathsfactor.com
@@ -22431,6 +22458,7 @@ supercell.helpshift.com
 .themercury.com.au
 .themessengeradelaide.com.au
 .themilfmovies.com
+.themostdangerousgames.com
 .themoviedb.org
 .thenationalpulse.com
 .thenewgirlspooping.com
@@ -23603,6 +23631,7 @@ ubisoft.siteintercept.qualtrics.com
 .vagrantup.com
 .valeursactuelles.com
 .valor.com.br
+.valorantesports.com
 .valoreconomico.com.br
 .valorinveste.com
 .valorinveste.com.br
@@ -24288,6 +24317,7 @@ ubisoft.siteintercept.qualtrics.com
 .voicettank.org
 .vokevr.com
 .vol.moe
+.volna.top
 .volvo
 .volvo-truck.nl
 .volvo.ca
@@ -24994,6 +25024,7 @@ widgets.stripst.com
 .wildeberris.ru
 .wildfanny.com
 .wildfreevideos.com
+.wildriftesports.com
 .wildxxxhardcore.com
 .wiley.com
 .wiliberes.ru
