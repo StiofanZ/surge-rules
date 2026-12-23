@@ -1,6 +1,6 @@
 # Surge RULE-SET: reject.list (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-12-22T23:22:19+00:00
+# Generated: 2026-12-23T23:18:44+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=19130, local=1, total(deduped)=18488, excluded=29
+# Counts: upstream=19140, local=1, total(deduped)=18498, excluded=29
 #
 # Use in Surge config: RULE-SET,<url>,REJECT
 # Format:
@@ -945,6 +945,7 @@ DOMAIN-SUFFIX,adku.com
 DOMAIN-SUFFIX,adkwai.com
 DOMAIN-SUFFIX,adlaunch.qingting.fm
 DOMAIN-SUFFIX,adlaunch.qtfm.cn
+DOMAIN-SUFFIX,adlbnbntyyvvti.com
 DOMAIN-SUFFIX,adlc-exchange.toast.com
 DOMAIN-SUFFIX,adleads.com
 DOMAIN-SUFFIX,adleap.jp
@@ -1062,6 +1063,7 @@ DOMAIN-SUFFIX,ads-privacy-api.prd.mz.internal.unity3d.com
 DOMAIN-SUFFIX,ads-proxy-aka.prod.bo.canal.canalplustech.pro
 DOMAIN-SUFFIX,ads-resources.waze.com
 DOMAIN-SUFFIX,ads-router-noneu.truecaller.com
+DOMAIN-SUFFIX,ads-sams.roocdn.com
 DOMAIN-SUFFIX,ads-sdk.mattel163.com
 DOMAIN-SUFFIX,ads-sdk.nianticlabs.com
 DOMAIN-SUFFIX,ads-segment-profile-noneu.truecaller.com
@@ -1453,6 +1455,7 @@ DOMAIN,agency-adv.ozon.ru
 DOMAIN-SUFFIX,agent-server.sc-api.seaart.ai
 DOMAIN-SUFFIX,agent.tamedia.com.tw
 DOMAIN-SUFFIX,agentinteractive.com
+DOMAIN-SUFFIX,agentlik.az
 DOMAIN-SUFFIX,aghtag.tech
 DOMAIN-SUFFIX,agi-static.indiatimes.com
 DOMAIN-SUFFIX,agilemedia.jp
@@ -6747,6 +6750,7 @@ DOMAIN-SUFFIX,gpm-mon-sg.byteoversea.com
 DOMAIN-SUFFIX,gpm-mon-va.bytegsdk.com
 DOMAIN-SUFFIX,gpm-mon-va.byteoversea.com
 DOMAIN-SUFFIX,gpskeeper.popinfo.jp
+DOMAIN-SUFFIX,gpwcfnpuhfx.com
 DOMAIN-SUFFIX,graffiti-tags.apple.com
 DOMAIN-SUFFIX,grahuzvawo.de
 DOMAIN-SUFFIX,grandiose-object.com
@@ -7683,6 +7687,7 @@ DOMAIN-SUFFIX,kdmupcsngkdoz.website
 DOMAIN-SUFFIX,kdnvieos.my
 DOMAIN-SUFFIX,kdpic.pchome.com.tw
 DOMAIN-SUFFIX,kdrvs.online
+DOMAIN-SUFFIX,kelpgrid.com
 DOMAIN-SUFFIX,keodinh.net
 DOMAIN-SUFFIX,kepler-37b.com
 DOMAIN-SUFFIX,kerebro.com
@@ -8322,6 +8327,7 @@ DOMAIN-SUFFIX,lustygg.com
 DOMAIN-SUFFIX,luugy.com
 DOMAIN-SUFFIX,luxupcdnc.com
 DOMAIN-SUFFIX,lvscpsmrt.com
+DOMAIN-SUFFIX,lvsptrack.com
 DOMAIN-SUFFIX,lw-c-log.lastwarapp.com
 DOMAIN-SUFFIX,lw-c-log.lastwarapp.net
 DOMAIN-SUFFIX,lwadm.com
@@ -11560,6 +11566,7 @@ DOMAIN-SUFFIX,obseu.netgreencolumn.com
 DOMAIN-SUFFIX,obtaintrout.com
 DOMAIN-SUFFIX,obus-conf-in.heytapmobile.com
 DOMAIN-SUFFIX,obus-in.dc.heytapmobile.com
+DOMAIN-SUFFIX,obviouswait.com
 DOMAIN-SUFFIX,ocolt.com
 DOMAIN-SUFFIX,oconner.biz
 DOMAIN-SUFFIX,octavius.rocks
@@ -12462,6 +12469,7 @@ DOMAIN-SUFFIX,privatestats.whatsapp.net
 DOMAIN-SUFFIX,privymktg.com
 DOMAIN-SUFFIX,prizefamily.com
 DOMAIN-SUFFIX,prmtch.com
+DOMAIN-SUFFIX,prmutv.co
 DOMAIN-SUFFIX,prnetwork.de
 DOMAIN-SUFFIX,prnx.net
 DOMAIN-SUFFIX,pro-web-metrics.alias.s24cloud.net
@@ -12623,6 +12631,7 @@ DOMAIN-SUFFIX,px.mountain.com
 DOMAIN-SUFFIX,px.srvcs.tumblr.com
 DOMAIN-SUFFIX,px.staticfiles.at
 DOMAIN-SUFFIX,px.ucweb.com
+DOMAIN-SUFFIX,px.washingtonpost.com
 DOMAIN-SUFFIX,px.wpk.quark.cn
 DOMAIN-SUFFIX,px.za.zaloapp.com
 DOMAIN-SUFFIX,pxaction.com
@@ -13039,6 +13048,7 @@ DOMAIN-SUFFIX,rsrgkzgjaoxwo.website
 DOMAIN-SUFFIX,rst.pornyhd.com
 DOMAIN-SUFFIX,rt.buzzni.com
 DOMAIN-SUFFIX,rt.flix360.com
+DOMAIN-SUFFIX,rt.hwupgrade.it
 DOMAIN-SUFFIX,rt.t-online.de
 DOMAIN-SUFFIX,rta.dailymail.co.uk
 DOMAIN-SUFFIX,rta2.metro.co.uk
