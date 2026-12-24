@@ -1,6 +1,6 @@
 # Surge RULE-SET: reject.list (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-12-23T23:18:44+00:00
+# Generated: 2026-12-24T23:06:52+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=19140, local=1, total(deduped)=18498, excluded=29
+# Counts: upstream=19145, local=1, total(deduped)=18503, excluded=29
 #
 # Use in Surge config: RULE-SET,<url>,REJECT
 # Format:
@@ -4990,6 +4990,7 @@ DOMAIN-SUFFIX,d28k9nkt2spnp.cloudfront.net
 DOMAIN-SUFFIX,d29lduyskr59p4.cloudfront.net
 DOMAIN-SUFFIX,d2b7n13v8adl6f.cloudfront.net
 DOMAIN-SUFFIX,d2bs5vtcw2lxsv.cloudfront.net
+DOMAIN-SUFFIX,d2c.aws.amazon.com
 DOMAIN-SUFFIX,d2c.ne.jp
 DOMAIN-SUFFIX,d2cli4kgl5uxre.cloudfront.net
 DOMAIN-SUFFIX,d2cmqkwo8rxlr9.cloudfront.net
@@ -8102,8 +8103,8 @@ DOMAIN-SUFFIX,log.reformal.ru
 DOMAIN-SUFFIX,log.rmp.rakuten.co.jp
 DOMAIN-SUFFIX,log.rutube.ru
 DOMAIN-SUFFIX,log.scanqrcodedesign.live
-DOMAIN-SUFFIX,log.shortbread.analytics.console.aws.a2z.com
 DOMAIN-SUFFIX,log.shortbread.aws.dev
+DOMAIN-SUFFIX,log.shortbread.console.api.aws
 DOMAIN-SUFFIX,log.shufoo.net
 DOMAIN-SUFFIX,log.sina.cn
 DOMAIN-SUFFIX,log.smartclearpro.com
@@ -11169,6 +11170,7 @@ DOMAIN-SUFFIX,monitor.zaymelabs.site
 DOMAIN-SUFFIX,monitoragc.xyz
 DOMAIN-SUFFIX,monitoring-sdk.experimentation.intuit.com
 DOMAIN-SUFFIX,monitoring.hackle.io
+DOMAIN-SUFFIX,monitoring.senpai.house
 DOMAIN-SUFFIX,monitoring.youronlinechoices.com
 DOMAIN-SUFFIX,monitus.net
 DOMAIN-SUFFIX,monkeytracker.cz
@@ -11826,6 +11828,7 @@ DOMAIN-SUFFIX,p7cloud.net
 DOMAIN,p9-ad-sign.byteimg.com
 DOMAIN-SUFFIX,pa-cd.com
 DOMAIN-SUFFIX,pa-oa.com
+DOMAIN-SUFFIX,pa.cdn.uis.awsstatic.com
 DOMAIN-SUFFIX,pa.cfelicio.com
 DOMAIN-SUFFIX,pa.docspring.com
 DOMAIN-SUFFIX,pa.jsonswiss.com
@@ -13604,6 +13607,7 @@ DOMAIN-SUFFIX,shopify-fast-tags.deliverr.com
 DOMAIN-SUFFIX,shoplytics.com
 DOMAIN-SUFFIX,shopnetic.com
 DOMAIN-SUFFIX,shoppingads.cn
+DOMAIN-SUFFIX,shortbread.analytics.console.aws.a2z.com
 DOMAIN-SUFFIX,shrinktheweb.com
 DOMAIN-SUFFIX,shtrack.kingsoft.jp
 DOMAIN-SUFFIX,shuzilm.cn
@@ -16211,6 +16215,7 @@ DOMAIN-SUFFIX,tontent.powv1deo.cc
 DOMAIN-SUFFIX,tooasthmaloose.com
 DOMAIN-SUFFIX,toodlerehouse.com
 DOMAIN-SUFFIX,tools.ranker.com
+DOMAIN-SUFFIX,tools.shortbread.panorama.console.api.aws
 DOMAIN-SUFFIX,top-bloggers.com
 DOMAIN-SUFFIX,top-fwz1.mail.ru
 DOMAIN-SUFFIX,top-staging.mail.ru

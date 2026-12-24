@@ -1,13 +1,13 @@
 # Surge DOMAIN-SET: proxy.txt (proxy)
 # Description: Domains that should go through a proxy. Upstream Loyalsoldier/surge-rules proxy.txt and ruleset/gfw.txt plus local OpenAI/ChatGPT allowlist supplement.
-# Generated: 2026-12-23T23:18:18+00:00
+# Generated: 2026-12-24T23:06:39+00:00
 # Sources:
 #   [domain_set] https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/proxy.txt
 #   [surge_rule_set] https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/gfw.txt
 #   [include] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=31395, local=27, total(deduped)=26760, excluded=3
+# Counts: upstream=31400, local=27, total(deduped)=26765, excluded=3
 #
 # Use in Surge config: DOMAIN-SET,<url>,PROXY
 # Format:
@@ -3671,6 +3671,7 @@ beck-online.beck.de
 .binance.vision
 .binanceapi.com
 .binancecnt.com
+.binancefuture.com
 .binanceru.net
 .binancezh.be
 .binancezh.biz
@@ -6645,6 +6646,7 @@ datarouter.apps.netherrealm.com
 .delltechnologies.com
 .delltechnologiescapital.com
 .delltechnologiesworld.com
+.delta-dubbing.online
 .deltacredit.ru
 .deluxe.com.hk
 .delvenetworks.com
@@ -19704,6 +19706,7 @@ q676790b.pmhcjk.com
 .redditspace.com
 .redditstatic.com
 .redditstatus.com
+.reddituploads.com
 .redfaptube.com
 .redgifs.com
 .redhat.com
@@ -23782,6 +23785,7 @@ ubisoft.siteintercept.qualtrics.com
 .veporn.com
 .vepornhd.club
 .veporno.net
+.vercel-analytics.com
 .vercel-dns.com
 .vercel-insights.com
 .vercel-status.com
@@ -23791,6 +23795,7 @@ ubisoft.siteintercept.qualtrics.com
 .vercel.com
 .vercel.dev
 .vercel.events
+.vercel.link
 .vercel.live
 .vercel.pub
 .vercel.sh
