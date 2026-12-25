@@ -1,6 +1,6 @@
 # Surge DOMAIN-SET: reject.txt (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-12-24T23:06:52+00:00
+# Generated: 2026-12-25T23:04:21+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=19145, local=1, total(deduped)=18503, excluded=29
+# Counts: upstream=19168, local=1, total(deduped)=18519, excluded=29
 #
 # Use in Surge config: DOMAIN-SET,<url>,REJECT
 # Format:
@@ -612,6 +612,7 @@
 .acjs.aliyun.com
 .acl.stayfriends.de
 .aclog.itmedia.co.jp
+.acobt.tech
 .acollector.wb.ru
 .acq.io
 .acquaintjokinglyscoring.com
@@ -653,6 +654,9 @@ ad-display.diwodiwo.xyz
 .ad-files.classting.com
 .ad-generation.jp
 .ad-hatena.com
+.ad-host-backup-america.oss-us-west-1.aliyuncs.com
+.ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
+.ad-host-backup-europe.oss-eu-central-1.aliyuncs.com
 .ad-log-upload-os.hoyoverse.com
 .ad-manager.matsukiyococokara-online.com
 .ad-move.jp
@@ -4178,6 +4182,7 @@ bs.mail.ru
 .citiservi.es
 .citrusad.net
 .cityua.net
+.cizaa.tech
 .cizion.com
 .ck-ie.com
 .ck.ncclick.co.kr
@@ -4500,6 +4505,7 @@ click.rustore.ru
 .commander1.com
 .commandersact.com
 .common.duapps.com
+.companinons.site
 .company-target.com
 .compass-fit.jp
 .compass.adop.cc
@@ -4706,6 +4712,7 @@ click.rustore.ru
 .cpactions.com
 .cpatrk.net
 .cpmemes.cfd
+.cpmmax.site
 .cpmstar.com
 .cpmterra.com
 .cpro.baidu.com
@@ -4892,6 +4899,7 @@ crashlyticsreports-pa.googleapis.com
 .d108nnfn2eigw4.cloudfront.net
 .d10fhz7gnk5369.cloudfront.net
 .d10lpsik1i8c69.cloudfront.net
+.d10sbd116h2zht.cloudfront.net
 .d10vy5gom1ed53.cloudfront.net
 .d126kahie2ogx0.cloudfront.net
 .d127s3e8wcl3q6.cloudfront.net
@@ -5286,6 +5294,7 @@ crashlyticsreports-pa.googleapis.com
 .decideinteractive.com
 .dedomena.toblog.gr
 .deep.bi
+.deepads.ru
 .deepdive.zum.com
 .def-platform.com
 .degreeeruptionpredator.com
@@ -6588,7 +6597,6 @@ error-tracking.megamarket.tech
 .geoip.viamichelin.com
 .geoloc.yospace.com
 .geoplugin.net
-.georiot.com
 .geoservice.curse.com
 .geosvc.globalmailer.com
 .geotags.refinery89.com
@@ -6964,6 +6972,7 @@ google-analytics-suite.ozon.ru
 .helper.greysound.ai
 .helpful-web.com
 .helpfulmaple.com
+.hely.tech
 .hemnes.win
 .hentaicounter.com
 .hentheautumnca.org
@@ -7679,6 +7688,7 @@ google-analytics-suite.ozon.ru
 .kapetracking.com
 .kaprila.com
 .karrot-pixel.business.daangn.com
+.kastropolites.com
 .kataweb.it
 .kayzen.io
 .kctag.net
@@ -8348,6 +8358,7 @@ loyalnost-adv.ozon.ru
 .m-metrics.capitalone.com
 .m-pathy.com
 .m-stratovibe.prod.suno.com
+.m-tag.tver.jp
 .m.1gr.cz
 .m.91heima.cn
 .m.adtiming.com
@@ -11015,6 +11026,7 @@ mc.yandex.net
 .mirabelanalytics.com
 .misc.api.snaptube.app
 .misc.in.duokanbox.com
+.miskyc.tech
 .mittari.ecosta.fi
 .miwxoqcbiswmx.com
 .mixadvert.com
@@ -11602,6 +11614,7 @@ new-adv.ozon.ru
 .okt.to
 .oktopost.com
 .okvipbacklink.com
+.okvmm.tech
 .olaplog.smartmediarep.com
 .olcum.dijitalisaret.com.tr
 .olcum.hedefspl.com
@@ -11946,6 +11959,7 @@ p9-ad-sign.byteimg.com
 .pc1.io
 .pc3.vanmoof.com
 .pcapp-data-collect.youku.com
+.pckqac.tech
 .pclog.3u.com
 .pco-sm-log.tantanapp.com
 .pcspeedup.com
@@ -13479,6 +13493,7 @@ sentry.x5.ru
 .service-ad-image-ga-weighted.prd.pluto.tv
 .service-ad-image-ga.prd.pluto.tv
 .service-ad-impression-proxy-use1-1.prd.pluto.tv
+.service-ads-api.tver.jp
 .service-api.flarelane.com
 .service-umami.di4cpc.easypanel.host
 .service.hintavahti.net
@@ -13764,7 +13779,6 @@ sentry.x5.ru
 .snowsignal.com
 .snowy.bellroy.com
 .snssdk.gatedata.org
-.sober.hely.tech
 .socdm.com
 .socialprofitmachine.com
 .socialtrack.co
@@ -15493,6 +15507,7 @@ stats.telega.info
 .subag.freexxxbase.com
 .submitnet.net
 .successfultogether.co.uk
+.successwe.site
 .suchanalytik.hideandsec.sh
 .sufae.com
 .sugar.zhihu.com
@@ -16238,6 +16253,7 @@ target.vk.com
 .toplist.eu
 .toplist.sk
 .topmalaysia.com
+.topnotchs.tech
 .topofblogs.com
 .toponadss.com
 .topsolutionsmedia.com
@@ -16264,7 +16280,6 @@ target.vk.com
 .tpstelemetry.tencent.com
 .tpx.tesseradigital.com
 .tr-experiments.parsely.com
-.tr.acobt.tech
 .tr.api.fanbyte.com
 .tr.christianstt.com
 .tr.datanyze.com
@@ -17033,6 +17048,7 @@ tracing-http.megamarket.tech
 .trk.a-dsp.com
 .trk.agency
 .trk.analytics.wisetracker.co.kr
+.trk.appleads.ru
 .trk.decido.io
 .trk.edf.fr
 .trk.fensi.plus

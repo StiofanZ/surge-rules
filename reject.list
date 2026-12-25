@@ -1,6 +1,6 @@
 # Surge RULE-SET: reject.list (reject)
 # Description: Ad / tracking / crypto-miner domains to reject. Aggregated from every domain-oriented section across AdguardTeam/AdguardFilters: BaseFilter, MobileFilter, ChineseFilter, JapaneseFilter (adservers + adservers_firstparty); SpywareFilter (tracking_servers + tracking_servers_firstparty + mobile); plus BaseFilter cryptominers. Cosmetic, URL-path, regex, allowlist, and resource-type-conditional rules are dropped by the parser.
-# Generated: 2026-12-24T23:06:52+00:00
+# Generated: 2026-12-25T23:04:21+00:00
 # Sources:
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt
 #   [adguard] https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt
@@ -17,7 +17,7 @@
 #   [include] includes/reject/google-telemetry.txt
 #   [cross-exclude] includes/proxy/openai-chatgpt.txt
 #   [cross-exclude] includes/direct/bitget.txt
-# Counts: upstream=19145, local=1, total(deduped)=18503, excluded=29
+# Counts: upstream=19168, local=1, total(deduped)=18519, excluded=29
 #
 # Use in Surge config: RULE-SET,<url>,REJECT
 # Format:
@@ -614,6 +614,7 @@ DOMAIN-SUFFIX,acint.net
 DOMAIN-SUFFIX,acjs.aliyun.com
 DOMAIN-SUFFIX,acl.stayfriends.de
 DOMAIN-SUFFIX,aclog.itmedia.co.jp
+DOMAIN-SUFFIX,acobt.tech
 DOMAIN-SUFFIX,acollector.wb.ru
 DOMAIN-SUFFIX,acq.io
 DOMAIN-SUFFIX,acquaintjokinglyscoring.com
@@ -655,6 +656,9 @@ DOMAIN-SUFFIX,ad-fam.com
 DOMAIN-SUFFIX,ad-files.classting.com
 DOMAIN-SUFFIX,ad-generation.jp
 DOMAIN-SUFFIX,ad-hatena.com
+DOMAIN-SUFFIX,ad-host-backup-america.oss-us-west-1.aliyuncs.com
+DOMAIN-SUFFIX,ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
+DOMAIN-SUFFIX,ad-host-backup-europe.oss-eu-central-1.aliyuncs.com
 DOMAIN-SUFFIX,ad-log-upload-os.hoyoverse.com
 DOMAIN-SUFFIX,ad-manager.matsukiyococokara-online.com
 DOMAIN-SUFFIX,ad-move.jp
@@ -4180,6 +4184,7 @@ DOMAIN-SUFFIX,cirrus-full-snapshots-track-csv-v1-0-na-prod.s3.amazonaws.com
 DOMAIN-SUFFIX,citiservi.es
 DOMAIN-SUFFIX,citrusad.net
 DOMAIN-SUFFIX,cityua.net
+DOMAIN-SUFFIX,cizaa.tech
 DOMAIN-SUFFIX,cizion.com
 DOMAIN-SUFFIX,ck-ie.com
 DOMAIN-SUFFIX,ck.ncclick.co.kr
@@ -4502,6 +4507,7 @@ DOMAIN-SUFFIX,cometlytrack.com
 DOMAIN-SUFFIX,commander1.com
 DOMAIN-SUFFIX,commandersact.com
 DOMAIN-SUFFIX,common.duapps.com
+DOMAIN-SUFFIX,companinons.site
 DOMAIN-SUFFIX,company-target.com
 DOMAIN-SUFFIX,compass-fit.jp
 DOMAIN-SUFFIX,compass.adop.cc
@@ -4708,6 +4714,7 @@ DOMAIN-SUFFIX,cp.unsa.org
 DOMAIN-SUFFIX,cpactions.com
 DOMAIN-SUFFIX,cpatrk.net
 DOMAIN-SUFFIX,cpmemes.cfd
+DOMAIN-SUFFIX,cpmmax.site
 DOMAIN-SUFFIX,cpmstar.com
 DOMAIN-SUFFIX,cpmterra.com
 DOMAIN-SUFFIX,cpro.baidu.com
@@ -4894,6 +4901,7 @@ DOMAIN-SUFFIX,d077.gazette.com
 DOMAIN-SUFFIX,d108nnfn2eigw4.cloudfront.net
 DOMAIN-SUFFIX,d10fhz7gnk5369.cloudfront.net
 DOMAIN-SUFFIX,d10lpsik1i8c69.cloudfront.net
+DOMAIN-SUFFIX,d10sbd116h2zht.cloudfront.net
 DOMAIN-SUFFIX,d10vy5gom1ed53.cloudfront.net
 DOMAIN-SUFFIX,d126kahie2ogx0.cloudfront.net
 DOMAIN-SUFFIX,d127s3e8wcl3q6.cloudfront.net
@@ -5288,6 +5296,7 @@ DOMAIN-SUFFIX,decibelinsight.net
 DOMAIN-SUFFIX,decideinteractive.com
 DOMAIN-SUFFIX,dedomena.toblog.gr
 DOMAIN-SUFFIX,deep.bi
+DOMAIN-SUFFIX,deepads.ru
 DOMAIN-SUFFIX,deepdive.zum.com
 DOMAIN-SUFFIX,def-platform.com
 DOMAIN-SUFFIX,degreeeruptionpredator.com
@@ -6590,7 +6599,6 @@ DOMAIN-SUFFIX,geoip.syracuse.com
 DOMAIN-SUFFIX,geoip.viamichelin.com
 DOMAIN-SUFFIX,geoloc.yospace.com
 DOMAIN-SUFFIX,geoplugin.net
-DOMAIN-SUFFIX,georiot.com
 DOMAIN-SUFFIX,geoservice.curse.com
 DOMAIN-SUFFIX,geosvc.globalmailer.com
 DOMAIN-SUFFIX,geotags.refinery89.com
@@ -6966,6 +6974,7 @@ DOMAIN-SUFFIX,hellosherpa.com
 DOMAIN-SUFFIX,helper.greysound.ai
 DOMAIN-SUFFIX,helpful-web.com
 DOMAIN-SUFFIX,helpfulmaple.com
+DOMAIN-SUFFIX,hely.tech
 DOMAIN-SUFFIX,hemnes.win
 DOMAIN-SUFFIX,hentaicounter.com
 DOMAIN-SUFFIX,hentheautumnca.org
@@ -7681,6 +7690,7 @@ DOMAIN-SUFFIX,kaomanko.axesslove.com
 DOMAIN-SUFFIX,kapetracking.com
 DOMAIN-SUFFIX,kaprila.com
 DOMAIN-SUFFIX,karrot-pixel.business.daangn.com
+DOMAIN-SUFFIX,kastropolites.com
 DOMAIN-SUFFIX,kataweb.it
 DOMAIN-SUFFIX,kayzen.io
 DOMAIN-SUFFIX,kctag.net
@@ -8350,6 +8360,7 @@ DOMAIN-SUFFIX,m-live.jp
 DOMAIN-SUFFIX,m-metrics.capitalone.com
 DOMAIN-SUFFIX,m-pathy.com
 DOMAIN-SUFFIX,m-stratovibe.prod.suno.com
+DOMAIN-SUFFIX,m-tag.tver.jp
 DOMAIN-SUFFIX,m.1gr.cz
 DOMAIN-SUFFIX,m.91heima.cn
 DOMAIN-SUFFIX,m.adtiming.com
@@ -11017,6 +11028,7 @@ DOMAIN-SUFFIX,miqdigital.com
 DOMAIN-SUFFIX,mirabelanalytics.com
 DOMAIN-SUFFIX,misc.api.snaptube.app
 DOMAIN-SUFFIX,misc.in.duokanbox.com
+DOMAIN-SUFFIX,miskyc.tech
 DOMAIN-SUFFIX,mittari.ecosta.fi
 DOMAIN-SUFFIX,miwxoqcbiswmx.com
 DOMAIN-SUFFIX,mixadvert.com
@@ -11604,6 +11616,7 @@ DOMAIN-SUFFIX,okr.sbdv.ru
 DOMAIN-SUFFIX,okt.to
 DOMAIN-SUFFIX,oktopost.com
 DOMAIN-SUFFIX,okvipbacklink.com
+DOMAIN-SUFFIX,okvmm.tech
 DOMAIN-SUFFIX,olaplog.smartmediarep.com
 DOMAIN-SUFFIX,olcum.dijitalisaret.com.tr
 DOMAIN-SUFFIX,olcum.hedefspl.com
@@ -11948,6 +11961,7 @@ DOMAIN-SUFFIX,pc-mon.zijieapi.com
 DOMAIN-SUFFIX,pc1.io
 DOMAIN-SUFFIX,pc3.vanmoof.com
 DOMAIN-SUFFIX,pcapp-data-collect.youku.com
+DOMAIN-SUFFIX,pckqac.tech
 DOMAIN-SUFFIX,pclog.3u.com
 DOMAIN-SUFFIX,pco-sm-log.tantanapp.com
 DOMAIN-SUFFIX,pcspeedup.com
@@ -13481,6 +13495,7 @@ DOMAIN-SUFFIX,servestats.com
 DOMAIN-SUFFIX,service-ad-image-ga-weighted.prd.pluto.tv
 DOMAIN-SUFFIX,service-ad-image-ga.prd.pluto.tv
 DOMAIN-SUFFIX,service-ad-impression-proxy-use1-1.prd.pluto.tv
+DOMAIN-SUFFIX,service-ads-api.tver.jp
 DOMAIN-SUFFIX,service-api.flarelane.com
 DOMAIN-SUFFIX,service-umami.di4cpc.easypanel.host
 DOMAIN-SUFFIX,service.hintavahti.net
@@ -13766,7 +13781,6 @@ DOMAIN-SUFFIX,snowplow-pixel.tradingview.com
 DOMAIN-SUFFIX,snowsignal.com
 DOMAIN-SUFFIX,snowy.bellroy.com
 DOMAIN-SUFFIX,snssdk.gatedata.org
-DOMAIN-SUFFIX,sober.hely.tech
 DOMAIN-SUFFIX,socdm.com
 DOMAIN-SUFFIX,socialprofitmachine.com
 DOMAIN-SUFFIX,socialtrack.co
@@ -15495,6 +15509,7 @@ DOMAIN-SUFFIX,sub2tech.com
 DOMAIN-SUFFIX,subag.freexxxbase.com
 DOMAIN-SUFFIX,submitnet.net
 DOMAIN-SUFFIX,successfultogether.co.uk
+DOMAIN-SUFFIX,successwe.site
 DOMAIN-SUFFIX,suchanalytik.hideandsec.sh
 DOMAIN-SUFFIX,sufae.com
 DOMAIN-SUFFIX,sugar.zhihu.com
@@ -16240,6 +16255,7 @@ DOMAIN-SUFFIX,toplist.cz
 DOMAIN-SUFFIX,toplist.eu
 DOMAIN-SUFFIX,toplist.sk
 DOMAIN-SUFFIX,topmalaysia.com
+DOMAIN-SUFFIX,topnotchs.tech
 DOMAIN-SUFFIX,topofblogs.com
 DOMAIN-SUFFIX,toponadss.com
 DOMAIN-SUFFIX,topsolutionsmedia.com
@@ -16266,7 +16282,6 @@ DOMAIN-SUFFIX,tpiwudolrna.in
 DOMAIN-SUFFIX,tpstelemetry.tencent.com
 DOMAIN-SUFFIX,tpx.tesseradigital.com
 DOMAIN-SUFFIX,tr-experiments.parsely.com
-DOMAIN-SUFFIX,tr.acobt.tech
 DOMAIN-SUFFIX,tr.api.fanbyte.com
 DOMAIN-SUFFIX,tr.christianstt.com
 DOMAIN-SUFFIX,tr.datanyze.com
@@ -17035,6 +17050,7 @@ DOMAIN-SUFFIX,trk-egestas.com
 DOMAIN-SUFFIX,trk.a-dsp.com
 DOMAIN-SUFFIX,trk.agency
 DOMAIN-SUFFIX,trk.analytics.wisetracker.co.kr
+DOMAIN-SUFFIX,trk.appleads.ru
 DOMAIN-SUFFIX,trk.decido.io
 DOMAIN-SUFFIX,trk.edf.fr
 DOMAIN-SUFFIX,trk.fensi.plus
